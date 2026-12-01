@@ -18,11 +18,11 @@ The automation-facing asset index is [asset-library.json](./asset-library.json).
 ### Riverlea archive
 - [Riverlea night music scene](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931699/the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene.webp)
 
-## Uploaded video — review required
+## Reviewed video — owner-approved for organic rotation
 
 - [DiggerMan Music Catalogue promo (MP4, 768×1344, 8 seconds)](https://res.cloudinary.com/dgeipeicd/video/upload/v1796091169/diggerman/gallery/video/catalogue/diggerman-music-catalogue.mp4)
 
-The video upload succeeded and is publicly downloadable. It is **not yet cleared for publication**: review the actual visuals, music/audio rights, branding and claims before scheduling or posting. The source file remains on the Acer.
+**Status: Reviewed — owner-approved on 1 December 2026 for ongoing zero-upfront organic campaign use.** The vidIQ library upload ID is `2477dc2d-a330-4135-b7ae-2798dab34dff`; refresh this existing upload ID when preparing a draft rather than importing another copy. Technical profile: 4:7, 8 seconds, 24 fps, H.264/AAC. Approved for compatible TikTok video, YouTube Shorts/vertical video and Bluesky video use through the vidIQ exact-batch approval workflow. TikTok settings for this exact asset: PUBLIC_TO_EVERYONE, comments enabled, musicUsageConfirmed=true, no paid partnership. YouTube must be public, with accurate metadata and the exact batch approval. The approval applies only to this asset. Instagram Reels require a separately verified 9:16 derivative. Facebook remains on the separate Windsor lane. The current Threads action set does not expose video posting.
 
 ## Acer video candidates — not yet public uploads
 
@@ -49,8 +49,8 @@ Music videos are permitted in this library. Before publication, verify DiggerMan
 - Facebook: image posts are ready; video publishing requires a public MP4/MOV URL.
 - Instagram: feed images are ready; Reels require a public MP4/MOV URL. Uploaded catalogue promo is 4:7 and may need a 9:16 derivative.
 - Threads: image posts are ready; video publishing requires a public MP4/MOV URL.
-- TikTok: Windsor currently exposes video publishing only; requires a public MP4/MOV URL and TikTok's public-posting approval.
-- YouTube: requires a video URL and an upload-capable connected action.
+- TikTok: the Reviewed catalogue promo is eligible through vidIQ, with public visibility and exact-batch owner approval; the current Windsor action creates private posts and must not be used for public campaign delivery.
+- YouTube: the Reviewed catalogue promo is eligible for a public YouTube Shorts/vertical-video batch through vidIQ; exact-batch owner approval is required.
 
 ## Preservation rule
 
