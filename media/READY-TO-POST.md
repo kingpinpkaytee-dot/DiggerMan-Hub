@@ -71,3 +71,18 @@ Add new approved assets only. Never delete or replace existing website images or
 - [DiggerMan House Groove Exodus II release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796093397/diggerman/gallery/releases/house-groove-exodus-ii.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm release status before promotional claims.
 
 All new assets are additive. Existing site imagery and Cloudinary references were preserved. Artwork with unverified release status is available for archive/catalogue storytelling, not date-specific promotion until checked.
+
+
+## Additional MP4 inventory — Acer audit
+
+- `Insindiso_Akukho_Okunye_YellowHat_MV (1).mp4` — 10.66 MB; Second copy of YellowHat music-video candidate; compare file hashes before upload.
+- `Baby_lyricsvideo_v_2.mp4` — 5.55 MB; Lyric-video candidate; compare against v_5 and check lyric accuracy, audio rights and format.
+- `Baby_lyricsvideo_v_5.mp4` — 5.27 MB; Alternative lyric-video candidate; compare against v_2 and check lyric accuracy, audio rights and format.
+- `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4` — 13.27 MB; 16:9 visual/video candidate; inspect content, audio and licensing before upload.
+- `DiggerMan Music Catalogue2.mp4` — 6.71 MB; Alternative catalogue promo; compare against uploaded 8-second catalogue promo.
+- `Black Green and White Modern Media Kit.mp4` — 6.89 MB; EPK/brand video candidate; inspect claims, visuals and audio before upload.
+- `Ngempel Umuntu.mp4` — 8.06 MB; Possible DiggerMan music video; inspect and confirm ownership/permissions.
+- `20261115_145558.mp4` — 160.91 MB; Large unidentified video; review before use.
+- `output_720x1280.mp4` — 5.67 MB; Potential vertical-format video; inspect and verify permissions.
+
+These files remain on the Acer and are not public CDN assets. The DiggerMan Music Catalogue promo is the only campaign MP4 from this import batch currently uploaded to Cloudinary. Music videos are permitted; verify ownership, audio/visual rights and final export before upload or public distribution.
