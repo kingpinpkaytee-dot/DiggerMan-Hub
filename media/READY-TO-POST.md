@@ -4,26 +4,46 @@ The automation-facing asset index is [asset-library.json](./asset-library.json).
 
 ## Public downloadable assets
 
+### Artist and company identity
 - [DiggerMan preferred artist portrait](https://res.cloudinary.com/dgeipeicd/image/upload/v1788914912/diggerman/site-backups/2026-09-09/diggerman-preferred-photo-preserved.jpg)
-- [NO LOOKING BACK double-album artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931484/diggerman/seo/no-looking-back-album-artwork.jpg)
-- [CELESTIAL FREQUENCY 2.0 artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931432/diggerman/seo/celestial-frequency-2-album-artwork.jpg)
-- [SEGA release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931031/diggerman/seo/diggerman-sega-release-artwork.jpg)
 - [The Kingpin Entertainment logo](https://res.cloudinary.com/dgeipeicd/image/upload/v1794930968/the-kingpin-entertainment/seo/the-kingpin-entertainment-logo.png)
+
+### Release artwork
+- [NO LOOKING BACK double-album artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931484/diggerman/seo/no-looking-back-album-artwork.jpg)
+- [NO LOOKING BACK album 2 artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090542/diggerman/gallery/releases/no-looking-back-album-2.jpg)
+- [CELESTIAL FREQUENCY 2.0 artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931432/diggerman/seo/celestial-frequency-2-album-artwork.jpg)
+- [CELESTIAL SIGNAL EP cover](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090480/diggerman/gallery/releases/celestial-signal-ep-cover.jpg)
+- [SEGA release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931031/diggerman/seo/diggerman-sega-release-artwork.jpg)
+
+### Riverlea archive
 - [Riverlea night music scene](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931699/the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene.webp)
 
-All links are public HTTPS Cloudinary delivery URLs and can be used as media URLs by compatible publishing APIs. The Cloudinary URLs are the delivery source; this repository stores the campaign manifest and EPK organisation.
+All links are public HTTPS Cloudinary delivery URLs. The repository stores the manifest and EPK organisation; original media is delivered from Cloudinary. Acer originals are retained and have not been deleted or replaced.
 
-## Current automation readiness
+## Acer video candidates — not yet public uploads
 
-- Facebook: image publishing can use the image URLs above.
-- Instagram: feed image publishing can use the JPEG URLs above. Reels require a video.
-- Threads: image publishing can use the image URLs above.
-- TikTok: the connected Windsor workflow currently exposes video publishing only; it needs a real MP4/MOV.
-- YouTube: upload requires a real video file. Artwork alone is not a video.
+The following files were discovered in Acer Downloads. They are not yet available as public CDN URLs, so the automation must not attempt to publish them yet:
 
-## Required next upload
+- `Insindiso_Akukho_Okunye_YellowHat_MV.mp4` — music-video candidate (11,179,263 bytes).
+- `Baby_lyricsvideo_v_2.mp4` — lyric-video candidate (5,824,745 bytes).
+- `Baby_lyricsvideo_v_5.mp4` — alternate lyric-video candidate (5,528,893 bytes).
+- `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4` — video/visual candidate (13,916,533 bytes).
+- `DiggerMan Music Catalogue.mp4` — catalogue promo candidate (1,913,310 bytes).
+- `DiggerMan Music Catalogue2.mp4` — alternate catalogue promo candidate (7,033,488 bytes).
+- `Black Green and White Modern Media Kit.mp4` — EPK/brand video candidate.
+- `Ngempel Umuntu.mp4` — possible music-video candidate; size and content not yet verified.
+- `20261115_145558.mp4` — large unidentified video; review before use.
+- `output_720x1280.mp4` — possible vertical video; review before use.
 
-The media library currently has **no DiggerMan-owned music promo video clips**. Add approved MP4/MOV clips to the media library before the agent attempts TikTok videos, Instagram Reels, or YouTube uploads. Music clips must use artist-authorized audio and approved visuals. Do not rip audio from Spotify, YouTube Music, or other streaming services.
+Music videos are permitted in this library. Before publication, verify DiggerMan's ownership or permission for the video and every audio/visual element. Compare alternate versions and avoid duplicate uploads. Do not extract audio from Spotify, YouTube Music or another streaming service.
+
+## Platform readiness
+
+- Facebook: image posts are ready; video publishing requires a public MP4/MOV URL.
+- Instagram: feed images are ready; Reels require a public MP4/MOV URL.
+- Threads: image posts are ready; video publishing requires a public MP4/MOV URL.
+- TikTok: Windsor currently exposes video publishing only; requires a public MP4/MOV URL and TikTok's public-posting approval.
+- YouTube: requires a video URL and an upload-capable connected action.
 
 ## Preservation rule
 
