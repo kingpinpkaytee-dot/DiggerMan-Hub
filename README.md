@@ -9,6 +9,7 @@ A command workspace for DiggerMan / The Kingpin Entertainment's catalogue market
 - Dark command-center UI with sidebar navigation.
 - Media Library backed by the add-only `media/asset-library.json` manifest.
 - Public Cloudinary image URLs for approved artwork and social creative.
+- Secure direct-to-Cloudinary video intake from the browser, with server-side signatures and a quarantined review folder.
 - Buffer GraphQL channel discovery and secure draft creation.
 - Compose flow saves drafts to Buffer without scheduling or publishing them.
 - Starter screens for Inbox, Schedule and Channels.
@@ -37,6 +38,18 @@ Set these server-only values in `.env.local`:
 - `BUFFER_DRAFT_SECRET`: a separate, long random secret that protects Hub's Buffer channel and draft endpoints.
 
 The Compose page asks for the Hub draft secret when connecting. The Buffer API key stays on the server and is never sent to the browser.
+
+## Cloudinary video intake
+
+Set these additional values as server-only environment variables in local development and the deployment environment:
+
+- `CLOUDINARY_CLOUD_NAME`
+- `CLOUDINARY_API_KEY`
+- `CLOUDINARY_API_SECRET`
+
+The Media Library uses the existing `BUFFER_DRAFT_SECRET` bearer key to authorize upload-signature requests. The server signs a fixed review-inbox destination and review-only tags; the browser uploads file bytes directly to Cloudinary. The API secret is never returned to the browser. Supported inputs are MP4, MOV and WebM up to 100 MB per file.
+
+All uploads are tagged `review-required` and `not-approved-for-publication`. They remain quarantined and do not automatically enter Compose, Buffer, or any social publishing workflow. An upload only stores the video in Cloudinary; a separate manual review and explicit manifest approval are still required before automation can use it. Configure the Cloudinary environment variables before attempting uploads. The uploader is part of the draft PR and is not available on production until the change is reviewed, merged and deployed.
 
 **Safety:** Compose creates Buffer drafts only (`saveToDraft: true`). It does not schedule or publish. Review captions, artwork, release status, rights and platform formatting in Buffer before scheduling. Do not deploy the current dashboard publicly without adding real user authentication and per-user authorization.
 
