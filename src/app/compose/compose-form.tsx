@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type FormEvent } from "react";
 
 type Channel = {
   id: string;
@@ -59,7 +59,7 @@ export default function ComposeForm({ assets }: { assets: LibraryAsset[] }) {
     }
   }
 
-  async function saveDraft(event: React.FormEvent<HTMLFormElement>) {
+  async function saveDraft(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setSaving(true);
     setError("");
