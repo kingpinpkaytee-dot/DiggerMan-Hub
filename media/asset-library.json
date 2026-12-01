@@ -275,6 +275,126 @@
         "EPK release gallery"
       ],
       "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+    },
+    {
+      "id": "riverlea-extensionz-artwork",
+      "title": "DiggerMan riverlea extensionz artwork release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094774/diggerman/gallery/releases/riverlea-extensionz.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+    },
+    {
+      "id": "gorilla-zone-ep-artwork",
+      "title": "DiggerMan gorilla zone ep artwork release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094730/diggerman/gallery/releases/gorilla-zone-ep.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+    },
+    {
+      "id": "darker-shades-artwork",
+      "title": "DiggerMan darker shades artwork release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094692/diggerman/gallery/releases/darker-shades.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+    },
+    {
+      "id": "sky-artwork",
+      "title": "DiggerMan sky artwork release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094498/diggerman/gallery/releases/sky.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+    },
+    {
+      "id": "native-language-artwork",
+      "title": "DiggerMan native language artwork release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094467/diggerman/gallery/releases/native-language.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+    },
+    {
+      "id": "sun-raze-ep-artwork",
+      "title": "DiggerMan sun raze ep artwork release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094436/diggerman/gallery/releases/sun-raze-ep.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+    },
+    {
+      "id": "no-looking-back-album-1-artwork",
+      "title": "DiggerMan NO LOOKING BACK album 1 artwork — Acer source release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090510/diggerman/gallery/releases/no-looking-back-album-1.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+    },
+    {
+      "id": "diggerman-sega-3000x3000-artwork",
+      "title": "DiggerMan DiggerMan SEGA release artwork release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090349/diggerman/gallery/releases/diggerman-sega-3000x3000.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
     }
   ],
   "video_assets": [
