@@ -55,3 +55,19 @@ Music videos are permitted in this library. Before publication, verify DiggerMan
 ## Preservation rule
 
 Add new approved assets only. Never delete or replace existing website images or approved Cloudinary references without explicit instruction.
+
+
+## Additional Acer artwork imports — 1 December 2026
+
+- [DiggerMan Street Ballin release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796092377/diggerman/gallery/releases/street-ballin.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm current release campaign status before making date or availability claims.
+- [DiggerMan My Love Letter release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796092348/diggerman/gallery/releases/my-love-letter.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm current release status before promotional claims.
+- [DiggerMan Immortal release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796092977/diggerman/gallery/releases/diggerman-immortal.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm release status before promotional claims.
+- [DiggerMan One Man Show release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796093010/diggerman/gallery/releases/one-man-show.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm release status before promotional claims.
+- [DiggerMan Fairy Tales release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796093043/diggerman/gallery/releases/fairy-tales.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm release status before promotional claims.
+- [DiggerMan Night Life vertical artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796092936/diggerman/gallery/social/diggerman/gallery/social/night-life-vertical.jpg) — 1080x1920 JPG; Imported from Acer Downloads. 9:16 portrait artwork; inspect visual copy and claims before publishing.
+- [DiggerMan Ingelosi vertical artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796093171/diggerman/gallery/social/ingelosi-vertical.jpg) — 1080x1920 JPG; Imported from Acer Downloads. 9:16 portrait artwork; inspect visual copy and claims before publishing.
+- [DiggerMan Genesis Flow release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796093239/diggerman/gallery/releases/genesis-flow.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm release status before promotional claims.
+- [DiggerMan Earth Child release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796093296/diggerman/gallery/releases/earth-child.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm release status before promotional claims.
+- [DiggerMan House Groove Exodus II release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796093397/diggerman/gallery/releases/house-groove-exodus-ii.jpg) — 3000x3000 JPG; Imported from Acer Downloads. Confirm release status before promotional claims.
+
+All new assets are additive. Existing site imagery and Cloudinary references were preserved. Artwork with unverified release status is available for archive/catalogue storytelling, not date-specific promotion until checked.
