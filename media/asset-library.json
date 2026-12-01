@@ -95,19 +95,93 @@
         "Riverlea music-culture storytelling"
       ],
       "notes": "Cultural/archive context image. Do not imply pictured individuals endorse the artist."
+    },
+    {
+      "id": "celestial-signal-ep-cover",
+      "title": "DiggerMan CELESTIAL SIGNAL EP cover artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090480/diggerman/gallery/releases/celestial-signal-ep-cover.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. EP cover artwork; use for catalogue discovery."
+    },
+    {
+      "id": "no-looking-back-album-2-artwork",
+      "title": "DiggerMan NO LOOKING BACK album 2 artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090542/diggerman/gallery/releases/no-looking-back-album-2.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "NO LOOKING BACK campaign"
+      ],
+      "notes": "Imported from Acer Downloads into Cloudinary. Use release-date language only when confirmed by distributor."
     }
   ],
   "video_assets": [],
   "blockers": [
-    "No DiggerMan-owned MP4/MOV music promo clips are currently present in the connected Cloudinary media library or this repository's media folders.",
-    "TikTok video publishing and YouTube uploads need actual video files; static artwork alone is insufficient for those workflows.",
-    "For music-led videos, supply an artist-authorized audio master or excerpt plus approved visual footage/artwork. Do not extract or download audio from streaming services."
+    "Acer Downloads contains several potential DiggerMan MP4/MOV assets, but they have not yet been transferred to public Cloudinary delivery URLs.",
+    "Do not attempt social video publication from local Acer paths; video files must first be uploaded to a public media CDN.",
+    "Music videos are permitted for the DiggerMan Hub. Before public posting, verify the artist owns or is authorised to distribute the video and all included audio/visual elements.",
+    "Do not rip audio from Spotify, YouTube Music or other streaming services."
   ],
   "platform_readiness": {
-    "facebook": "Ready for image posts using public HTTPS image URLs; video posts need an MP4/MOV.",
-    "instagram": "Ready for feed image posts using publicly accessible JPEGs; Reels need MP4/MOV video.",
-    "threads": "Ready for image posts using public image URLs; video posts need MP4/MOV.",
-    "tiktok": "Windsor connector currently exposes video posting only; needs an MP4/MOV asset and its existing public-posting approval limitation remains.",
-    "youtube": "Needs an MP4/MOV video file; use artwork as a thumbnail/visual, not as a substitute for a video."
-  }
+    "facebook": "Ready for image posts using public HTTPS image URLs; video posts require public MP4/MOV URLs.",
+    "instagram": "Ready for feed image posts using public JPEG URLs; Reels require public MP4/MOV URLs.",
+    "threads": "Ready for image posts using public image URLs; video posts require public MP4/MOV URLs.",
+    "tiktok": "Windsor connector currently exposes video publishing only; requires public MP4/MOV URL and TikTok public-posting approval.",
+    "youtube": "Requires an accessible MP4/MOV video URL and an available upload-capable connector."
+  },
+  "local_video_candidates": [
+    {
+      "filename": "Insindiso_Akukho_Okunye_YellowHat_MV.mp4",
+      "size_bytes": 11179263,
+      "status": "on_acer_not_yet_uploaded",
+      "notes": "Music-video candidate; verify ownership/permissions, duration, codec and visual content before publishing."
+    },
+    {
+      "filename": "Baby_lyricsvideo_v_2.mp4",
+      "size_bytes": 5824745,
+      "status": "on_acer_not_yet_uploaded",
+      "notes": "Lyric-video candidate; compare with v_5 before choosing."
+    },
+    {
+      "filename": "Baby_lyricsvideo_v_5.mp4",
+      "size_bytes": 5528893,
+      "status": "on_acer_not_yet_uploaded",
+      "notes": "Alternative lyric-video candidate; compare with v_2 before choosing."
+    },
+    {
+      "filename": "CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4",
+      "size_bytes": 13916533,
+      "status": "on_acer_not_yet_uploaded",
+      "notes": "Visual/video candidate; verify whether final branded DiggerMan promo and licensed content."
+    },
+    {
+      "filename": "DiggerMan Music Catalogue.mp4",
+      "size_bytes": 1913310,
+      "status": "on_acer_not_yet_uploaded",
+      "notes": "Catalogue promo candidate; inspect video/audio and branding."
+    },
+    {
+      "filename": "DiggerMan Music Catalogue2.mp4",
+      "size_bytes": 7033488,
+      "status": "on_acer_not_yet_uploaded",
+      "notes": "Alternative catalogue promo candidate; compare with first version."
+    },
+    {
+      "filename": "Black Green and White Modern Media Kit.mp4",
+      "status": "on_acer_not_yet_uploaded",
+      "notes": "EPK/brand presentation candidate; verify video content."
+    }
+  ]
 }
