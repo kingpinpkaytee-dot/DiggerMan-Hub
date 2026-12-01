@@ -10,7 +10,13 @@ This document separates the assets, connected accounts and publishing paths that
 - Public media delivery uses Cloudinary HTTPS URLs.
 - Existing Cloudinary references are preserved; the library is add-only.
 - The existing catalogue promo MP4 remains `review_required` pending a visual, audio, claim and rights review.
-- Local-only MP4 candidates remain on the Acer and must not be treated as CDN-ready.
+- The existing Cloudinary catalogue promo is public-downloadable but now tagged `review-required` and `not-approved-for-publication`; Cloudinary context blocks automation until manual approval.
+- The Acer video audit used FFmpeg metadata plus sampled frames. It is a preliminary screen, not a full rights clearance or frame-by-frame approval.
+- Best local vertical promo candidate: `DiggerMan Music Catalogue2.mp4` (1080×1920, H.264/AAC, 30 fps, 8 seconds); sampled frames show DiggerMan in black/gold, brand slogan and Spotify/community end card.
+- Other local candidates: the black/green DiggerMan media-kit video (794×1122, 2:03); two `Baby` lyric-video versions (1920×1080, 15 fps); `Insindiso Akukho Okunye YellowHat MV` (1080×1080, 2:57); and the portrait-based Gospel MV (1080×1080, 2:57).
+- Hold `CELESTIAL_SIGNAL...` (Rizzle watermark) and `output_720x1280.mp4` (actual 1280×720 landscape with Renderforest watermark) pending licence and creative review. Exclude `Ngempel Umuntu.mp4` from the promo queue because sampled frames show selfie/talking-head content without clear campaign branding.
+- The two YellowHat copies have identical SHA-256 hashes; retain only one.
+- **Upload blocker:** Cloudinary's connector cannot access Acer-local Windows paths. A direct local-path upload was rejected as an unsupported source URL, and no local Cloudinary API credentials/upload preset were found in the checked project environment. The new candidates are recorded in the manifest as local-only, not uploaded.
 
 ## 2. Connected publishing accounts discovered in Windsor.ai
 
