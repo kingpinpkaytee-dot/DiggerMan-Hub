@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "library": "DiggerMan Hub — Social Publishing Media",
+  "repository": "https://github.com/kingpinpkaytee-dot/DiggerMan-Hub",
+  "updated_at": "2026-12-01",
+  "delivery": "Public HTTPS Cloudinary CDN URLs; each asset is downloadable and may be passed directly to supported social publishing APIs.",
+  "policy": "Add-only. Do not delete or replace existing website imagery or approved Cloudinary references. Use each asset only for the campaign stated.",
+  "assets": [
+    {
+      "id": "diggerman-artist-portrait",
+      "title": "DiggerMan preferred artist portrait",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "2048x1893",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1788914912/diggerman/site-backups/2026-09-09/diggerman-preferred-photo-preserved.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK artist gallery"
+      ],
+      "notes": "Preserved preferred artist photo; use for artist identity and profile-led posts."
+    },
+    {
+      "id": "no-looking-back-artwork",
+      "title": "DiggerMan NO LOOKING BACK double album artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931484/diggerman/seo/no-looking-back-album-artwork.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "release campaign"
+      ],
+      "notes": "Upcoming release artwork. Use release-date language only when confirmed by the distributor."
+    },
+    {
+      "id": "celestial-frequency-2-artwork",
+      "title": "DiggerMan CELESTIAL FREQUENCY 2.0 artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931432/diggerman/seo/celestial-frequency-2-album-artwork.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "catalogue discovery"
+      ],
+      "notes": "Approved catalogue artwork."
+    },
+    {
+      "id": "diggerman-sega-artwork",
+      "title": "DiggerMan SEGA release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931031/diggerman/seo/diggerman-sega-release-artwork.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "catalogue discovery"
+      ],
+      "notes": "Catalogue artwork; verify current release status before promotional claims."
+    },
+    {
+      "id": "kingpin-entertainment-logo",
+      "title": "The Kingpin Entertainment official logo",
+      "type": "image",
+      "format": "png",
+      "dimensions": "1254x1254",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794930968/the-kingpin-entertainment/seo/the-kingpin-entertainment-logo.png",
+      "use": [
+        "Facebook company posts",
+        "Instagram brand graphics",
+        "Threads brand posts",
+        "EPK company identity"
+      ],
+      "notes": "Company logo, not a substitute for DiggerMan artist artwork."
+    },
+    {
+      "id": "riverlea-music-scene",
+      "title": "Riverlea night music scene",
+      "type": "image",
+      "format": "webp",
+      "dimensions": "1376x1824",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931699/the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene.webp",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "Riverlea music-culture storytelling"
+      ],
+      "notes": "Cultural/archive context image. Do not imply pictured individuals endorse the artist."
+    }
+  ],
+  "video_assets": [],
+  "blockers": [
+    "No DiggerMan-owned MP4/MOV music promo clips are currently present in the connected Cloudinary media library or this repository's media folders.",
+    "TikTok video publishing and YouTube uploads need actual video files; static artwork alone is insufficient for those workflows.",
+    "For music-led videos, supply an artist-authorized audio master or excerpt plus approved visual footage/artwork. Do not extract or download audio from streaming services."
+  ],
+  "platform_readiness": {
+    "facebook": "Ready for image posts using public HTTPS image URLs; video posts need an MP4/MOV.",
+    "instagram": "Ready for feed image posts using publicly accessible JPEGs; Reels need MP4/MOV video.",
+    "threads": "Ready for image posts using public image URLs; video posts need MP4/MOV.",
+    "tiktok": "Windsor connector currently exposes video posting only; needs an MP4/MOV asset and its existing public-posting approval limitation remains.",
+    "youtube": "Needs an MP4/MOV video file; use artwork as a thumbnail/visual, not as a substitute for a video."
+  }
+}
