@@ -1,111 +1,164 @@
 /**
- * Buffer API Integration Layer
- * Docs: https://buffer.com/developers/api
- *
- * Ready for when you add an official Buffer access token.
- * All methods are stubs that return typed shapes until BUFFER_ACCESS_TOKEN is set.
+ * Buffer GraphQL integration.
+ * API keys are server-only and must never be exposed to browser code.
+ * This module creates drafts only; scheduling and publishing remain explicit
+ * actions inside Buffer until a separate, authenticated workflow is approved.
  */
 
-const BUFFER_API_BASE = "https://api.bufferapp.com/1";
+const BUFFER_API_URL = "https://api.buffer.com";
 
-export type BufferProfile = {
+export type BufferChannel = {
   id: string;
+  name: string;
+  displayName?: string | null;
   service: string;
-  service_username: string;
-  service_id: string;
-  avatar?: string;
-  formatted_username?: string;
+  type: string;
+  avatar?: string | null;
+  isQueuePaused?: boolean;
+  isDisconnected?: boolean;
+  isLocked?: boolean;
+  hasActiveMemberDevice?: boolean;
 };
 
-export type BufferUpdate = {
-  id: string;
-  text: string;
-  profile_ids: string[];
-  scheduled_at?: number;
-  status?: string;
-  media?: { photo?: string; link?: string };
-};
+type GraphQLError = { message?: string };
+type GraphQLResponse<T> = { data?: T; errors?: GraphQLError[] };
 
-function getToken(): string | null {
-  return process.env.BUFFER_ACCESS_TOKEN || null;
+function getApiKey(): string | null {
+  return process.env.BUFFER_API_KEY?.trim() || null;
 }
 
-async function bufferFetch<T>(
-  path: string,
-  options: RequestInit = {}
-): Promise<T> {
-  const token = getToken();
-  if (!token) {
-    throw new Error(
-      "BUFFER_ACCESS_TOKEN is not set. Add it to .env to enable Buffer integration."
-    );
-  }
+function getOrganizationId(): string | null {
+  return process.env.BUFFER_ORG_ID?.trim() || null;
+}
 
-  const url = `${BUFFER_API_BASE}${path}${path.includes("?") ? "&" : "?"}access_token=${token}`;
-  const res = await fetch(url, {
-    ...options,
+async function bufferGraphQL<T>(query: string, variables?: Record<string, unknown>): Promise<T> {
+  const apiKey = getApiKey();
+  if (!apiKey) throw new Error("BUFFER_API_KEY is not configured on the server.");
+
+  const response = await fetch(BUFFER_API_URL, {
+    method: "POST",
     headers: {
       "Content-Type": "application/json",
-      ...options.headers,
+      Authorization: `Bearer ${apiKey}`,
     },
+    body: JSON.stringify({ query, variables }),
+    cache: "no-store",
+    signal: AbortSignal.timeout(20_000),
   });
 
-  if (!res.ok) {
-    const body = await res.text();
-    throw new Error(`Buffer API error ${res.status}: ${body}`);
+  const payload = (await response.json().catch(() => null)) as GraphQLResponse<T> | null;
+  if (!response.ok) {
+    throw new Error(`Buffer API request failed (${response.status}).`);
   }
-
-  return res.json() as Promise<T>;
-}
-
-export async function getProfiles(): Promise<BufferProfile[]> {
-  return bufferFetch<BufferProfile[]>("/profiles.json");
-}
-
-export async function createUpdate(params: {
-  profile_ids: string[];
-  text: string;
-  scheduled_at?: number;
-  media?: { photo?: string; link?: string };
-  now?: boolean;
-}): Promise<BufferUpdate> {
-  const body = new URLSearchParams();
-  body.set("text", params.text);
-  params.profile_ids.forEach((id) => body.append("profile_ids[]", id));
-  if (params.scheduled_at) body.set("scheduled_at", String(params.scheduled_at));
-  if (params.now) body.set("now", "true");
-  if (params.media?.photo) body.set("media[photo]", params.media.photo);
-  if (params.media?.link) body.set("media[link]", params.media.link);
-
-  const token = getToken();
-  if (!token) throw new Error("BUFFER_ACCESS_TOKEN is not set");
-
-  const res = await fetch(
-    `${BUFFER_API_BASE}/updates/create.json?access_token=${token}`,
-    {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: body.toString(),
-    }
-  );
-
-  if (!res.ok) {
-    const text = await res.text();
-    throw new Error(`Buffer createUpdate failed: ${res.status} ${text}`);
+  if (!payload) throw new Error("Buffer API returned an unreadable response.");
+  if (payload.errors?.length) {
+    throw new Error(payload.errors.map((error) => error.message || "Unknown GraphQL error").join("; "));
   }
-
-  return res.json() as Promise<BufferUpdate>;
-}
-
-export async function getUpdates(
-  profileId: string,
-  status: "pending" | "sent" = "pending"
-): Promise<BufferUpdate[]> {
-  return bufferFetch<BufferUpdate[]>(
-    `/profiles/${profileId}/updates/${status}.json`
-  );
+  if (!payload.data) throw new Error("Buffer API response did not contain data.");
+  return payload.data;
 }
 
 export function isBufferConfigured(): boolean {
-  return Boolean(getToken());
+  return Boolean(getApiKey() && getOrganizationId());
+}
+
+export async function getChannels(): Promise<BufferChannel[]> {
+  const organizationId = getOrganizationId();
+  if (!organizationId) throw new Error("BUFFER_ORG_ID is not configured on the server.");
+
+  const query = `
+    query GetChannels($organizationId: OrganizationId!) {
+      channels(input: { organizationId: $organizationId }) {
+        id
+        name
+        displayName
+        service
+        type
+        avatar
+        isQueuePaused
+        isDisconnected
+        isLocked
+        hasActiveMemberDevice
+      }
+    }
+  `;
+
+  const data = await bufferGraphQL<{ channels: BufferChannel[] }>(query, { organizationId });
+  return data.channels ?? [];
+}
+
+export type DraftAsset = {
+  type: "image" | "video";
+  url: string;
+};
+
+export async function createDraftPost(params: {
+  channelId: string;
+  text: string;
+  asset?: DraftAsset;
+}): Promise<{ id: string; text: string; dueAt?: string | null }> {
+  const channelId = params.channelId.trim();
+  const text = params.text.trim();
+  if (!channelId) throw new Error("Choose a Buffer channel.");
+  if (!text) throw new Error("Post text cannot be empty.");
+
+  const channels = await getChannels();
+  const channel = channels.find((item) => item.id === channelId);
+  if (!channel) throw new Error("The selected channel is not available in this Buffer organization.");
+  if (channel.isDisconnected || channel.isLocked) {
+    throw new Error("This Buffer channel is disconnected or locked and cannot accept drafts.");
+  }
+
+  // Buffer requires notification publishing for Instagram personal profiles
+  // and Facebook Groups. Other channel types use automatic publishing by default.
+  const service = channel.service.toLowerCase();
+  const channelType = channel.type.toLowerCase();
+  const schedulingType =
+    (service === "instagram" && channelType === "profile") ||
+    (service === "facebook" && channelType === "group")
+      ? "notification"
+      : "automatic";
+
+  const assets = params.asset
+    ? params.asset.type === "image"
+      ? [{ image: { url: params.asset.url } }]
+      : [{ video: { url: params.asset.url } }]
+    : [];
+
+  const mutation = `
+    mutation CreateDraftPost($input: CreatePostInput!) {
+      createPost(input: $input) {
+        ... on PostActionSuccess {
+          post {
+            id
+            text
+            dueAt
+          }
+        }
+        ... on MutationError {
+          message
+        }
+      }
+    }
+  `;
+
+  const input: Record<string, unknown> = {
+    channelId,
+    text,
+    schedulingType,
+    mode: "addToQueue",
+    saveToDraft: true,
+  };
+  if (assets.length) input.assets = assets;
+
+  const data = await bufferGraphQL<{
+    createPost: {
+      post?: { id: string; text: string; dueAt?: string | null };
+      message?: string;
+    };
+  }>(mutation, { input });
+
+  if (data.createPost.message) throw new Error(data.createPost.message);
+  if (!data.createPost.post) throw new Error("Buffer did not confirm draft creation.");
+  return data.createPost.post;
 }

@@ -9,12 +9,14 @@ import {
   Calendar,
   Settings,
   Radio,
+  Images,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const nav = [
   { href: "/", label: "Command Center", icon: LayoutDashboard },
   { href: "/compose", label: "Compose", icon: PenSquare },
+  { href: "/library", label: "Media Library", icon: Images },
   { href: "/inbox", label: "Inbox", icon: Inbox },
   { href: "/schedule", label: "Schedule", icon: Calendar },
   { href: "/channels", label: "Channels", icon: Radio },
@@ -61,7 +63,7 @@ export function Sidebar() {
       </nav>
 
       <div className="border-t border-[hsl(var(--border))] p-3 text-[11px] text-[hsl(var(--muted-foreground))]">
-        v0.1.0 · Local SQLite
+        v0.2.0 · Buffer GraphQL drafts
       </div>
     </aside>
   );

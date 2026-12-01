@@ -1,96 +1,50 @@
-# DiggerMan Hub — Social War Room
+# DiggerMan Hub
 
-Command-center dashboard for posting / scheduling across platforms (via Buffer), unified comments + DMs inbox, and multi-channel management.
+A social publishing workspace for DiggerMan and The Kingpin Entertainment.
 
-**Branding:** DiggerMan Hub  
-**Stack:** Next.js 15 (App Router) · TypeScript · Tailwind CSS · shadcn/ui-style components · Prisma + SQLite
+## Current workspace
 
----
+- Next.js App Router, TypeScript and Tailwind.
+- Command Center, Compose, Inbox, Schedule, Channels and Settings screens.
+- Media Library page backed by `media/asset-library.json`.
+- Public release artwork and approved-download URLs are hosted on Cloudinary.
+- Buffer GraphQL integration for server-side channel discovery and draft creation.
+- Native Meta, X, LinkedIn and TikTok OAuth files remain starter scaffolding and are not yet production-ready.
 
-## Features (starter)
+## Local setup
 
-- Dark command-center UI with sidebar navigation
-- Buffer API integration layer (`src/lib/buffer/client.ts`)
-- OAuth provider stubs for Meta, X, LinkedIn, TikTok
-- Prisma schema: Users, SocialAccounts, Posts, Conversations, Messages
-- Pages: Command Center, Compose, Inbox, Schedule, Channels, Settings
+1. Install Node.js and dependencies with `npm install`.
+2. Copy `.env.example` to `.env.local`.
+3. Configure the database and the Buffer values below.
+4. Run `npx prisma db push` and `npm run dev`.
 
-## Quick start
+### Buffer GraphQL setup
 
-```bash
-# 1. Install
-npm install
+The current Buffer API is GraphQL at `https://api.buffer.com`; the legacy `api.bufferapp.com/1` REST client is no longer used by this project.
 
-# 2. Environment
-cp .env.example .env
-# Edit .env — at minimum set DATABASE_URL (already set for SQLite)
+Set these server-only values in `.env.local`:
 
-# 3. Database
-npx prisma db push
-npx prisma generate
+- `BUFFER_API_KEY`: create this in Buffer under Settings → API.
+- `BUFFER_ORG_ID`: the organization ID for the DiggerMan workspace.
+- `BUFFER_DRAFT_SECRET`: a separate, long random secret that protects the Hub's channel and draft API routes.
 
-# 4. Run
-npm run dev
-```
+The Compose page asks for `BUFFER_DRAFT_SECRET` when connecting. The Buffer API key is never sent to the browser. Channel discovery and draft creation are protected by the separate secret. Do not deploy the current dashboard publicly without adding real user authentication and access controls.
 
-Open [http://localhost:3000](http://localhost:3000).
+### Publishing safety
 
-## Buffer setup
+- Compose creates Buffer drafts only (`saveToDraft: true`). It does not schedule or publish posts.
+- Review the caption, chosen artwork, release status, rights and platform formatting in Buffer before scheduling.
+- The video item in the media manifest remains `review_required` and is not offered as a Compose attachment.
+- The media library is add-only. Preserve existing Cloudinary references and do not remove established imagery.
+- Do not store API keys or draft secrets in Git, client-side code, screenshots or chat.
 
-1. Create / use a Buffer account → [buffer.com/developers](https://buffer.com/developers/api)
-2. Generate an access token
-3. Add to `.env`:
+## Media manifest
 
-```
-BUFFER_ACCESS_TOKEN=your_token_here
-```
+`media/asset-library.json` is the automation-facing index for public image and video URLs. `media/READY-TO-POST.md` records imports, review status and platform-specific restrictions.
 
-The client in `src/lib/buffer/client.ts` exposes:
+## Next engineering stages
 
-- `getProfiles()`
-- `createUpdate({ profile_ids, text, scheduled_at?, now? })`
-- `getUpdates(profileId, status)`
-- `isBufferConfigured()`
-
-## Native OAuth (later)
-
-Create developer apps and fill the corresponding keys in `.env`:
-
-| Platform  | Console |
-|-----------|---------|
-| Meta      | https://developers.facebook.com |
-| X         | https://developer.x.com |
-| LinkedIn  | https://www.linkedin.com/developers |
-| TikTok    | https://developers.tiktok.com |
-
-Helpers live in `src/lib/oauth/providers.ts` (`buildAuthUrl`, `isProviderConfigured`, etc.).
-
-## Project structure
-
-```
-src/
-  app/                 # App Router pages
-  components/
-    layout/            # Sidebar, shell
-    ui/                # Button, Card, …
-  lib/
-    buffer/            # Buffer API client
-    oauth/             # Provider configs & auth URL builders
-    prisma.ts          # Prisma client singleton
-    utils.ts           # cn() + helpers
-prisma/
-  schema.prisma        # SQLite models (switchable to Postgres)
-```
-
-## Next steps
-
-1. Wire Compose → Buffer `createUpdate`
-2. Implement OAuth callback routes under `app/api/oauth/[provider]/callback`
-3. Sync Buffer profiles into `SocialAccount`
-4. Build real Inbox with Conversation / Message queries
-5. Optional: Supabase Realtime or Pusher for live updates
-6. Switch Prisma provider to `postgresql` when you move off local SQLite
-
-## License
-
-Private — DiggerMan Hub / The Kingpin Entertainment Pty Ltd
+1. Add authentication and per-user authorization before enabling public deployment.
+2. Add platform-specific post previews and channel validation.
+3. Add a separate, user-confirmed scheduling workflow.
+4. Complete OAuth integrations and inbox/schedule persistence.
