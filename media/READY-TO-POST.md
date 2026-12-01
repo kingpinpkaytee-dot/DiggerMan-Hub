@@ -137,3 +137,20 @@ Acer files were inspected using FFmpeg metadata and sampled contact-sheet frames
 The Cloudinary connector cannot access Acer-local Windows paths. A direct upload attempt using a local path was rejected as an unsupported source URL; no Cloudinary API secret or upload preset was found in the checked project environment. Therefore the above local files have **not** been uploaded. The existing Cloudinary catalogue promo remains public-downloadable but has been tagged `review-required` and `not-approved-for-publication`, with automation explicitly blocked until manual approval.
 
 The manifest records the review queue and local-only status. Automation must only consume entries in `video_assets` with a valid public Cloudinary URL and an explicit approved status. Never publish items from `video_review_queue` or `local_video_candidates`.
+
+
+## Secure video intake added to the draft branch — 1 December 2026
+
+The Media Library now contains a direct browser-to-Cloudinary uploader on the feature branch. The signing endpoint is server-side and requires the existing Hub bearer secret; Cloudinary credentials remain server-only.
+
+- Cloudinary destination: `diggerman/review-inbox`
+- Applied tags: `diggerman`, `acer-import`, `review-required`, `not-approved-for-publication`
+- Context: `review_status=review_required` and `automation=blocked_until_manual_approval`
+- Accepted formats: MP4, MOV and WebM, up to 100 MB per file in the UI.
+- The uploader transfers file bytes directly from the browser to Cloudinary; it does not proxy large media through the Next.js server.
+- Uploading does not add a video to `video_assets`, mark it approved, expose it in Compose, schedule it or publish it. Manual review and a separate manifest update remain mandatory.
+
+Required server-only environment variables:
+`CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` and the existing `BUFFER_DRAFT_SECRET`.
+
+This implementation is in draft PR #1 and is not deployed yet. The existing local video review queue remains unchanged until actual uploads have been completed and individually checked.
