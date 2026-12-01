@@ -10,7 +10,7 @@ type ImageAsset = {
   use?: string[];
   notes?: string;
 };
-type VideoAsset = {
+type VideoReviewAsset = {\n  id: string;\n  filename: string;\n  bytes: number;\n  duration_seconds?: number;\n  width?: number;\n  height?: number;\n  video_codec?: string;\n  audio_codec?: string;\n  assessment: string;\n  status: string;\n  visual_review: string;\n  next_action: string;\n};\ntype VideoAsset = {
   id: string;
   title: string;
   format: string;
@@ -23,7 +23,7 @@ type VideoAsset = {
 
 export default function MediaLibraryPage() {
   const images = mediaLibrary.assets as ImageAsset[];
-  const videos = mediaLibrary.video_assets as VideoAsset[];
+  const videos = mediaLibrary.video_assets as VideoAsset[];\n  const reviewQueue = mediaLibrary.video_review_queue as VideoReviewAsset[];
 
   return (
     <div className="p-6 md:p-8 space-y-7">
@@ -33,7 +33,7 @@ export default function MediaLibraryPage() {
           <h1 className="text-2xl font-bold tracking-tight">DiggerMan Media Library</h1>
         </div>
         <p className="mt-1 text-sm text-[hsl(var(--muted-foreground))]">
-          {images.length} indexed image assets · {videos.length} indexed video assets. Public Cloudinary URLs are ready for permitted publishing workflows.
+          {images.length} indexed image assets · {videos.length} uploaded video asset(s) · {reviewQueue.length} local video review candidates. Only explicitly approved public CDN assets may enter publishing workflows.
         </p>
       </header>
 
