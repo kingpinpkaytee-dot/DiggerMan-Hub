@@ -420,7 +420,10 @@
         "Bluesky video posts",
         "Instagram Reels after a 9:16 re-edit"
       ],
-      "notes": "Owner explicitly authorized ongoing zero-upfront organic campaign use on 2026-12-01; status is Reviewed (owner-approved). Technical profile: 768x1344 (4:7), 8 seconds, H.264/AAC. Use the original asset on compatible vertical-video destinations; create a 9:16 derivative before Instagram Reels. This approval applies only to this asset. Do not make release-date or availability claims unless confirmed by the distributor."
+      "notes": "Owner explicitly authorized ongoing zero-upfront organic campaign use on 2026-12-01; status is Reviewed (owner-approved). Technical profile: 768x1344 (4:7), 8 seconds, H.264/AAC. Use the original asset on compatible vertical-video destinations; create a 9:16 derivative before Instagram Reels. This approval applies only to this asset. Do not make release-date or availability claims unless confirmed by the distributor.",
+      "reviewed_at": "2026-12-01",
+      "approval_basis": "owner_explicit_approval_for_ongoing_zero_upfront_organic_campaign_use",
+      "vidiq_upload_id": "2477dc2d-a330-4135-b7ae-2798dab34dff"
     }
   ],
   "blockers": [
