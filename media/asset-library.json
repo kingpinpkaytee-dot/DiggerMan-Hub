@@ -306,7 +306,8 @@
     "Do not publish any candidate video until its content, audio/visual rights, release claims and platform format are verified.",
     "Do not rip audio from Spotify, YouTube Music or other streaming services.",
     "Additional named and unidentified MP4s were found in OneDrive\\Videos\\DiggerVideos and OneDrive\\Pictures\\Samsung Gallery\\DCIM\\Camera. They remain local-only until reviewed and transferred to Cloudinary.",
-    "Newly imported JPG artwork is available as public CDN media, but the social agent must treat artwork with unverified release status as catalogue-storytelling material only and must not invent release dates or availability."
+    "Newly imported JPG artwork is available as public CDN media, but the social agent must treat artwork with unverified release status as catalogue-storytelling material only and must not invent release dates or availability.",
+    "Additional Acer MP4 candidates are catalogued with verified file sizes but remain local-only; binary transfer to Cloudinary has not succeeded for these files."
   ],
   "platform_readiness": {
     "facebook": "Ready for image posts using public HTTPS image URLs; video posts require public MP4/MOV URLs.",
@@ -392,6 +393,13 @@
       "source": "C:\\Users\\USER\\OneDrive\\Videos",
       "status": "unidentified_review_required",
       "notes": "Unidentified video; inspect before use."
+    },
+    {
+      "filename": "Insindiso_Akukho_Okunye_YellowHat_MV (1).mp4",
+      "size_bytes": 11179263,
+      "status": "duplicate_candidate_review_required",
+      "source": "C:\\Users\\USER\\Downloads",
+      "notes": "Second copy of YellowHat music-video candidate; compare file hashes before upload."
     }
   ]
 }
