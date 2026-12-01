@@ -18,17 +18,20 @@ The automation-facing asset index is [asset-library.json](./asset-library.json).
 ### Riverlea archive
 - [Riverlea night music scene](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931699/the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene.webp)
 
-All links are public HTTPS Cloudinary delivery URLs. The repository stores the manifest and EPK organisation; original media is delivered from Cloudinary. Acer originals are retained and have not been deleted or replaced.
+## Uploaded video — review required
+
+- [DiggerMan Music Catalogue promo (MP4, 768×1344, 8 seconds)](https://res.cloudinary.com/dgeipeicd/video/upload/v1796091169/diggerman/gallery/video/catalogue/diggerman-music-catalogue.mp4)
+
+The video upload succeeded and is publicly downloadable. It is **not yet cleared for publication**: review the actual visuals, music/audio rights, branding and claims before scheduling or posting. The source file remains on the Acer.
 
 ## Acer video candidates — not yet public uploads
 
 The following files were discovered in Acer Downloads. They are not yet available as public CDN URLs, so the automation must not attempt to publish them yet:
 
-- `Insindiso_Akukho_Okunye_YellowHat_MV.mp4` — music-video candidate (11,179,263 bytes).
+- `Insindiso_Akukho_Okunye_YellowHat_MV.mp4` — music-video candidate (11,179,263 bytes); transfer attempt did not complete.
 - `Baby_lyricsvideo_v_2.mp4` — lyric-video candidate (5,824,745 bytes).
 - `Baby_lyricsvideo_v_5.mp4` — alternate lyric-video candidate (5,528,893 bytes).
 - `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4` — video/visual candidate (13,916,533 bytes).
-- `DiggerMan Music Catalogue.mp4` — catalogue promo candidate (1,913,310 bytes).
 - `DiggerMan Music Catalogue2.mp4` — alternate catalogue promo candidate (7,033,488 bytes).
 - `Black Green and White Modern Media Kit.mp4` — EPK/brand video candidate.
 - `Ngempel Umuntu.mp4` — possible music-video candidate; size and content not yet verified.
@@ -40,7 +43,7 @@ Music videos are permitted in this library. Before publication, verify DiggerMan
 ## Platform readiness
 
 - Facebook: image posts are ready; video publishing requires a public MP4/MOV URL.
-- Instagram: feed images are ready; Reels require a public MP4/MOV URL.
+- Instagram: feed images are ready; Reels require a public MP4/MOV URL. Uploaded catalogue promo is 4:7 and may need a 9:16 derivative.
 - Threads: image posts are ready; video publishing requires a public MP4/MOV URL.
 - TikTok: Windsor currently exposes video publishing only; requires a public MP4/MOV URL and TikTok's public-posting approval.
 - YouTube: requires a video URL and an upload-capable connected action.
