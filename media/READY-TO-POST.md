@@ -29,6 +29,10 @@ The video upload succeeded and is publicly downloadable. It is **not yet cleared
 The following files were discovered in Acer Downloads. They are not yet available as public CDN URLs, so the automation must not attempt to publish them yet:
 
 - `Insindiso_Akukho_Okunye_YellowHat_MV.mp4` — music-video candidate (11,179,263 bytes); transfer attempt did not complete.
+- `Insindiso_Akukho_Okunye_Gospel_MV.mp4` — named Gospel music-video candidate in OneDrive DiggerVideos (19,956,341 bytes); not yet transferred.
+- `2026-09-02-115713111.mp4` — unidentified 69.96 MB video in OneDrive DiggerVideos; review before use.
+- `2026-03-09-084144998.mp4` — unidentified 45.14 MB video in OneDrive DiggerVideos; review before use.
+- `2026-06-23-121541001.mp4` — unidentified video in OneDrive Videos; review before use.
 - `Baby_lyricsvideo_v_2.mp4` — lyric-video candidate (5,824,745 bytes).
 - `Baby_lyricsvideo_v_5.mp4` — alternate lyric-video candidate (5,528,893 bytes).
 - `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4` — video/visual candidate (13,916,533 bytes).
