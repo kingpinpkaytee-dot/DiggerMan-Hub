@@ -1,4 +1,5 @@
 import mediaLibrary from "../../../media/asset-library.json";
+import VideoUploadPanel from "./video-upload-panel";
 import { Download, Image as ImageIcon, Video } from "lucide-react";
 
 type ImageAsset = {
@@ -51,6 +52,8 @@ export default function MediaLibraryPage() {
           {images.length} indexed image assets · {videos.length} uploaded video asset(s) · {reviewQueue.length} local video review candidates. Only explicitly approved public CDN assets may enter publishing workflows.
         </p>
       </header>
+
+      <VideoUploadPanel />
 
       <section className="space-y-3">
         <div>
