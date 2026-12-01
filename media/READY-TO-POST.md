@@ -112,3 +112,45 @@ All entries are additive. Prefer canonical artwork IDs in the JSON manifest and 
 - [DiggerMan SEGA release artwork — Acer source copy](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090349/diggerman/gallery/releases/diggerman-sega-3000x3000.jpg) — 3000x3000 JPG; existing SEGA artwork already has a canonical Cloudinary reference, so use the existing canonical entry to avoid duplicate creative rotation.
 
 All entries are additive. Prefer canonical artwork IDs in the JSON manifest and avoid repeatedly posting duplicate copies of the same creative.
+
+
+## Video audit — 1 December 2026
+
+Acer files were inspected using FFmpeg metadata and sampled contact-sheet frames. This is a preliminary visual/technical screen, not a full rights clearance or frame-by-frame content approval.
+
+### Strong promotional candidates — local only, not uploaded
+- `DiggerMan Music Catalogue2.mp4` — 1080×1920, H.264/AAC, 30 fps, 8 seconds, 7,033,488 bytes. Sampled frames show DiggerMan in a black-and-gold suit, DiggerMan branding, “Music. Passion. Legacy.” and a Spotify/community end card. Best new vertical catalogue-promo candidate. Local file remains on Acer.
+- `Black Green and White Modern Media Kit.mp4` — 794×1122, H.264/AAC, 30 fps, 2:03, 7,228,606 bytes. Sampled frames show the DiggerMan portrait and black/green “Visual Artist” media-kit design. Check small text and audio before use.
+- `Baby_lyricsvideo_v_2.mp4` — 1920×1080, H.264/AAC, 15 fps, 1:23.95, 5,824,745 bytes. Landscape lyric video; verify lyric timing and wording against the final master.
+- `Baby_lyricsvideo_v_5.mp4` — 1920×1080, H.264/AAC, 15 fps, 1:19.62, 5,528,893 bytes. Alternative lyric-video edit; compare with v2 and select one canonical version.
+- `Insindiso_Akukho_Okunye_YellowHat_MV.mp4` — 1080×1080, H.264/AAC, 30 fps, 2:57.09, 11,179,263 bytes. Sampled frames show outdoor performance footage with the song title/subtitles. The second copy has the exact same SHA-256 hash; only one copy should ever be uploaded.
+- `Insindiso_Akukho_Okunye_Gospel_MV.mp4` — 1080×1080, H.264/AAC, 30 fps, 2:57.10, 19,956,341 bytes. Sampled frames show a DiggerMan portrait and title overlay; confirm that this is the intended official visual and compare it with YellowHat before use.
+
+### Hold / exclude pending review
+- `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4` — 1280×720, H.264/AAC, 30 fps, 4:59. Sampled frames show a mostly static CELESTIAL SIGNAL card and a visible Rizzle watermark. Hold until source licence, watermark and intended use are confirmed.
+- `output_720x1280.mp4` — actual dimensions 1280×720 (landscape, despite filename), H.264/AAC, 30 fps, 15 seconds. Sampled frames show a Renderforest watermark. Confirm licence and creative/performer approval before any use.
+- `Ngempel Umuntu.mp4` — 720×1478, VP9/AAC, 26.78 fps, 3:37. Sampled frames show selfie/talking-head footage without clear DiggerMan campaign branding; excluded from promotional automation pending user identification.
+- `20261115_145558.mp4` — 1920×1080 HEVC/AAC, 1:52, 168.7 MB. Unidentified camera footage; not uploaded.
+- Other date-coded OneDrive camera recordings remain unidentified and excluded.
+
+### Upload status
+The Cloudinary connector cannot access Acer-local Windows paths. A direct upload attempt using a local path was rejected as an unsupported source URL; no Cloudinary API secret or upload preset was found in the checked project environment. Therefore the above local files have **not** been uploaded. The existing Cloudinary catalogue promo remains public-downloadable but has been tagged `review-required` and `not-approved-for-publication`, with automation explicitly blocked until manual approval.
+
+The manifest records the review queue and local-only status. Automation must only consume entries in `video_assets` with a valid public Cloudinary URL and an explicit approved status. Never publish items from `video_review_queue` or `local_video_candidates`.
+
+
+## Secure video intake added to the draft branch — 1 December 2026
+
+The Media Library now contains a direct browser-to-Cloudinary uploader on the feature branch. The signing endpoint is server-side and requires the existing Hub bearer secret; Cloudinary credentials remain server-only.
+
+- Cloudinary destination: `diggerman/review-inbox`
+- Applied tags: `diggerman`, `acer-import`, `review-required`, `not-approved-for-publication`
+- Context: `review_status=review_required` and `automation=blocked_until_manual_approval`
+- Accepted formats: MP4, MOV and WebM, up to 100 MB per file in the UI.
+- The uploader transfers file bytes directly from the browser to Cloudinary; it does not proxy large media through the Next.js server.
+- Uploading does not add a video to `video_assets`, mark it approved, expose it in Compose, schedule it or publish it. Manual review and a separate manifest update remain mandatory. Cloudinary delivery URLs are public by default; this is a workflow/manifest gate, not private storage. Do not upload confidential media.
+
+Required server-only environment variables:
+`CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` and the existing `BUFFER_DRAFT_SECRET`.
+
+This implementation is in draft PR #1 and is not deployed yet. The existing local video review queue remains unchanged until actual uploads have been completed and individually checked.

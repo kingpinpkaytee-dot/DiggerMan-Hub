@@ -422,12 +422,13 @@
     }
   ],
   "blockers": [
-    "The DiggerMan Music Catalogue promo is uploaded to Cloudinary and has a public HTTPS URL, but remains review_required until its visual content and audio/visual permissions are checked.",
-    "Do not publish any candidate video until its content, audio/visual rights, release claims and platform format are verified.",
-    "Do not rip audio from Spotify, YouTube Music or other streaming services.",
-    "Additional named and unidentified MP4s were found in OneDrive\\Videos\\DiggerVideos and OneDrive\\Pictures\\Samsung Gallery\\DCIM\\Camera. They remain local-only until reviewed and transferred to Cloudinary.",
-    "Newly imported JPG artwork is available as public CDN media, but the social agent must treat artwork with unverified release status as catalogue-storytelling material only and must not invent release dates or availability.",
-    "Additional Acer MP4 candidates are catalogued with verified file sizes but remain local-only; binary transfer to Cloudinary has not succeeded for these files."
+    "The existing DiggerMan Music Catalogue promo is already uploaded to Cloudinary and remains review_required.",
+    "Additional local video candidates have been technically probed and key promotional candidates visually sampled; local source files remain on the Acer and have not been uploaded because the Cloudinary uploader cannot read Acer-local paths and no local Cloudinary API credentials or upload preset were found in the checked project environment.",
+    "Do not publish candidate videos until the artist confirms the final creative, audio/visual rights, lyrics/subtitles, release claims and platform-specific formatting.",
+    "The YellowHat music-video duplicate has an identical SHA-256 hash; retain only one copy.",
+    "The Renderforest-branded output and Rizzle-branded CELESTIAL SIGNAL video require licence/watermark review before use.",
+    "Ngempel Umuntu is excluded from the promotional automation queue because sampled frames show selfie/talking-head footage without clear campaign branding.",
+    "Additional unidentified camera recordings remain local-only and are not eligible for automatic publishing."
   ],
   "platform_readiness": {
     "facebook": "Ready for image posts using public HTTPS image URLs; video posts require public MP4/MOV URLs.",
@@ -438,88 +439,195 @@
   },
   "local_video_candidates": [
     {
-      "filename": "Insindiso_Akukho_Okunye_YellowHat_MV.mp4",
-      "size_bytes": 11179263,
-      "status": "on_acer_not_yet_uploaded",
-      "notes": "Music-video candidate; file transfer attempt did not complete. Verify ownership/permissions, duration, codec and visual content before publishing."
-    },
-    {
-      "filename": "Baby_lyricsvideo_v_2.mp4",
-      "size_bytes": 5824745,
-      "status": "on_acer_not_yet_uploaded",
-      "notes": "Lyric-video candidate; compare with v_5 before choosing."
-    },
-    {
-      "filename": "Baby_lyricsvideo_v_5.mp4",
-      "size_bytes": 5528893,
-      "status": "on_acer_not_yet_uploaded",
-      "notes": "Alternative lyric-video candidate; compare with v_2 before choosing."
-    },
-    {
-      "filename": "CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4",
-      "size_bytes": 13916533,
-      "status": "on_acer_not_yet_uploaded",
-      "notes": "Visual/video candidate; verify whether final branded DiggerMan promo and licensed content."
-    },
-    {
-      "filename": "DiggerMan Music Catalogue2.mp4",
-      "size_bytes": 7033488,
-      "status": "on_acer_not_yet_uploaded",
-      "notes": "Alternative catalogue promo candidate; compare with uploaded catalogue promo."
-    },
-    {
-      "filename": "Black Green and White Modern Media Kit.mp4",
-      "status": "on_acer_not_yet_uploaded",
-      "notes": "EPK/brand presentation candidate; verify video content."
-    },
-    {
-      "filename": "Ngempel Umuntu.mp4",
-      "status": "on_acer_not_yet_uploaded",
-      "notes": "Possible music-video candidate; size and content not yet verified."
-    },
-    {
       "filename": "20261115_145558.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "size_bytes": 168727341,
+      "duration_seconds": 112.23,
+      "width": 1920,
+      "height": 1080,
+      "video_codec": "hevc",
+      "audio_codec": "aac",
       "status": "unidentified_review_required",
-      "notes": "Large unidentified video; review before use."
-    },
-    {
-      "filename": "output_720x1280.mp4",
-      "status": "unidentified_review_required",
-      "notes": "Possible vertical video; review before use."
-    },
-    {
-      "filename": "Insindiso_Akukho_Okunye_Gospel_MV.mp4",
-      "source": "C:\\Users\\USER\\OneDrive\\Videos\\DiggerVideos",
-      "size_bytes": 19956341,
-      "status": "on_acer_not_yet_uploaded",
-      "notes": "Named Gospel music-video candidate. Full video; verify content and rights before CDN upload/publication."
+      "notes": "Large camera file; not visually reviewed or uploaded."
     },
     {
       "filename": "2026-09-02-115713111.mp4",
       "source": "C:\\Users\\USER\\OneDrive\\Videos\\DiggerVideos",
       "size_bytes": 69958449,
+      "duration_seconds": null,
       "status": "unidentified_review_required",
-      "notes": "Large camera/video file; inspect before use."
+      "notes": "Unidentified large video; not visually reviewed or uploaded."
     },
     {
       "filename": "2026-03-09-084144998.mp4",
       "source": "C:\\Users\\USER\\OneDrive\\Videos\\DiggerVideos",
       "size_bytes": 45136295,
+      "duration_seconds": null,
       "status": "unidentified_review_required",
-      "notes": "Unidentified video; inspect before use."
+      "notes": "Unidentified video; not visually reviewed or uploaded."
     },
     {
       "filename": "2026-06-23-121541001.mp4",
       "source": "C:\\Users\\USER\\OneDrive\\Videos",
+      "size_bytes": 75849866,
+      "duration_seconds": null,
       "status": "unidentified_review_required",
-      "notes": "Unidentified video; inspect before use."
+      "notes": "Unidentified video also appears in Samsung Gallery Camera; do not automate without manual identification."
     },
     {
       "filename": "Insindiso_Akukho_Okunye_YellowHat_MV (1).mp4",
-      "size_bytes": 11179263,
-      "status": "duplicate_candidate_review_required",
       "source": "C:\\Users\\USER\\Downloads",
-      "notes": "Second copy of YellowHat music-video candidate; compare file hashes before upload."
+      "size_bytes": 11179263,
+      "status": "duplicate_exact_sha256",
+      "sha256": "7cba93c4de2b48084d334ef721c3e4efa1b535279c8be3162b5aecd430c0aa03",
+      "notes": "Exact SHA-256 duplicate of Insindiso_Akukho_Okunye_YellowHat_MV.mp4; do not upload twice."
+    }
+  ],
+  "video_review_queue": [
+    {
+      "id": "diggerman-music-catalogue-promo-2",
+      "filename": "DiggerMan Music Catalogue2.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "bytes": 7033488,
+      "duration_seconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "frame_rate": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "visual_review": "DiggerMan in black-and-gold suit; includes DiggerMan branding, Music. Passion. Legacy. and Listen on Spotify / Join the Community end card.",
+      "assessment": "strong_vertical_catalogue_promo",
+      "status": "local_only_not_uploaded",
+      "next_action": "Upload to Cloudinary after file transfer is available; retain review_required until final brand/audio check."
+    },
+    {
+      "id": "diggerman-media-kit-video",
+      "filename": "Black Green and White Modern Media Kit.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "bytes": 7228606,
+      "duration_seconds": 123.45,
+      "width": 794,
+      "height": 1122,
+      "frame_rate": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "visual_review": "Repeated DiggerMan portrait and green/black Visual Artist media-kit design.",
+      "assessment": "brand_epk_video_candidate",
+      "status": "local_only_not_uploaded",
+      "next_action": "Check small text readability and audio rights; then consider EPK / Facebook use."
+    },
+    {
+      "id": "celestial-signal-video",
+      "filename": "CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "bytes": 13916533,
+      "duration_seconds": 299,
+      "width": 1280,
+      "height": 720,
+      "frame_rate": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "visual_review": "Mostly static CELESTIAL SIGNAL cover/title card with visible third-party Rizzle watermark.",
+      "assessment": "hold_watermark_and_format_review",
+      "status": "local_only_not_uploaded",
+      "next_action": "Do not automate until watermark, source licence and whether this is intended as a full video are confirmed."
+    },
+    {
+      "id": "baby-lyrics-video-v2",
+      "filename": "Baby_lyricsvideo_v_2.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "bytes": 5824745,
+      "duration_seconds": 83.95,
+      "width": 1920,
+      "height": 1080,
+      "frame_rate": 15,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "visual_review": "Landscape lyric video titled Baby over a night-time car scene; lyrics appear on screen.",
+      "assessment": "lyric_video_candidate",
+      "status": "local_only_not_uploaded",
+      "next_action": "Check every lyric against the master recording and compare with v5 before selecting the canonical version."
+    },
+    {
+      "id": "baby-lyrics-video-v5",
+      "filename": "Baby_lyricsvideo_v_5.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "bytes": 5528893,
+      "duration_seconds": 79.62,
+      "width": 1920,
+      "height": 1080,
+      "frame_rate": 15,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "visual_review": "Alternative Baby landscape lyric video using a similar night-time car visual and on-screen lyrics.",
+      "assessment": "lyric_video_alternative",
+      "status": "local_only_not_uploaded",
+      "next_action": "Compare complete lyric timing and final frame against v2; do not publish both as separate official videos without approval."
+    },
+    {
+      "id": "insindiso-yellowhat-mv",
+      "filename": "Insindiso_Akukho_Okunye_YellowHat_MV.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "bytes": 11179263,
+      "duration_seconds": 177.09,
+      "width": 1080,
+      "height": 1080,
+      "frame_rate": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sha256": "7cba93c4de2b48084d334ef721c3e4efa1b535279c8be3162b5aecd430c0aa03",
+      "visual_review": "Square outdoor performance footage with the title Insindiso Akukho Okunye and subtitle overlay.",
+      "assessment": "music_video_candidate_duplicate_verified",
+      "status": "local_only_not_uploaded",
+      "next_action": "One identical copy only; check audio master and subtitle spelling before public use."
+    },
+    {
+      "id": "insindiso-gospel-mv",
+      "filename": "Insindiso_Akukho_Okunye_Gospel_MV.mp4",
+      "source": "C:\\Users\\USER\\OneDrive\\Videos\\DiggerVideos",
+      "bytes": 19956341,
+      "duration_seconds": 177.1,
+      "width": 1080,
+      "height": 1080,
+      "frame_rate": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "visual_review": "Square video using a DiggerMan portrait and Insindiso Akukho Okunye title overlay.",
+      "assessment": "portrait_based_music_video_candidate",
+      "status": "local_only_not_uploaded",
+      "next_action": "Confirm this is the intended official visual and verify audio/visual rights; check for overlap with YellowHat MV."
+    },
+    {
+      "id": "output-720x1280-renderforest",
+      "filename": "output_720x1280.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "bytes": 5940846,
+      "duration_seconds": 15.03,
+      "width": 1280,
+      "height": 720,
+      "frame_rate": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "visual_review": "Landscape AI-generated Riverlea/performance montage with visible Renderforest watermark; filename does not match actual 16:9 dimensions.",
+      "assessment": "hold_watermark_and_brand_identity_review",
+      "status": "local_only_not_uploaded",
+      "next_action": "Confirm Renderforest licence and whether depicted performer/scene is approved before any automation."
+    },
+    {
+      "id": "ngempel-umuntu-video",
+      "filename": "Ngempel Umuntu.mp4",
+      "source": "C:\\Users\\USER\\Downloads",
+      "bytes": 8454144,
+      "duration_seconds": 217.04,
+      "width": 720,
+      "height": 1478,
+      "frame_rate": 26.78,
+      "video_codec": "vp9",
+      "audio_codec": "aac",
+      "visual_review": "Portrait selfie/talking-head footage; no clear DiggerMan campaign branding visible in sampled frames.",
+      "assessment": "not_verified_as_promotional_content",
+      "status": "excluded_from_automation_queue",
+      "next_action": "Do not upload to the public promotional library unless user confirms its intended use."
     }
   ]
 }

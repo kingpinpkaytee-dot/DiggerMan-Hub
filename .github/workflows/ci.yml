@@ -1,0 +1,44 @@
+name: DiggerMan Hub CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches:
+      - main
+      - campaign/media-library-buffer-graphql
+
+permissions:
+  contents: read
+
+concurrency:
+  group: diggerman-hub-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Install, generate Prisma client and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DATABASE_URL: "file:./dev.db"
+      NEXTAUTH_SECRET: "ci-only-placeholder-secret"
+      BUFFER_DRAFT_SECRET: "ci-only-placeholder-secret"
+      BUFFER_API_KEY: "ci-placeholder"
+      BUFFER_ORG_ID: "ci-placeholder"
+      CLOUDINARY_CLOUD_NAME: "ci-placeholder"
+      CLOUDINARY_API_KEY: "ci-placeholder"
+      CLOUDINARY_API_SECRET: "ci-placeholder"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Generate Prisma client
+        run: npx prisma generate
+      - name: Build Next.js application
+        run: npm run build
