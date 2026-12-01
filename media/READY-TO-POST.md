@@ -99,3 +99,16 @@ These files remain on the Acer and are not public CDN assets. The DiggerMan Musi
 - [DiggerMan SEGA release artwork — Acer source copy](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090349/diggerman/gallery/releases/diggerman-sega-3000x3000.jpg) — 3000x3000 JPG; existing SEGA artwork already has a canonical Cloudinary reference, so use the existing canonical entry to avoid duplicate creative rotation.
 
 All entries are additive. Prefer canonical artwork IDs in the JSON manifest and avoid repeatedly posting duplicate copies of the same creative.
+
+## Additional release-gallery artwork — 1 December 2026
+
+- [DiggerMan Riverlea Extensionz artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796094774/diggerman/gallery/releases/riverlea-extensionz.jpg) — 3000x3000 JPG.
+- [DiggerMan The Gorilla Zone EP artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796094730/diggerman/gallery/releases/gorilla-zone-ep.jpg) — 3000x3000 JPG.
+- [DiggerMan Darker Shades artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796094692/diggerman/gallery/releases/darker-shades.jpg) — 3000x3000 JPG.
+- [DiggerMan SKY artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796094498/diggerman/gallery/releases/sky.jpg) — 3000x3000 JPG.
+- [DiggerMan Native Language artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796094467/diggerman/gallery/releases/native-language.jpg) — 3000x3000 JPG.
+- [DiggerMan Sun Raze EP artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796094436/diggerman/gallery/releases/sun-raze-ep.jpg) — 3000x3000 JPG.
+- [DiggerMan NO LOOKING BACK album 1 artwork — Acer source copy](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090510/diggerman/gallery/releases/no-looking-back-album-1.jpg) — 3000x3000 JPG; same artwork as the previously published NO LOOKING BACK artwork reference, retained as an additional source copy.
+- [DiggerMan SEGA release artwork — Acer source copy](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090349/diggerman/gallery/releases/diggerman-sega-3000x3000.jpg) — 3000x3000 JPG; existing SEGA artwork already has a canonical Cloudinary reference, so use the existing canonical entry to avoid duplicate creative rotation.
+
+All entries are additive. Prefer canonical artwork IDs in the JSON manifest and avoid repeatedly posting duplicate copies of the same creative.
