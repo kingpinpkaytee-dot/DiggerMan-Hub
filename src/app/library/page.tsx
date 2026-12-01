@@ -116,6 +116,30 @@ export default function MediaLibraryPage() {
           Videos marked review_required are not offered as Compose attachments until visual, audio and rights checks are complete.
         </p>
       </section>
+      <section className="space-y-3">
+        <div>
+          <h2 className="text-lg font-semibold">Local video review queue</h2>
+          <p className="text-xs text-[hsl(var(--muted-foreground))]">
+            These files were inspected on the Acer but are not uploaded to Cloudinary. They are not available to the publishing agent.
+          </p>
+        </div>
+        <div className="grid gap-3 md:grid-cols-2">
+          {reviewQueue.map((asset) => (
+            <article key={asset.id} className="rounded-xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-4 space-y-2">
+              <div className="flex items-start justify-between gap-2">
+                <h3 className="text-sm font-semibold break-all">{asset.filename}</h3>
+                <span className="shrink-0 rounded-full border border-amber-500/40 px-2 py-1 text-[10px] uppercase tracking-wide text-amber-400">{asset.status}</span>
+              </div>
+              <p className="text-xs text-[hsl(var(--muted-foreground))]">
+                {asset.width && asset.height ? `${asset.width}×${asset.height}` : "Dimensions pending"} · {asset.duration_seconds ? `${Math.round(asset.duration_seconds)}s` : "duration pending"} · {(asset.bytes / 1024 / 1024).toFixed(2)} MB
+              </p>
+              <p className="text-xs">{asset.visual_review}</p>
+              <p className="text-xs text-[hsl(var(--muted-foreground))]">Next: {asset.next_action}</p>
+              <p className="text-[10px] uppercase tracking-wide text-amber-400">Local only · not publishable</p>
+            </article>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
