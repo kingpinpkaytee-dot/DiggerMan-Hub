@@ -148,7 +148,7 @@ The Media Library now contains a direct browser-to-Cloudinary uploader on the fe
 - Context: `review_status=review_required` and `automation=blocked_until_manual_approval`
 - Accepted formats: MP4, MOV and WebM, up to 100 MB per file in the UI.
 - The uploader transfers file bytes directly from the browser to Cloudinary; it does not proxy large media through the Next.js server.
-- Uploading does not add a video to `video_assets`, mark it approved, expose it in Compose, schedule it or publish it. Manual review and a separate manifest update remain mandatory.
+- Uploading does not add a video to `video_assets`, mark it approved, expose it in Compose, schedule it or publish it. Manual review and a separate manifest update remain mandatory. Cloudinary delivery URLs are public by default; this is a workflow/manifest gate, not private storage. Do not upload confidential media.
 
 Required server-only environment variables:
 `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` and the existing `BUFFER_DRAFT_SECRET`.
