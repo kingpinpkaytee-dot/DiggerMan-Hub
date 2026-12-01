@@ -153,9 +153,9 @@
   ],
   "blockers": [
     "The DiggerMan Music Catalogue promo is uploaded to Cloudinary and has a public HTTPS URL, but remains review_required until its visual content and audio/visual permissions are checked.",
-    "Additional Acer MP4 candidates have been catalogued but are not yet available as public CDN URLs.",
     "Do not publish any candidate video until its content, audio/visual rights, release claims and platform format are verified.",
-    "Do not rip audio from Spotify, YouTube Music or other streaming services."
+    "Do not rip audio from Spotify, YouTube Music or other streaming services.",
+    "Additional named and unidentified MP4s were found in OneDrive\\Videos\\DiggerVideos and OneDrive\\Pictures\\Samsung Gallery\\DCIM\\Camera. They remain local-only until reviewed and transferred to Cloudinary."
   ],
   "platform_readiness": {
     "facebook": "Ready for image posts using public HTTPS image URLs; video posts require public MP4/MOV URLs.",
@@ -214,6 +214,33 @@
       "filename": "output_720x1280.mp4",
       "status": "unidentified_review_required",
       "notes": "Possible vertical video; review before use."
+    },
+    {
+      "filename": "Insindiso_Akukho_Okunye_Gospel_MV.mp4",
+      "source": "C:\\Users\\USER\\OneDrive\\Videos\\DiggerVideos",
+      "size_bytes": 19956341,
+      "status": "on_acer_not_yet_uploaded",
+      "notes": "Named Gospel music-video candidate. Full video; verify content and rights before CDN upload/publication."
+    },
+    {
+      "filename": "2026-09-02-115713111.mp4",
+      "source": "C:\\Users\\USER\\OneDrive\\Videos\\DiggerVideos",
+      "size_bytes": 69958449,
+      "status": "unidentified_review_required",
+      "notes": "Large camera/video file; inspect before use."
+    },
+    {
+      "filename": "2026-03-09-084144998.mp4",
+      "source": "C:\\Users\\USER\\OneDrive\\Videos\\DiggerVideos",
+      "size_bytes": 45136295,
+      "status": "unidentified_review_required",
+      "notes": "Unidentified video; inspect before use."
+    },
+    {
+      "filename": "2026-06-23-121541001.mp4",
+      "source": "C:\\Users\\USER\\OneDrive\\Videos",
+      "status": "unidentified_review_required",
+      "notes": "Unidentified video; inspect before use."
     }
   ]
 }
