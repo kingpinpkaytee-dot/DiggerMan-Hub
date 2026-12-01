@@ -16,7 +16,8 @@ This document separates the assets, connected accounts and publishing paths that
 - Other local candidates: the black/green DiggerMan media-kit video (794×1122, 2:03); two `Baby` lyric-video versions (1920×1080, 15 fps); `Insindiso Akukho Okunye YellowHat MV` (1080×1080, 2:57); and the portrait-based Gospel MV (1080×1080, 2:57).
 - Hold `CELESTIAL_SIGNAL...` (Rizzle watermark) and `output_720x1280.mp4` (actual 1280×720 landscape with Renderforest watermark) pending licence and creative review. Exclude `Ngempel Umuntu.mp4` from the promo queue because sampled frames show selfie/talking-head content without clear campaign branding.
 - The two YellowHat copies have identical SHA-256 hashes; retain only one.
-- **Upload blocker:** Cloudinary's connector cannot access Acer-local Windows paths. A direct local-path upload was rejected as an unsupported source URL, and no local Cloudinary API credentials/upload preset were found in the checked project environment. The new candidates are recorded in the manifest as local-only, not uploaded.
+- **Upload blocker (previous state):** Cloudinary's connector cannot access Acer-local Windows paths. A direct local-path upload was rejected as an unsupported source URL, and no local Cloudinary API credentials/upload preset were found in the checked project environment. The new candidates are recorded in the manifest as local-only, not uploaded.
+- **Uploader implementation:** the current draft branch now includes a server-signed direct browser upload route and Media Library intake panel. It uses `BUFFER_DRAFT_SECRET` for authorization and requires server-only `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY` and `CLOUDINARY_API_SECRET` values. Files are uploaded to `diggerman/review-inbox` with review-required / not-approved tags. It does not approve, register in the automation manifest, or publish videos. The change is not deployed yet.
 
 ## 2. Connected publishing accounts discovered in Windsor.ai
 
@@ -50,6 +51,7 @@ The current feature branch adds:
 - A Compose workflow that can discover Buffer channels and save image-backed or text-only drafts.
 - Server-only Buffer API credentials.
 - A separate bearer secret protecting the Hub's Buffer API routes.
+- A signed Cloudinary video-intake route and browser uploader that quarantines new videos pending manual approval.
 - Draft-only behavior: `saveToDraft: true`. The Compose interface does not schedule or publish.
 
 The feature branch is under draft PR #1. It has not been merged, deployed or locally build-tested yet.
