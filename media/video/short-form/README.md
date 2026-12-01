@@ -1,26 +1,32 @@
-# Short-form music video uploads
+# DiggerMan short-form video intake
 
-Place approved DiggerMan MP4/MOV campaign clips in this folder when they are ready.
+This directory documents the video intake requirements for DiggerMan Hub. Original MP4/MOV files remain on the Acer until a verified public Cloudinary delivery URL has been created.
 
-## Preferred production master
+## Intake rules
+
+1. Keep the original source file unchanged on the Acer.
+2. Check title, duration, dimensions, frame rate, video codec, audio codec and file size.
+3. Review the video and audio for DiggerMan ownership or documented permission, including samples, footage, artwork and people shown.
+4. Compare alternate versions before uploading. Do not publish duplicates.
+5. Upload approved files to Cloudinary under `diggerman/gallery/video/` or a more specific campaign subfolder.
+6. Add the final public HTTPS URL, dimensions, duration, file size, intended platforms and rights notes to `media/asset-library.json`.
+7. Never publish from a local Acer path. The automation may use only validated public HTTPS URLs.
+8. Do not rip or capture audio from Spotify, YouTube Music or other streaming services.
+
+## Preferred social export
+
 - Container: MP4
-- Video codec: H.264
-- Audio codec: AAC
-- Frame rate: 30 fps (23–60 fps supported by TikTok)
-- Aspect ratio: 9:16
-- Resolution: 1080 × 1920
-- Duration: 15–60 seconds for reusable short-form edits
-- Audio: artist-authorized master/excerpt only
-- Visuals: approved DiggerMan artwork, portrait, footage, or EPK media
-- No platform watermarks baked into the master
+- Video: H.264
+- Audio: AAC
+- Vertical short-form: 1080x1920 (9:16)
+- Landscape music video / YouTube: 1920x1080 (16:9) where source quality supports it
+- Keep a high-quality master; create platform-specific derivatives only when needed.
+- Confirm each platform's current duration, file-size and aspect-ratio limits before publishing.
 
-## Reuse
-Prepare a clean master without captions burned in where practical, then create platform-native captions and on-screen text. Keep the full-resolution master available for Instagram Reels, Facebook Reels, TikTok, Threads video, and YouTube Shorts.
+## Candidate files discovered on Acer
 
-## Upload workflow
-1. Add the approved MP4/MOV file to this folder.
-2. Add its public HTTPS delivery URL, filename, duration, aspect ratio, and campaign tag to media/asset-library.json.
-3. Confirm the file can be fetched without login.
-4. Confirm audio and visual rights before the automation publishes it.
+See [READY-TO-POST.md](../../READY-TO-POST.md) and [asset-library.json](../../asset-library.json). Candidate status is not approval to publish: inspect the media and verify rights first.
 
-Do not upload placeholder videos, ripped streaming audio, or assets that have not been approved by the artist.
+## Add-only policy
+
+Never delete, overwrite or replace existing media or website imagery. Upload new versions under distinct public IDs. Do not mark an asset as publish-ready until its CDN URL and rights/format checks are complete.
