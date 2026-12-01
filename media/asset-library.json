@@ -412,29 +412,31 @@
       "bytes": 1913310,
       "url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1796091169/diggerman/gallery/video/catalogue/diggerman-music-catalogue.mp4",
       "playback_url": "https://res.cloudinary.com/dgeipeicd/video/upload/sp_auto/v1796091169/diggerman/gallery/video/catalogue/diggerman-music-catalogue.m3u8",
-      "status": "review_required",
+      "status": "reviewed",
       "use": [
-        "Internal review",
-        "Potential Facebook video post",
-        "Potential Instagram Reel after re-edit to 9:16"
+        "Facebook video posts",
+        "TikTok video posts",
+        "YouTube Shorts / vertical video",
+        "Bluesky video posts",
+        "Instagram Reels after a 9:16 re-edit"
       ],
-      "notes": "Imported from Acer Downloads. Public CDN upload succeeded. Review the actual video, brand claims and music/audio permissions before any public post. Original retained on Acer."
+      "notes": "Owner explicitly authorized ongoing zero-upfront organic campaign use on 2026-12-01; status is Reviewed (owner-approved). Technical profile: 768x1344 (4:7), 8 seconds, H.264/AAC. Use the original asset on compatible vertical-video destinations; create a 9:16 derivative before Instagram Reels. This approval applies only to this asset. Do not make release-date or availability claims unless confirmed by the distributor."
     }
   ],
   "blockers": [
-    "The DiggerMan Music Catalogue promo is uploaded to Cloudinary and has a public HTTPS URL, but remains review_required until its visual content and audio/visual permissions are checked.",
-    "Do not publish any candidate video until its content, audio/visual rights, release claims and platform format are verified.",
+    "The DiggerMan Music Catalogue promo is Reviewed and owner-approved on 2026-12-01 for ongoing zero-upfront organic campaign rotation; only use it on technically compatible destinations and follow each platform's account and publishing-approval gates.",
+    "All other candidate videos remain blocked until their visual content, audio/visual permissions, release claims and platform formats are independently verified and marked approved in this manifest.",
     "Do not rip audio from Spotify, YouTube Music or other streaming services.",
     "Additional named and unidentified MP4s were found in OneDrive\\Videos\\DiggerVideos and OneDrive\\Pictures\\Samsung Gallery\\DCIM\\Camera. They remain local-only until reviewed and transferred to Cloudinary.",
     "Newly imported JPG artwork is available as public CDN media, but the social agent must treat artwork with unverified release status as catalogue-storytelling material only and must not invent release dates or availability.",
     "Additional Acer MP4 candidates are catalogued with verified file sizes but remain local-only; binary transfer to Cloudinary has not succeeded for these files."
   ],
   "platform_readiness": {
-    "facebook": "Ready for image posts using public HTTPS image URLs; video posts require public MP4/MOV URLs.",
-    "instagram": "Ready for feed image posts using public JPEG URLs; Reels require public MP4/MOV URLs.",
-    "threads": "Ready for image posts using public image URLs; video posts require public MP4/MOV URLs.",
-    "tiktok": "Windsor connector currently exposes video publishing only; requires public MP4/MOV URL and TikTok public-posting approval.",
-    "youtube": "Requires an accessible MP4/MOV video URL and an available upload-capable connector."
+    "facebook": "Ready for image posts and approved public MP4/MOV video posts. The Reviewed DiggerMan Music Catalogue promo is available for organic video rotation.",
+    "instagram": "Ready for feed image posts using public JPEG URLs. The Reviewed catalogue promo is 4:7; create and verify a 9:16 derivative before publishing as an Instagram Reel.",
+    "threads": "Ready for image posts using public image URLs. The current Windsor connector exposes image/text posting, not a Threads video-post action; do not route this MP4 to Threads until a supported video action is confirmed.",
+    "tiktok": "The Reviewed DiggerMan Music Catalogue promo (768x1344, 4:7, 8 seconds, H.264/AAC) is approved for organic video rotation. Publish only through an account/tool path that supports public posting; the Windsor TikTok action currently creates private posts, and vidIQ still requires approval of the exact saved batch.",
+    "youtube": "The Reviewed DiggerMan Music Catalogue promo is suitable for a vertical YouTube Shorts/short-form test (8 seconds, 4:7, H.264/AAC). Use an upload-capable route with public visibility at the scheduled time; vidIQ exact-batch approval still applies."
   },
   "local_video_candidates": [
     {
