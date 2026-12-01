@@ -125,6 +125,156 @@
         "NO LOOKING BACK campaign"
       ],
       "notes": "Imported from Acer Downloads into Cloudinary. Use release-date language only when confirmed by distributor."
+    },
+    {
+      "id": "street-ballin-artwork",
+      "title": "DiggerMan Street Ballin release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092377/diggerman/gallery/releases/street-ballin.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads. Confirm current release campaign status before making date or availability claims."
+    },
+    {
+      "id": "my-love-letter-artwork",
+      "title": "DiggerMan My Love Letter release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092348/diggerman/gallery/releases/my-love-letter.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads. Confirm current release status before promotional claims."
+    },
+    {
+      "id": "diggerman-immortal-artwork",
+      "title": "DiggerMan Immortal release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092977/diggerman/gallery/releases/diggerman-immortal.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+    },
+    {
+      "id": "one-man-show-artwork",
+      "title": "DiggerMan One Man Show release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093010/diggerman/gallery/releases/one-man-show.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+    },
+    {
+      "id": "fairy-tales-artwork",
+      "title": "DiggerMan Fairy Tales release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093043/diggerman/gallery/releases/fairy-tales.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+    },
+    {
+      "id": "night-life-vertical-artwork",
+      "title": "DiggerMan Night Life vertical artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "1080x1920",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092936/diggerman/gallery/social/diggerman/gallery/social/night-life-vertical.jpg",
+      "use": [
+        "Instagram Stories",
+        "Facebook Stories",
+        "vertical social artwork",
+        "EPK social gallery"
+      ],
+      "notes": "Imported from Acer Downloads. 9:16 portrait artwork; inspect visual copy and claims before publishing."
+    },
+    {
+      "id": "ingelosi-vertical-artwork",
+      "title": "DiggerMan Ingelosi vertical artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "1080x1920",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093171/diggerman/gallery/social/ingelosi-vertical.jpg",
+      "use": [
+        "Instagram Stories",
+        "Facebook Stories",
+        "vertical social artwork",
+        "EPK social gallery"
+      ],
+      "notes": "Imported from Acer Downloads. 9:16 portrait artwork; inspect visual copy and claims before publishing."
+    },
+    {
+      "id": "genesis-flow-artwork",
+      "title": "DiggerMan Genesis Flow release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093239/diggerman/gallery/releases/genesis-flow.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+    },
+    {
+      "id": "earth-child-artwork",
+      "title": "DiggerMan Earth Child release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093296/diggerman/gallery/releases/earth-child.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+    },
+    {
+      "id": "house-groove-exodus-ii-artwork",
+      "title": "DiggerMan House Groove Exodus II release artwork",
+      "type": "image",
+      "format": "jpg",
+      "dimensions": "3000x3000",
+      "url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093397/diggerman/gallery/releases/house-groove-exodus-ii.jpg",
+      "use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
     }
   ],
   "video_assets": [
@@ -155,7 +305,8 @@
     "The DiggerMan Music Catalogue promo is uploaded to Cloudinary and has a public HTTPS URL, but remains review_required until its visual content and audio/visual permissions are checked.",
     "Do not publish any candidate video until its content, audio/visual rights, release claims and platform format are verified.",
     "Do not rip audio from Spotify, YouTube Music or other streaming services.",
-    "Additional named and unidentified MP4s were found in OneDrive\\Videos\\DiggerVideos and OneDrive\\Pictures\\Samsung Gallery\\DCIM\\Camera. They remain local-only until reviewed and transferred to Cloudinary."
+    "Additional named and unidentified MP4s were found in OneDrive\\Videos\\DiggerVideos and OneDrive\\Pictures\\Samsung Gallery\\DCIM\\Camera. They remain local-only until reviewed and transferred to Cloudinary.",
+    "Newly imported JPG artwork is available as public CDN media, but the social agent must treat artwork with unverified release status as catalogue-storytelling material only and must not invent release dates or availability."
   ],
   "platform_readiness": {
     "facebook": "Ready for image posts using public HTTPS image URLs; video posts require public MP4/MOV URLs.",
