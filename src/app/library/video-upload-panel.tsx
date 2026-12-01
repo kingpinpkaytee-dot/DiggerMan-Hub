@@ -97,7 +97,7 @@ export default function VideoUploadPanel() {
         const asset = uploadData as CloudinaryVideo;
         setRows((current) => current.map((row, rowIndex) =>
           rowIndex === index
-            ? { ...row, state: "uploaded", asset, message: "Uploaded to quarantine; manual review still required." }
+            ? { ...row, state: "uploaded", asset, message: "Uploaded to the review inbox; manual review still required." }
             : row
         ));
       } catch (cause) {
@@ -120,7 +120,7 @@ export default function VideoUploadPanel() {
         <div>
           <h2 className="text-lg font-semibold">Secure video intake</h2>
           <p className="text-xs text-[hsl(var(--muted-foreground))]">
-            Upload selected Acer videos directly from this browser to Cloudinary. Files are quarantined for review, not published.
+            Upload selected Acer videos directly from this browser to Cloudinary. They enter the review workflow and are not added to publishing automation.
           </p>
         </div>
       </div>
@@ -161,7 +161,7 @@ export default function VideoUploadPanel() {
       </p>
 
       <div className="rounded-lg border border-amber-500/30 bg-amber-500/5 p-3 text-xs text-amber-300">
-        Every upload is tagged <strong>review-required</strong> and <strong>not-approved-for-publication</strong>. The API secret never reaches the browser. Uploading does not approve a video, add it to Compose, schedule a post or publish anything.
+        Every upload is tagged <strong>review-required</strong> and <strong>not-approved-for-publication</strong>. The API secret never reaches the browser. These Cloudinary files use public delivery URLs, so this is a workflow/manifest gate—not private storage. Do not upload confidential media. Uploading does not approve a video, add it to Compose, schedule a post or publish anything.
       </div>
 
       {error && <p role="alert" className="text-sm text-red-400">{error}</p>}
@@ -185,7 +185,7 @@ export default function VideoUploadPanel() {
                   </p>
                   {row.asset && (
                     <a href={row.asset.secure_url} target="_blank" rel="noreferrer" className="mt-1 inline-block break-all text-[hsl(var(--primary))] underline">
-                      Open quarantined Cloudinary video
+                      Open Cloudinary review-inbox video
                     </a>
                   )}
                 </div>
