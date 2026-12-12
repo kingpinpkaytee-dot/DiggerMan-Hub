@@ -18,15 +18,19 @@ The automation-facing asset index is [asset-library.json](./asset-library.json).
 ### Riverlea archive
 - [Riverlea night music scene](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931699/the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene.webp)
 
+## Approved Promotional Content for the DiggerMan Music Catalogue
+
+**Owner approval recorded: 12 December 2026.** The owner approved all DiggerMan-owned videos already uploaded to the connected Cloudinary library as of this date for zero-cost organic catalogue promotion. A live Cloudinary inventory check currently returns one DiggerMan video asset; sample/demo videos in the Cloudinary account are excluded.
+
 ## Reviewed video — owner-approved for organic rotation
 
 - [DiggerMan Music Catalogue promo (MP4, 768×1344, 8 seconds)](https://res.cloudinary.com/dgeipeicd/video/upload/v1796091169/diggerman/gallery/video/catalogue/diggerman-music-catalogue.mp4)
 
-**Status: Reviewed — owner-approved on 1 December 2026 for ongoing zero-upfront organic campaign use.** The vidIQ library upload ID is `2477dc2d-a330-4135-b7ae-2798dab34dff`; refresh this existing upload ID when preparing a draft rather than importing another copy. Technical profile: 4:7, 8 seconds, 24 fps, H.264/AAC. Approved for compatible TikTok video, YouTube Shorts/vertical video and Bluesky video use through the vidIQ exact-batch approval workflow. TikTok settings for this exact asset: PUBLIC_TO_EVERYONE, comments enabled, musicUsageConfirmed=true, no paid partnership. YouTube must be public, with accurate metadata and the exact batch approval. The approval applies only to this asset. Instagram Reels require a separately verified 9:16 derivative. Facebook remains on the separate Windsor lane. The current Threads action set does not expose video posting.
+**Status: Reviewed — owner-approved on 12 December 2026 under the Approved Promotional Content for the DiggerMan Music Catalogue campaign.** The vidIQ library upload ID is `2477dc2d-a330-4135-b7ae-2798dab34dff`; refresh this existing upload ID when preparing a draft rather than importing another copy. Technical profile: 4:7, 8 seconds, 24 fps, H.264/AAC. Approved for compatible TikTok video, YouTube Shorts/vertical video and Bluesky video use through the vidIQ exact-batch approval workflow. TikTok settings for this exact asset: PUBLIC_TO_EVERYONE, comments enabled, musicUsageConfirmed=true, no paid partnership. YouTube must be public, with accurate metadata and the exact batch approval. The approval applies only to this asset. Instagram Reels require a separately verified 9:16 derivative. Facebook remains on the separate Windsor lane. The current Threads action set does not expose video posting.
 
-## Acer video candidates — not yet public uploads
+## Local video candidates — not yet uploaded to Cloudinary
 
-The following files were discovered in Acer Downloads. They are not yet available as public CDN URLs, so the automation must not attempt to publish them yet:
+The following files are listed as local-only in the current manifest. The owner’s approval of already-uploaded videos does not create public CDN URLs for these files; the automation must not attempt to publish them until verified Cloudinary uploads are added to the asset manifest:
 
 - `Insindiso_Akukho_Okunye_YellowHat_MV.mp4` — music-video candidate (11,179,263 bytes); transfer attempt did not complete.
 - `Insindiso_Akukho_Okunye_Gospel_MV.mp4` — named Gospel music-video candidate in OneDrive DiggerVideos (19,956,341 bytes); not yet transferred.
@@ -42,7 +46,7 @@ The following files were discovered in Acer Downloads. They are not yet availabl
 - `20261115_145558.mp4` — large unidentified video; review before use.
 - `output_720x1280.mp4` — possible vertical video; review before use.
 
-Music videos are permitted in this library. Before publication, verify DiggerMan's ownership or permission for the video and every audio/visual element. Compare alternate versions and avoid duplicate uploads. Do not extract audio from Spotify, YouTube Music or another streaming service.
+Music videos are permitted in this library. For videos covered by the owner's 12 December 2026 approval, retain the exact uploaded asset and its verified CDN reference. For local-only candidates, complete upload and technical/platform checks before adding them to the approved publishing inventory. Compare alternate versions and avoid duplicate uploads. Do not extract audio from Spotify, YouTube Music or another streaming service.
 
 ## Platform readiness
 
@@ -85,7 +89,7 @@ All new assets are additive. Existing site imagery and Cloudinary references wer
 - `20261115_145558.mp4` — 160.91 MB; Large unidentified video; review before use.
 - `output_720x1280.mp4` — 5.67 MB; Potential vertical-format video; inspect and verify permissions.
 
-These files remain on the Acer and are not public CDN assets. The DiggerMan Music Catalogue promo is the only campaign MP4 from this import batch currently uploaded to Cloudinary. Music videos are permitted; verify ownership, audio/visual rights and final export before upload or public distribution.
+These files remain classified as local-only/not uploaded in the current asset manifest and are not public CDN assets. A live Cloudinary inventory check currently returns only the DiggerMan Music Catalogue promo as a DiggerMan-owned uploaded video; the account's sample/demo videos are excluded. Add each additional video to the public campaign inventory only after a verified Cloudinary upload and platform compatibility checks.
 
 ## Additional release-gallery artwork — 1 December 2026
 
