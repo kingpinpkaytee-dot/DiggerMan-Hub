@@ -450,7 +450,9 @@
     "The live Cloudinary inventory currently returns one DiggerMan video asset: the Music Catalogue promo. Cloudinary sample/demo videos are not DiggerMan assets and are excluded.",
     "Insindiso Akukho Okunye and the other entries in local_video_candidates remain local-only/not uploaded according to the current Hub manifest. They need a verified Cloudinary upload URL and technical/platform checks before they can be added to video_assets or used in publishing.",
     "Do not rip audio from Spotify, YouTube Music or other streaming services.",
-    "Newly imported JPG artwork with unverified release status is catalogue-storytelling material only; do not invent release dates or availability."
+    "Newly imported JPG artwork with unverified release status is catalogue-storytelling material only; do not invent release dates or availability.",
+    "Owner directive 2026-12-12: HARD HOLD on all DiggerMan video publishing and scheduling until all six required distinct campaign creatives in campaign_video_release_gate are uploaded to public Cloudinary, technically and content verified, and represented by verified 9:16 versions.",
+    "A Bluesky video post remains listed as scheduled for 2026-12-13 19:30 SAST (postId d92aef50-fe5a-47fe-a843-ae29eaddf6c2; publicationId 7f78c4d4-c72f-401a-ace0-d9a15276e8c8). Current vidIQ status and draft-update calls return 'not found'; cancellation is not verified and it must be treated as still scheduled until confirmed cancelled in the publishing interface."
   ],
   "platform_readiness": {
     "facebook": "Ready for image posts and approved public MP4/MOV video posts. The Reviewed DiggerMan Music Catalogue promo is available for organic video rotation.",
@@ -549,8 +551,8 @@
     "name": "Approved Promotional Content for the DiggerMan Music Catalogue",
     "owner_approval_date": "2026-12-12",
     "scope": "The owner has approved all DiggerMan-owned videos already uploaded to the connected Cloudinary library as of 2026-12-12 for zero-cost organic promotion of the DiggerMan Music Catalogue.",
-    "publishing_conditions": "Only DiggerMan-owned assets with a verified public CDN URL are available for publishing. Platform compatibility, account allowlists, accurate metadata, and the existing exact-batch approval workflow still apply. Cloudinary sample/demo assets are excluded.",
-    "availability_note": "The live Cloudinary inventory currently returns one DiggerMan video asset. The Insindiso Akukho Okunye files and other entries in local_video_candidates are still marked local-only/not uploaded in this manifest, so they cannot yet be treated as Hub-hosted or publish-ready."
+    "publishing_conditions": "The owner-approved video scope is now superseded by campaign_video_release_gate: no video may be published or scheduled until all six unique required creatives are uploaded to public Cloudinary, individually reviewed and verified, and each has a verified 9:16 version. Only then may a new exact batch be prepared for review and approval. Zero-cost organic rules, account allowlists, accurate metadata and cadence controls remain active.",
+    "availability_note": "A live Cloudinary inventory check found only the original DiggerMan Music Catalogue promo. Its 9:16 crop is a derivative of the same creative and does not satisfy the owner's new requirement for six distinct campaign creatives. All six required source candidates remain local/not yet uploaded."
   },
   "image_rotation": {
     "schema_version": "1.0",
@@ -1180,5 +1182,94 @@
       "campaign_link": "https://riddimsworld.com/africa/artist/diggerman/",
       "spotify_link": "https://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty"
     }
+  },
+  "campaign_video_release_gate": {
+    "status": "HARD_HOLD_ACTIVE",
+    "owner_directive_date": "2026-12-12",
+    "purpose": "Stop repeated catalogue-video distribution and restore creative variety before video posting resumes.",
+    "publishing_allowed": false,
+    "scheduling_allowed": false,
+    "rule": "No DiggerMan video may be published, scheduled, cross-posted, or reused on any campaign account until every required unique campaign creative below has a verified public Cloudinary original and a verified 9:16 (1080x1920 MP4) version, with content, ownership/rights, audio/video integrity, duplicate status and platform suitability reviewed.",
+    "required_creatives": [
+      {
+        "id": "yellowhat-music-video",
+        "filename": "Insindiso_Akukho_Okunye_YellowHat_MV.mp4",
+        "upload_status": "not_uploaded",
+        "public_cloudinary_original_verified": false,
+        "vertical_9x16_verified": false,
+        "review_status": "pending"
+      },
+      {
+        "id": "baby-lyrics-video-v5",
+        "filename": "Baby_lyricsvideo_v_5.mp4",
+        "upload_status": "not_uploaded",
+        "public_cloudinary_original_verified": false,
+        "vertical_9x16_verified": false,
+        "review_status": "pending"
+      },
+      {
+        "id": "celestial-signal-video",
+        "filename": "CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4",
+        "upload_status": "not_uploaded",
+        "public_cloudinary_original_verified": false,
+        "vertical_9x16_verified": false,
+        "review_status": "pending"
+      },
+      {
+        "id": "kingpin-media-kit-video",
+        "filename": "Black Green and White Modern Media Kit.mp4",
+        "upload_status": "not_uploaded",
+        "public_cloudinary_original_verified": false,
+        "vertical_9x16_verified": false,
+        "review_status": "pending"
+      },
+      {
+        "id": "ngempel-umuntu-video",
+        "filename": "Ngempel Umuntu.mp4",
+        "upload_status": "not_uploaded",
+        "public_cloudinary_original_verified": false,
+        "vertical_9x16_verified": false,
+        "review_status": "pending"
+      },
+      {
+        "id": "insindiso-gospel-music-video",
+        "filename": "Insindiso_Akukho_Okunye_Gospel_MV.mp4",
+        "upload_status": "not_uploaded",
+        "public_cloudinary_original_verified": false,
+        "vertical_9x16_verified": false,
+        "review_status": "pending"
+      }
+    ],
+    "excluded_from_required_set_until_review": [
+      {
+        "filename": "Baby_lyricsvideo_v_2.mp4",
+        "reason": "Alternate version; V5 is the selected candidate for initial review."
+      },
+      {
+        "filename": "DiggerMan Music Catalogue2.mp4",
+        "reason": "Alternative catalogue-promo creative; excluded from the replacement set to avoid repeating the catalogue-promo concept."
+      },
+      {
+        "filename": "Insindiso_Akukho_Okunye_YellowHat_MV (1).mp4",
+        "reason": "Duplicate candidate copy; do not upload unless file-hash comparison proves it is materially different."
+      },
+      {
+        "filename": "20261115_145558.mp4",
+        "reason": "Unidentified media; requires separate content review before it can enter the campaign candidate set."
+      },
+      {
+        "filename": "output_720x1280.mp4",
+        "reason": "Unidentified media; requires separate content review before it can enter the campaign candidate set."
+      }
+    ],
+    "release_criteria": [
+      "Every required creative has a successful public Cloudinary upload and a readable HTTPS CDN URL.",
+      "Each uploaded original is technically checked for dimensions, duration, container, video/audio codecs and playable integrity.",
+      "Each required creative has its own Cloudinary 9:16 MP4 derivative verified at 1080x1920, or a source verified as natively 9:16 with a dedicated approved vertical asset.",
+      "The visual content, audio, ownership/rights, campaign suitability and duplicate status are reviewed.",
+      "The Hub manifest records original and derivative public URLs and verified technical metadata for all six required creatives.",
+      "Only after all criteria are met may a new video posting batch be prepared for exact review and approval."
+    ],
+    "note": "The existing catalogue promo and its 9:16 crop do not satisfy this gate because they are one repeated creative, not two distinct videos."
   }
 }
