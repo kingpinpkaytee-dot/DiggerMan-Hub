@@ -1,6 +1,6 @@
-## Campaign video upload progress — 12 December 2026
+## Campaign video upload progress — 13 December 2026
 
-**All six of six distinct campaign source candidates are now uploaded to public Cloudinary, and all six have verified 1080×1920 MP4 vertical derivatives.**
+**All six of six distinct campaign source candidates are now uploaded to public Cloudinary, and all six have verified 1080×1920 MP4 vertical derivatives. The technical upload/conversion requirement is complete.**
 
 | Creative | Public Cloudinary original | Verified 9:16 derivative |
 |---|---|---|
@@ -13,7 +13,7 @@
 
 Each derivative uses a black padded 9:16 canvas where needed, preserving the full source frame instead of cropping off picture or lyric content. All original Cloudinary records and derivative dimensions are recorded in `asset-library.json`.
 
-**Preparation status: 6/6 originals uploaded; 6/6 vertical derivatives verified.** Technical verification is complete. Final lyric accuracy, visual-content, ownership/rights and campaign-suitability reviews remain pending. This upload operation did not publish or schedule any videos. Keep the HARD HOLD in force until those reviews are completed and a separate exact posting batch is reviewed and authorized.
+**Preparation status: 6/6 originals uploaded; 6/6 vertical derivatives verified.** Technical verification is complete. Final lyric accuracy, visual-content, ownership/rights and campaign-suitability reviews remain pending. This upload operation did not publish or schedule any videos. Keep video publishing and scheduling disabled until those reviews are completed and a separate exact posting batch is reviewed and authorized.
 
 # 🚫 ACTIVE OWNER DIRECTIVE — VIDEO CAMPAIGN HARD HOLD (12 DECEMBER 2026)
 
