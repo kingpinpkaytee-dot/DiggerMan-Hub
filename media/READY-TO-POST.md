@@ -1,3 +1,23 @@
+# 🚫 ACTIVE OWNER DIRECTIVE — VIDEO CAMPAIGN HARD HOLD (12 DECEMBER 2026)
+
+**NO DiggerMan video content may be published, scheduled, cross-posted, or reused until every distinct required campaign creative listed in [campaign_video_release_gate](./asset-library.json) has been uploaded to public Cloudinary, technically and content verified, and has its own verified 9:16 (1080x1920 MP4) version.** This directive supersedes the earlier 12 December approval of the previously uploaded catalogue promo for all future video distribution.
+
+The current gate contains six distinct source candidates:
+1. `Insindiso_Akukho_Okunye_YellowHat_MV.mp4`
+2. `Baby_lyricsvideo_v_5.mp4`
+3. `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4`
+4. `Black Green and White Modern Media Kit.mp4`
+5. `Ngempel Umuntu.mp4`
+6. `Insindiso_Akukho_Okunye_Gospel_MV.mp4`
+
+For each creative, record its public Cloudinary original URL, file integrity and media metadata, content/rights review, and verified 9:16 derivative URL before clearing the gate. A crop of the old catalogue promo does not count as a distinct creative. Duplicate or alternative files remain excluded unless separately reviewed.
+
+**No video scheduling or publishing is permitted while the gate status is `HARD_HOLD_ACTIVE`.** Image-only catalogue rotation remains a separate lane and must continue to follow its own cadence and anti-duplication rules.
+
+**Outstanding scheduled item:** a Bluesky video post is still listed for 13 December 2026 at 19:30 SAST. Its cancellation could not be verified through the available vidIQ status/edit calls. Treat it as still scheduled until cancellation is confirmed in the publishing interface.
+
+---
+
 # DiggerMan — Ready-to-Post Media Library
 
 The automation-facing asset index is [asset-library.json](./asset-library.json).
