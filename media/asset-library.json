@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "library": "DiggerMan Hub — Social Publishing Media",
   "repository": "https://github.com/kingpinpkaytee-dot/DiggerMan-Hub",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-12",
   "delivery": "Public HTTPS Cloudinary CDN URLs; each asset is downloadable and may be passed directly to supported social publishing APIs.",
   "policy": "Add-only. Do not delete or replace existing website imagery or approved Cloudinary references. Use each asset only for the campaign stated.",
   "assets": [
@@ -400,7 +400,7 @@
   "video_assets": [
     {
       "id": "diggerman-music-catalogue-promo",
-      "title": "DiggerMan Music Catalogue promo",
+      "title": "Approved Promotional Content for the DiggerMan Music Catalogue — Music Catalogue Promo",
       "type": "video",
       "format": "mp4",
       "dimensions": "768x1344",
@@ -420,19 +420,19 @@
         "Bluesky video posts",
         "Instagram Reels after a 9:16 re-edit"
       ],
-      "notes": "Owner explicitly authorized ongoing zero-upfront organic campaign use on 2026-12-01; status is Reviewed (owner-approved). Technical profile: 768x1344 (4:7), 8 seconds, H.264/AAC. Use the original asset on compatible vertical-video destinations; create and verify a 9:16 derivative before Instagram Reels. This approval applies only to this asset. Do not make release-date or availability claims unless confirmed by the distributor.",
-      "reviewed_at": "2026-12-01",
-      "approval_basis": "owner_explicit_approval_for_ongoing_zero_upfront_organic_campaign_use",
-      "vidiq_upload_id": "2477dc2d-a330-4135-b7ae-2798dab34dff"
+      "notes": "Owner approved existing DiggerMan-owned videos already uploaded to the connected Cloudinary library on 2026-12-12 for zero-cost organic catalogue promotion. This asset is verified as an uploaded public Cloudinary video (768x1344, 4:7, 8 seconds, H.264/AAC). Use only on compatible destinations. Instagram Reels require a separately verified 9:16 derivative. Do not make release-date or availability claims unless confirmed by the distributor.",
+      "reviewed_at": "2026-12-12",
+      "approval_basis": "owner_explicit_approval_for_existing_uploaded_diggerman_videos_on_2026-12-12",
+      "vidiq_upload_id": "2477dc2d-a330-4135-b7ae-2798dab34dff",
+      "campaign_label": "Approved Promotional Content for the DiggerMan Music Catalogue"
     }
   ],
   "blockers": [
-    "The DiggerMan Music Catalogue promo is Reviewed and owner-approved on 2026-12-01 for ongoing zero-upfront organic campaign rotation; only use it on technically compatible destinations and follow each platform's account and publishing-approval gates.",
-    "All other candidate videos remain blocked until their visual content, audio/visual permissions, release claims and platform formats are independently verified and marked approved in this manifest.",
+    "Owner approval for existing DiggerMan-owned videos already uploaded to the connected Cloudinary library was recorded on 2026-12-12 for zero-cost organic DiggerMan Music Catalogue promotion.",
+    "The live Cloudinary inventory currently returns one DiggerMan video asset: the Music Catalogue promo. Cloudinary sample/demo videos are not DiggerMan assets and are excluded.",
+    "Insindiso Akukho Okunye and the other entries in local_video_candidates remain local-only/not uploaded according to the current Hub manifest. They need a verified Cloudinary upload URL and technical/platform checks before they can be added to video_assets or used in publishing.",
     "Do not rip audio from Spotify, YouTube Music or other streaming services.",
-    "Additional named and unidentified MP4s were found in OneDrive\\Videos\\DiggerVideos and OneDrive\\Pictures\\Samsung Gallery\\DCIM\\Camera. They remain local-only until reviewed and transferred to Cloudinary.",
-    "Newly imported JPG artwork is available as public CDN media, but the social agent must treat artwork with unverified release status as catalogue-storytelling material only and must not invent release dates or availability.",
-    "Additional Acer MP4 candidates are catalogued with verified file sizes but remain local-only; binary transfer to Cloudinary has not succeeded for these files."
+    "Newly imported JPG artwork with unverified release status is catalogue-storytelling material only; do not invent release dates or availability."
   ],
   "platform_readiness": {
     "facebook": "Ready for image posts and approved public MP4/MOV video posts. The Reviewed DiggerMan Music Catalogue promo is available for organic video rotation.",
@@ -526,5 +526,12 @@
       "source": "C:\\Users\\USER\\Downloads",
       "notes": "Second copy of YellowHat music-video candidate; compare file hashes before upload."
     }
-  ]
+  ],
+  "campaign_approval": {
+    "name": "Approved Promotional Content for the DiggerMan Music Catalogue",
+    "owner_approval_date": "2026-12-12",
+    "scope": "The owner has approved all DiggerMan-owned videos already uploaded to the connected Cloudinary library as of 2026-12-12 for zero-cost organic promotion of the DiggerMan Music Catalogue.",
+    "publishing_conditions": "Only DiggerMan-owned assets with a verified public CDN URL are available for publishing. Platform compatibility, account allowlists, accurate metadata, and the existing exact-batch approval workflow still apply. Cloudinary sample/demo assets are excluded.",
+    "availability_note": "The live Cloudinary inventory currently returns one DiggerMan video asset. The Insindiso Akukho Okunye files and other entries in local_video_candidates are still marked local-only/not uploaded in this manifest, so they cannot yet be treated as Hub-hosted or publish-ready."
+  }
 }
