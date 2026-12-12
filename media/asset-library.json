@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "library": "DiggerMan Hub — Social Publishing Media",
   "repository": "https://github.com/kingpinpkaytee-dot/DiggerMan-Hub",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "delivery": "Public HTTPS Cloudinary CDN URLs; each asset is downloadable and may be passed directly to supported social publishing APIs.",
   "policy": "Add-only. Do not delete or replace existing website imagery or approved Cloudinary references. Use each asset only for the campaign stated.",
   "assets": [
@@ -663,7 +663,8 @@
     "Newly imported JPG artwork with unverified release status is catalogue-storytelling material only; do not invent release dates or availability.",
     "Owner directive 2026-12-12: HARD HOLD on all DiggerMan video publishing and scheduling until all six required distinct campaign creatives in campaign_video_release_gate are uploaded to public Cloudinary, technically and content verified, and represented by verified 9:16 versions.",
     "A Bluesky video post remains listed as scheduled for 2026-12-13 19:30 SAST (postId d92aef50-fe5a-47fe-a843-ae29eaddf6c2; publicationId 7f78c4d4-c72f-401a-ace0-d9a15276e8c8). Current vidIQ status and draft-update calls return 'not found'; cancellation is not verified and it must be treated as still scheduled until confirmed cancelled in the publishing interface.",
-    "Campaign video inventory update 2026-12-12: All six distinct required campaign candidates (Baby V5, YellowHat MV, CELESTIAL SIGNAL, Black Green and White Media Kit, Ngempel Umuntu, and Insindiso Gospel MV) are now public Cloudinary uploads with verified 1080x1920 MP4 derivatives. Technical verification is complete. Content/rights/lyric accuracy/visual suitability review remains pending; campaign video publishing and scheduling stay on HARD HOLD."
+    "Campaign video inventory update 2026-12-12: All six distinct required campaign candidates (Baby V5, YellowHat MV, CELESTIAL SIGNAL, Black Green and White Media Kit, Ngempel Umuntu, and Insindiso Gospel MV) are now public Cloudinary uploads with verified 1080x1920 MP4 derivatives. Technical verification is complete. Content/rights/lyric accuracy/visual suitability review remains pending; campaign video publishing and scheduling stay on HARD HOLD.",
+    "Campaign video inventory update 2026-12-13: all six distinct source candidates have public Cloudinary originals and verified 1080x1920 MP4 derivatives. The technical upload/conversion condition is complete; final visual/content/rights review and exact-batch authorization remain pending. No video was published or scheduled by these operations."
   ],
   "platform_readiness": {
     "facebook": "Ready for image posts and approved public MP4/MOV video posts. The Reviewed DiggerMan Music Catalogue promo is available for organic video rotation.",
@@ -762,7 +763,7 @@
     "name": "Approved Promotional Content for the DiggerMan Music Catalogue",
     "owner_approval_date": "2026-12-12",
     "scope": "The owner has approved all DiggerMan-owned videos already uploaded to the connected Cloudinary library as of 2026-12-12 for zero-cost organic promotion of the DiggerMan Music Catalogue.",
-    "publishing_conditions": "The subsequent owner directive requires all six distinct campaign creatives uploaded to public Cloudinary and individually verified with a 1080x1920 derivative. This technical requirement is now complete. The HARD HOLD remains until content/rights/lyric accuracy/visual suitability reviews are completed and the owner expressly authorizes a new exact posting batch. Zero-cost organic rules, account allowlists, accurate metadata and cadence controls remain active.",
+    "publishing_conditions": "All six required video sources and their 1080x1920 derivatives are uploaded and technically verified. Video publishing and scheduling remain disabled until visual-content, lyric accuracy, ownership/rights and campaign-suitability reviews are completed, and a new exact posting batch is reviewed and authorized. Zero-cost organic rules, account allowlists, accurate metadata and cadence controls remain active.",
     "availability_note": "All six required distinct campaign video candidates are now uploaded to public Cloudinary and each has a verified 1080x1920 MP4 derivative. Their final content and rights review remains pending; no video post is scheduled or published by these preparation operations."
   },
   "image_rotation": {
@@ -1395,7 +1396,7 @@
     }
   },
   "campaign_video_release_gate": {
-    "status": "HARD_HOLD_ACTIVE",
+    "status": "TECHNICAL_REQUIREMENTS_COMPLETE_CONTENT_REVIEW_PENDING",
     "owner_directive_date": "2026-12-12",
     "purpose": "Stop repeated catalogue-video distribution and restore creative variety before video posting resumes.",
     "publishing_allowed": false,
@@ -1547,12 +1548,13 @@
       "The Hub manifest records original and derivative public URLs and verified technical metadata for all six required creatives.",
       "Only after all criteria are met may a new video posting batch be prepared for exact review and approval."
     ],
-    "note": "All six required source candidates are now uploaded to public Cloudinary and each has a verified 1080x1920 MP4 derivative. Final content/rights/lyric accuracy/visual suitability checks remain pending. No video publishing or scheduling is authorized by this upload operation; the hard hold remains until those reviews and the owner's release authorization.",
+    "note": "All six selected campaign video source files are uploaded to public Cloudinary; Cloudinary metadata readbacks confirm the original assets and each recorded derived MP4 has the exact 1080x1920 dimensions. The upload/conversion requirement is complete. Publishing and scheduling remain disabled pending visual-content, lyric accuracy, ownership/rights and campaign-suitability review, followed by exact-batch authorization.",
     "progress": {
       "uploaded_originals": 6,
       "verified_9x16_derivatives": 6,
       "required_creatives": 6,
       "content_rights_reviews_completed": 0
-    }
+    },
+    "upload_gate_complete": true
   }
 }
