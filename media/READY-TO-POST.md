@@ -1,21 +1,19 @@
 ## Campaign video upload progress — 12 December 2026
 
-The owner explicitly directed immediate preparation uploads. Four of six required campaign creatives are now on public Cloudinary and each has a verified 1080×1920 MP4 derivative:
+**All six of six distinct campaign source candidates are now uploaded to public Cloudinary, and all six have verified 1080×1920 MP4 vertical derivatives.**
 
-| Creative | Public original | Verified 9:16 derivative |
+| Creative | Public Cloudinary original | Verified 9:16 derivative |
 |---|---|---|
 | Baby — Lyrics Video V5 | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797112267/diggerman-baby-lyrics-video-v5.mp4) | [1080×1920 MP4](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4) |
 | Insindiso Akukho Okunye — YellowHat MV | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4) | [1080×1920 MP4](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4) |
 | Black Green and White Modern Media Kit | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797112441/diggerman-black-green-white-media-kit.mp4) | [1080×1920 MP4](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112441/diggerman-black-green-white-media-kit.mp4) |
 | Ngempel Umuntu | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797112454/diggerman-ngempel-umuntu-video.mp4) | [1080×1920 MP4](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112454/diggerman-ngempel-umuntu-video.mp4) |
+| CELESTIAL SIGNAL | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797113313/diggerman-celestial-signal-video.mp4) | [1080×1920 MP4](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113313/diggerman-celestial-signal-video.mp4) |
+| Insindiso Akukho Okunye — Gospel MV | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797113418/diggerman-insindiso-akukho-okunye-gospel-mv.mp4) | [1080×1920 MP4](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113418/diggerman-insindiso-akukho-okunye-gospel-mv.mp4) |
 
-The 9:16 derivatives use a black padded canvas rather than cutting off source content. Technical metadata is recorded in `asset-library.json`. These are **uploaded and technically transformed, not content-cleared**: lyric accuracy, video content, ownership/rights and visual suitability still require review.
+Each derivative uses a black padded 9:16 canvas where needed, preserving the full source frame instead of cropping off picture or lyric content. All original Cloudinary records and derivative dimensions are recorded in `asset-library.json`.
 
-The remaining required source candidates are:
-- `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4`
-- `Insindiso_Akukho_Okunye_Gospel_MV.mp4`
-
-**Video release gate remains HARD HOLD: 4/6 originals uploaded; 4/6 vertical derivatives verified; 0/6 final content/rights reviews completed. Do not publish or schedule video content until all six satisfy every gate criterion.**
+**Preparation status: 6/6 originals uploaded; 6/6 vertical derivatives verified.** Technical verification is complete. Final lyric accuracy, visual-content, ownership/rights and campaign-suitability reviews remain pending. This upload operation did not publish or schedule any videos. Keep the HARD HOLD in force until those reviews are completed and a separate exact posting batch is reviewed and authorized.
 
 # 🚫 ACTIVE OWNER DIRECTIVE — VIDEO CAMPAIGN HARD HOLD (12 DECEMBER 2026)
 
