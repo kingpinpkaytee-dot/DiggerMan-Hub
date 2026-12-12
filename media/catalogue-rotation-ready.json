@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0",
+  "title": "DiggerMan — Approved Catalogue Visual Rotation",
+  "updated_at": "2026-12-12",
+  "campaign_name": "Approved Promotional Content for the DiggerMan Music Catalogue",
+  "owner_approval_reference": "Existing publicly uploaded visual assets in DiggerMan Hub are prepared for catalogue/artist storytelling rotation. This is a preparation plan, not a new publication approval.",
+  "purpose": "Keep a ready pool of verified public images available so routine campaigns do not depend on creating or fixing a new video for every post.",
+  "media_source": "https://raw.githubusercontent.com/kingpinpkaytee-dot/DiggerMan-Hub/main/media/asset-library.json",
+  "selection_rules": {
+    "selection": "Randomized selection from the compatible pool for each account and format.",
+    "repeat_guard": "Do not reuse the same visual on the same account within 48 hours; avoid back-to-back reuse across the wider campaign where alternatives exist.",
+    "reuse": "A single asset may be used on different platforms with platform-appropriate dimensions; never duplicate one asset as multiple copies in the rotation pool.",
+    "release_claims": "Artwork title does not establish a release's current DSP availability. Use non-date-specific catalogue storytelling unless RouteNote release status has been separately verified.",
+    "video_pause": "Do not surface a video preview in this preparation pack. Video work can be revisited next week; the image rotation pool is the current focus.",
+    "approval": "No posts are published by this pack. Existing platform-specific approval gates and daily posting limits remain in force."
+  },
+  "asset_inventory": {
+    "selected_count": 24,
+    "selected": [
+      {
+        "rotation_id": "dg-img-01",
+        "public_id": "diggerman/site-backups/2026-09-09/diggerman-preferred-photo-preserved",
+        "display_name": "diggerman-preferred-photo-preserved",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1788914912/diggerman/site-backups/2026-09-09/diggerman-preferred-photo-preserved.jpg",
+        "format": "jpg",
+        "dimensions": "2048x1893",
+        "width": 2048,
+        "height": 1893,
+        "bytes": 262678,
+        "aspect_ratio": 1.0819,
+        "category": "artist_identity",
+        "platform_targets": [
+          "artist_identity",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-02",
+        "public_id": "diggerman/seo/celestial-frequency-2-album-artwork",
+        "display_name": "DiggerMan CELESTIAL FREQUENCY 2.0 album artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931432/diggerman/seo/celestial-frequency-2-album-artwork.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1690851,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-03",
+        "public_id": "diggerman/seo/diggerman-sega-release-artwork",
+        "display_name": "DiggerMan SEGA release artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931031/diggerman/seo/diggerman-sega-release-artwork.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1015327,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-04",
+        "public_id": "diggerman/seo/no-looking-back-album-artwork",
+        "display_name": "DiggerMan NO LOOKING BACK double album artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931484/diggerman/seo/no-looking-back-album-artwork.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1647453,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-05",
+        "public_id": "diggerman/gallery/releases/celestial-signal-ep-cover",
+        "display_name": "CELESTIAL SIGNAL EP cover artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090480/diggerman/gallery/releases/celestial-signal-ep-cover.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1789588,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-06",
+        "public_id": "diggerman/gallery/releases/darker-shades",
+        "display_name": "darker shades artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094692/diggerman/gallery/releases/darker-shades.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1537950,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-07",
+        "public_id": "diggerman/gallery/releases/diggerman-immortal",
+        "display_name": "DiggerMan Immortal 3000x3000",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092977/diggerman/gallery/releases/diggerman-immortal.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1467291,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-08",
+        "public_id": "diggerman/gallery/releases/earth-child",
+        "display_name": "DiggerMan Earth Child cover",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093296/diggerman/gallery/releases/earth-child.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 2174915,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-09",
+        "public_id": "diggerman/gallery/releases/fairy-tales",
+        "display_name": "FairyTales 3000x3000",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093043/diggerman/gallery/releases/fairy-tales.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1989804,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-10",
+        "public_id": "diggerman/gallery/releases/genesis-flow",
+        "display_name": "DiggerMan Genesis Flow cover",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093239/diggerman/gallery/releases/genesis-flow.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1766126,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-11",
+        "public_id": "diggerman/gallery/releases/gorilla-zone-ep",
+        "display_name": "gorilla zone ep artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094730/diggerman/gallery/releases/gorilla-zone-ep.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1932870,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-12",
+        "public_id": "diggerman/gallery/releases/house-groove-exodus-ii",
+        "display_name": "DiggerMan House Groove Exodus II cover",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093397/diggerman/gallery/releases/house-groove-exodus-ii.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1905619,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-13",
+        "public_id": "diggerman/gallery/releases/my-love-letter",
+        "display_name": "My Love Letter release artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092348/diggerman/gallery/releases/my-love-letter.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 2147359,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-14",
+        "public_id": "diggerman/gallery/releases/native-language",
+        "display_name": "native language artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094467/diggerman/gallery/releases/native-language.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 2083578,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-15",
+        "public_id": "diggerman/gallery/releases/no-looking-back-album-2",
+        "display_name": "NO LOOKING BACK album 2 artwork — Acer source",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090542/diggerman/gallery/releases/no-looking-back-album-2.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1740763,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-16",
+        "public_id": "diggerman/gallery/releases/one-man-show",
+        "display_name": "Digger-Man One Man Show 3000x3000",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093010/diggerman/gallery/releases/one-man-show.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 2019956,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-17",
+        "public_id": "diggerman/gallery/releases/riverlea-extensionz",
+        "display_name": "riverlea extensionz artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094774/diggerman/gallery/releases/riverlea-extensionz.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 2156451,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-18",
+        "public_id": "diggerman/gallery/releases/sky",
+        "display_name": "sky artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094498/diggerman/gallery/releases/sky.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 1662163,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-19",
+        "public_id": "diggerman/gallery/releases/street-ballin",
+        "display_name": "Street Ballin release artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092377/diggerman/gallery/releases/street-ballin.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 2166930,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-20",
+        "public_id": "diggerman/gallery/releases/sun-raze-ep",
+        "display_name": "sun raze ep artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094436/diggerman/gallery/releases/sun-raze-ep.jpg",
+        "format": "jpg",
+        "dimensions": "3000x3000",
+        "width": 3000,
+        "height": 3000,
+        "bytes": 2214800,
+        "aspect_ratio": 1,
+        "category": "catalogue_artwork",
+        "platform_targets": [
+          "catalogue_artwork",
+          "instagram_feed",
+          "facebook_feed",
+          "threads_image",
+          "bluesky_image",
+          "tiktok_photo_pending_vidiq_import"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-21",
+        "public_id": "diggerman/gallery/social/ingelosi-vertical",
+        "display_name": "DiggerMan Ingelosi vertical artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093171/diggerman/gallery/social/ingelosi-vertical.jpg",
+        "format": "jpg",
+        "dimensions": "1080x1920",
+        "width": 1080,
+        "height": 1920,
+        "bytes": 595438,
+        "aspect_ratio": 0.5625,
+        "category": "vertical_story",
+        "platform_targets": [
+          "vertical_story",
+          "instagram_story",
+          "facebook_story"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-22",
+        "public_id": "diggerman/gallery/social/diggerman/gallery/social/night-life-vertical",
+        "display_name": "DiggerMan Night Life vertical artwork",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092936/diggerman/gallery/social/diggerman/gallery/social/night-life-vertical.jpg",
+        "format": "jpg",
+        "dimensions": "1080x1920",
+        "width": 1080,
+        "height": 1920,
+        "bytes": 630094,
+        "aspect_ratio": 0.5625,
+        "category": "vertical_story",
+        "platform_targets": [
+          "vertical_story",
+          "instagram_story",
+          "facebook_story"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-23",
+        "public_id": "the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene",
+        "display_name": "Riverlea night music scene",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931699/the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene.webp",
+        "format": "webp",
+        "dimensions": "1376x1824",
+        "width": 1376,
+        "height": 1824,
+        "bytes": 518248,
+        "aspect_ratio": 0.7544,
+        "category": "place_culture_storytelling",
+        "platform_targets": [
+          "place_culture_storytelling",
+          "facebook_feed",
+          "threads_image",
+          "instagram_feed_after_jpeg_conversion"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      },
+      {
+        "rotation_id": "dg-img-24",
+        "public_id": "the-kingpin-entertainment/seo/the-kingpin-entertainment-logo",
+        "display_name": "The Kingpin Entertainment official company logo",
+        "secure_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794930968/the-kingpin-entertainment/seo/the-kingpin-entertainment-logo.png",
+        "format": "png",
+        "dimensions": "1254x1254",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 2503981,
+        "aspect_ratio": 1,
+        "category": "company_identity",
+        "platform_targets": [
+          "company_identity",
+          "facebook_feed",
+          "threads_image",
+          "instagram_feed_after_jpeg_conversion"
+        ],
+        "status": "verified_public_cloudinary_asset",
+        "release_claim_rule": "Use as catalogue/artist visual storytelling only; do not state release date, current availability, or 'out now' unless confirmed separately."
+      }
+    ],
+    "excluded": {
+      "low_resolution": "Five Celestial Frequency promo stills under 450 pixels wide are retained in Cloudinary but excluded from primary social rotation because the available originals are small.",
+      "duplicate_artwork": "Duplicate NO LOOKING BACK and SEGA artwork copies are excluded in favor of one canonical artwork reference per creative.",
+      "preview_thumbnails": "300x400 social preview reference files are excluded from primary campaign posts."
+    }
+  },
+  "platform_routes": {
+    "instagram": "Windsor lane — image feed posts and Stories. Instagram image actions publish immediately rather than saving a scheduled draft; do not call them until the exact post and timing are authorized. Square/near-square JPEGs for feed; 9:16 JPEGs for Stories.",
+    "facebook": "Windsor lane — DiggerMan Page and The Kingpin Entertainment Pty Ltd Page. Use image posts or Stories as format-appropriate; preserve the two Page identities.",
+    "threads": "Windsor lane — image/text posts. Use public image URLs and shorter copy where appropriate; do not route videos until a supported video action exists.",
+    "tiktok": "vidIQ lane — photo posts can use JPEG image media, but each selected image needs a vidIQ imageId. The current read-only tool surface does not expose a library listing, so do not blindly duplicate-import assets; bind/reuse existing IDs before creating drafts.",
+    "youtube": "vidIQ lane — YouTube publishing requires video media, not these still images. Leave the approved video workflow intact for next week's review.",
+    "bluesky": "vidIQ lane — image posts support JPEG/PNG media; each selected asset must be imported once to vidIQ and use its returned imageId. Keep within Bluesky's 1 MB per-image limit; optimized public CDN versions can be prepared when library-ID binding is available.",
+    "x": "Excluded while any vidIQ credits are charged."
+  },
+  "caption_bank": [
+    {
+      "id": "caption-01",
+      "angle": "artist catalogue introduction",
+      "text": "DiggerMan — independent South African sounds across Amapiano, Deep House and Afro House. Explore the artist page on Africa Music World and discover the catalogue. Music. Passion. Legacy. 👑\nhttps://riddimsworld.com/africa/artist/diggerman/\nhttps://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty"
+    },
+    {
+      "id": "caption-02",
+      "angle": "three-sound discovery",
+      "text": "Three directions. One independent South African music journey: Amapiano, Deep House and Afro House. Find DiggerMan on Africa Music World and explore the catalogue. 👑🎧\nhttps://riddimsworld.com/africa/artist/diggerman/\nhttps://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty"
+    },
+    {
+      "id": "caption-03",
+      "angle": "brand identity",
+      "text": "Music. Passion. Legacy. Get to know DiggerMan and explore an independent South African catalogue shaped across Amapiano, Deep House and Afro House. 👑\nArtist page: https://riddimsworld.com/africa/artist/diggerman/\nSpotify: https://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty"
+    },
+    {
+      "id": "caption-04",
+      "angle": "visual catalogue chapter",
+      "text": "A visual chapter from the DiggerMan music catalogue. Explore the independent South African sound across Amapiano, Deep House and Afro House. 👑\nhttps://riddimsworld.com/africa/artist/diggerman/"
+    },
+    {
+      "id": "caption-05",
+      "angle": "Riverlea cultural context",
+      "text": "Rooted in South African music culture, DiggerMan's independent catalogue moves through Amapiano, Deep House and Afro House. Discover the artist page on Africa Music World. 👑\nhttps://riddimsworld.com/africa/artist/diggerman/"
+    },
+    {
+      "id": "caption-06",
+      "angle": "catalogue discovery prompt",
+      "text": "Which DiggerMan sound are you exploring today — Amapiano, Deep House or Afro House? Discover the artist and catalogue on Africa Music World. 👑🎧\nhttps://riddimsworld.com/africa/artist/diggerman/"
+    },
+    {
+      "id": "caption-07",
+      "angle": "artist profile",
+      "text": "Meet DiggerMan: an independent South African artist building a catalogue across Amapiano, Deep House and Afro House. Music. Passion. Legacy. 👑\nhttps://riddimsworld.com/africa/artist/diggerman/\nhttps://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty"
+    },
+    {
+      "id": "caption-08",
+      "angle": "catalogue exploration",
+      "text": "Follow the sound through DiggerMan's independent music catalogue. Explore Amapiano, Deep House and Afro House, and discover the artist page on Africa Music World. 👑\nhttps://riddimsworld.com/africa/artist/diggerman/"
+    }
+  ],
+  "posting_guardrails": {
+    "daily_frequency": "Maximum one post per account per local calendar day, and at least 24 hours between posts to the same account.",
+    "peak_time": "Use account-native audience data or at least three comparable timestamped posts to claim a verified peak time; otherwise call the slot a test window.",
+    "evidence": "Only use verified public media URLs with validated format and dimensions.",
+    "no_paid_campaigns": true,
+    "paid_credits_allowed": 0,
+    "campaign_link": "https://riddimsworld.com/africa/artist/diggerman/",
+    "spotify_link": "https://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty"
+  }
+}
