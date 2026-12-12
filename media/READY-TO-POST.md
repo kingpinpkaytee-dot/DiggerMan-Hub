@@ -116,3 +116,52 @@ All entries are additive. Prefer canonical artwork IDs in the JSON manifest and 
 - [DiggerMan SEGA release artwork — Acer source copy](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090349/diggerman/gallery/releases/diggerman-sega-3000x3000.jpg) — 3000x3000 JPG; existing SEGA artwork already has a canonical Cloudinary reference, so use the existing canonical entry to avoid duplicate creative rotation.
 
 All entries are additive. Prefer canonical artwork IDs in the JSON manifest and avoid repeatedly posting duplicate copies of the same creative.
+
+
+## Ready-to-go catalogue image rotation — 12 December 2026
+
+The automation-facing image rotation pack is [catalogue-rotation-ready.json](./catalogue-rotation-ready.json). It contains 24 verified public Cloudinary visuals, randomized selection rules, format routing, caption copy and exclusions. It is designed to reduce reliance on a single video asset.
+
+### Verified visual pool
+
+- **diggerman-preferred-photo-preserved** — 2048x1893 JPG, 0.25 MB; artist identity.
+- **DiggerMan CELESTIAL FREQUENCY 2.0 album artwork** — 3000x3000 JPG, 1.61 MB; catalogue artwork.
+- **DiggerMan SEGA release artwork** — 3000x3000 JPG, 0.97 MB; catalogue artwork.
+- **DiggerMan NO LOOKING BACK double album artwork** — 3000x3000 JPG, 1.57 MB; catalogue artwork.
+- **CELESTIAL SIGNAL EP cover artwork** — 3000x3000 JPG, 1.71 MB; catalogue artwork.
+- **darker shades artwork** — 3000x3000 JPG, 1.47 MB; catalogue artwork.
+- **DiggerMan Immortal 3000x3000** — 3000x3000 JPG, 1.40 MB; catalogue artwork.
+- **DiggerMan Earth Child cover** — 3000x3000 JPG, 2.07 MB; catalogue artwork.
+- **FairyTales 3000x3000** — 3000x3000 JPG, 1.90 MB; catalogue artwork.
+- **DiggerMan Genesis Flow cover** — 3000x3000 JPG, 1.68 MB; catalogue artwork.
+- **gorilla zone ep artwork** — 3000x3000 JPG, 1.84 MB; catalogue artwork.
+- **DiggerMan House Groove Exodus II cover** — 3000x3000 JPG, 1.82 MB; catalogue artwork.
+- **My Love Letter release artwork** — 3000x3000 JPG, 2.05 MB; catalogue artwork.
+- **native language artwork** — 3000x3000 JPG, 1.99 MB; catalogue artwork.
+- **NO LOOKING BACK album 2 artwork — Acer source** — 3000x3000 JPG, 1.66 MB; catalogue artwork.
+- **Digger-Man One Man Show 3000x3000** — 3000x3000 JPG, 1.93 MB; catalogue artwork.
+- **riverlea extensionz artwork** — 3000x3000 JPG, 2.06 MB; catalogue artwork.
+- **sky artwork** — 3000x3000 JPG, 1.59 MB; catalogue artwork.
+- **Street Ballin release artwork** — 3000x3000 JPG, 2.07 MB; catalogue artwork.
+- **sun raze ep artwork** — 3000x3000 JPG, 2.11 MB; catalogue artwork.
+- **DiggerMan Ingelosi vertical artwork** — 1080x1920 JPG, 0.57 MB; vertical story.
+- **DiggerMan Night Life vertical artwork** — 1080x1920 JPG, 0.60 MB; vertical story.
+- **Riverlea night music scene** — 1376x1824 WEBP, 0.49 MB; place culture storytelling.
+- **The Kingpin Entertainment official company logo** — 1254x1254 PNG, 2.39 MB; company identity.
+
+### Publishing routes
+
+- Instagram: Windsor image-feed and Story route; square/near-square JPEGs for feed, 9:16 JPEGs for Stories. These actions publish immediately; the rotation pack is prepared copy and media, not an Instagram scheduled queue.
+- Facebook: Windsor lanes for the DiggerMan Page and The Kingpin Entertainment Pty Ltd Page.
+- Threads: Windsor image/text route; keep video out until a supported video action is confirmed.
+- TikTok: vidIQ photo posts are supported, but require existing vidIQ image-library IDs. Do not make duplicate image imports without a library readback.
+- YouTube: use a video asset for Shorts or video uploads; still images are not a substitute for the video workflow.
+- Bluesky: vidIQ image posts require image-library IDs and the platform's per-image size limits.
+
+### Rotation protections
+
+Randomly choose a compatible image; avoid reusing the same creative on the same account within 48 hours; respect one post per account per local day and the 24-hour spacing rule. Use all release artwork as non-date-specific catalogue storytelling unless its DSP availability has been confirmed separately. X remains excluded while any credits are charged. No posts are published by this preparation update.
+
+### Quality exclusions
+
+The five small Celestial Frequency promo stills (all under 450 pixels wide), duplicate SEGA/NO LOOKING BACK artwork copies, and 300x400 preview references remain in Cloudinary but are excluded from primary campaign rotation to avoid soft or duplicate posts.
