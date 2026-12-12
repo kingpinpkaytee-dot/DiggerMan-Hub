@@ -51,7 +51,7 @@ Music videos are permitted in this library. For videos covered by the owner's 12
 ## Platform readiness
 
 - Facebook: image posts are ready; video publishing requires a public MP4/MOV URL.
-- Instagram: feed images are ready; Reels require a public MP4/MOV URL. Uploaded catalogue promo is 4:7 and may need a 9:16 derivative.
+- Instagram: feed images are ready; Reels can use the verified public 1080x1920 (9:16) Cloudinary derivative of the approved catalogue promo.
 - Threads: image posts are ready; video publishing requires a public MP4/MOV URL.
 - TikTok: the Reviewed catalogue promo is eligible through vidIQ, with public visibility and exact-batch owner approval; the current Windsor action creates private posts and must not be used for public campaign delivery.
 - YouTube: the Reviewed catalogue promo is eligible for a public YouTube Shorts/vertical-video batch through vidIQ; exact-batch owner approval is required.
