@@ -443,6 +443,146 @@
           "notes": "Derived from the owner-approved original 768x1344 (4:7) video. Center crop adjusts the frame to exact 9:16 at 1080x1920. Original source remains unchanged."
         }
       ]
+    },
+    {
+      "id": "baby-lyrics-video-v5",
+      "title": "DiggerMan — Baby Lyric Video V5",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": "1920x1080",
+      "duration_seconds": 79.616,
+      "frame_rate": 15,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "bytes": 5528893,
+      "url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1797112267/diggerman-baby-lyrics-video-v5.mp4",
+      "public_id": "diggerman-baby-lyrics-video-v5",
+      "asset_id": "6bf51e0c93e558c072311098c3fb9204",
+      "status": "uploaded_technical_metadata_verified_content_review_pending",
+      "use": [
+        "campaign video candidate after gate clearance"
+      ],
+      "derivatives": [
+        {
+          "id": "baby-lyrics-video-v5-9x16",
+          "purpose": "9:16 campaign vertical",
+          "status": "verified_cloudinary_video_derivative",
+          "width": 1080,
+          "height": 1920,
+          "aspect_ratio": "9:16",
+          "format": "mp4",
+          "bytes": 2597187,
+          "transformation": "b_black,c_pad,h_1920,w_1080",
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4"
+        }
+      ],
+      "owner_approval_scope": "uploaded_by_explicit_user_instruction_for_campaign_asset_preparation_only; not cleared for publishing",
+      "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Black padding preserves the full 16:9 lyric frame; inspect lyric accuracy, visual content and audio rights before publishing."
+    },
+    {
+      "id": "yellowhat-music-video",
+      "title": "DiggerMan — Insindiso Akukho Okunye (YellowHat Music Video)",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": "1080x1080",
+      "duration_seconds": 177.088005,
+      "frame_rate": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "bytes": 11179263,
+      "url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4",
+      "public_id": "diggerman-insindiso-akukho-okunye-yellowhat-mv",
+      "asset_id": "9dfd15a3eab14601508ab356d6226dc8",
+      "status": "uploaded_technical_metadata_verified_content_review_pending",
+      "use": [
+        "campaign video candidate after gate clearance"
+      ],
+      "derivatives": [
+        {
+          "id": "yellowhat-music-video-9x16",
+          "purpose": "9:16 campaign vertical",
+          "status": "verified_cloudinary_video_derivative",
+          "width": 1080,
+          "height": 1920,
+          "aspect_ratio": "9:16",
+          "format": "mp4",
+          "bytes": 5919266,
+          "transformation": "b_black,c_pad,h_1920,w_1080",
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4"
+        }
+      ],
+      "owner_approval_scope": "uploaded_by_explicit_user_instruction_for_campaign_asset_preparation_only; not cleared for publishing",
+      "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Source is square; black padding preserves the original composition. Verify rights and content before publishing."
+    },
+    {
+      "id": "kingpin-media-kit-video",
+      "title": "DiggerMan — Black Green and White Modern Media Kit",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": "794x1122",
+      "duration_seconds": 123.445,
+      "frame_rate": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "bytes": 7228606,
+      "url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1797112441/diggerman-black-green-white-media-kit.mp4",
+      "public_id": "diggerman-black-green-white-media-kit",
+      "asset_id": "b50e27625903489dbff6c38880f25944",
+      "status": "uploaded_technical_metadata_verified_content_review_pending",
+      "use": [
+        "campaign video candidate after gate clearance"
+      ],
+      "derivatives": [
+        {
+          "id": "kingpin-media-kit-video-9x16",
+          "purpose": "9:16 campaign vertical",
+          "status": "verified_cloudinary_video_derivative",
+          "width": 1080,
+          "height": 1920,
+          "aspect_ratio": "9:16",
+          "format": "mp4",
+          "bytes": 3107054,
+          "transformation": "b_black,c_pad,h_1920,w_1080",
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112441/diggerman-black-green-white-media-kit.mp4"
+        }
+      ],
+      "owner_approval_scope": "uploaded_by_explicit_user_instruction_for_campaign_asset_preparation_only; not cleared for publishing",
+      "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Verify company/artist claims, visual content and audio rights before publishing."
+    },
+    {
+      "id": "ngempel-umuntu-video",
+      "title": "DiggerMan — Ngempel Umuntu",
+      "type": "video",
+      "format": "mp4",
+      "dimensions": "720x1478",
+      "duration_seconds": 217.036916,
+      "frame_rate": 26.776016,
+      "video_codec": "vp9",
+      "audio_codec": "aac",
+      "bytes": 8454144,
+      "url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1797112454/diggerman-ngempel-umuntu-video.mp4",
+      "public_id": "diggerman-ngempel-umuntu-video",
+      "asset_id": "213359761e94c7d334f9564bad25e8f2",
+      "status": "uploaded_technical_metadata_verified_content_review_pending",
+      "use": [
+        "campaign video candidate after gate clearance"
+      ],
+      "derivatives": [
+        {
+          "id": "ngempel-umuntu-video-9x16",
+          "purpose": "9:16 campaign vertical",
+          "status": "verified_cloudinary_video_derivative",
+          "width": 1080,
+          "height": 1920,
+          "aspect_ratio": "9:16",
+          "format": "mp4",
+          "bytes": 8652388,
+          "transformation": "b_black,c_pad,h_1920,w_1080",
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112454/diggerman-ngempel-umuntu-video.mp4"
+        }
+      ],
+      "owner_approval_scope": "uploaded_by_explicit_user_instruction_for_campaign_asset_preparation_only; not cleared for publishing",
+      "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Source is already portrait but not 9:16; derivative uses padding to preserve the entire frame. Verify content and audio rights before publishing."
     }
   ],
   "blockers": [
@@ -452,7 +592,8 @@
     "Do not rip audio from Spotify, YouTube Music or other streaming services.",
     "Newly imported JPG artwork with unverified release status is catalogue-storytelling material only; do not invent release dates or availability.",
     "Owner directive 2026-12-12: HARD HOLD on all DiggerMan video publishing and scheduling until all six required distinct campaign creatives in campaign_video_release_gate are uploaded to public Cloudinary, technically and content verified, and represented by verified 9:16 versions.",
-    "A Bluesky video post remains listed as scheduled for 2026-12-13 19:30 SAST (postId d92aef50-fe5a-47fe-a843-ae29eaddf6c2; publicationId 7f78c4d4-c72f-401a-ace0-d9a15276e8c8). Current vidIQ status and draft-update calls return 'not found'; cancellation is not verified and it must be treated as still scheduled until confirmed cancelled in the publishing interface."
+    "A Bluesky video post remains listed as scheduled for 2026-12-13 19:30 SAST (postId d92aef50-fe5a-47fe-a843-ae29eaddf6c2; publicationId 7f78c4d4-c72f-401a-ace0-d9a15276e8c8). Current vidIQ status and draft-update calls return 'not found'; cancellation is not verified and it must be treated as still scheduled until confirmed cancelled in the publishing interface.",
+    "Campaign video inventory update 2026-12-12: Baby V5, YellowHat MV, Black Green and White Media Kit, and Ngempel Umuntu are uploaded to public Cloudinary, with verified 1080x1920 MP4 derivatives. Content/rights checks remain pending. CELESTIAL SIGNAL and Insindiso Gospel MV remain awaiting Cloudinary upload."
   ],
   "platform_readiness": {
     "facebook": "Ready for image posts and approved public MP4/MOV video posts. The Reviewed DiggerMan Music Catalogue promo is available for organic video rotation.",
@@ -1194,18 +1335,40 @@
       {
         "id": "yellowhat-music-video",
         "filename": "Insindiso_Akukho_Okunye_YellowHat_MV.mp4",
-        "upload_status": "not_uploaded",
-        "public_cloudinary_original_verified": false,
-        "vertical_9x16_verified": false,
-        "review_status": "pending"
+        "upload_status": "uploaded",
+        "public_cloudinary_original_verified": true,
+        "vertical_9x16_verified": true,
+        "review_status": "technical_verified_content_rights_review_pending",
+        "public_cloudinary_original_url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4",
+        "vertical_9x16_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4",
+        "vertical_9x16_dimensions": "1080x1920",
+        "technical_profile": {
+          "dimensions": "1080x1080",
+          "duration_seconds": 177.088005,
+          "frame_rate": 30,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "bytes": 11179263
+        }
       },
       {
         "id": "baby-lyrics-video-v5",
         "filename": "Baby_lyricsvideo_v_5.mp4",
-        "upload_status": "not_uploaded",
-        "public_cloudinary_original_verified": false,
-        "vertical_9x16_verified": false,
-        "review_status": "pending"
+        "upload_status": "uploaded",
+        "public_cloudinary_original_verified": true,
+        "vertical_9x16_verified": true,
+        "review_status": "technical_verified_content_rights_review_pending",
+        "public_cloudinary_original_url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1797112267/diggerman-baby-lyrics-video-v5.mp4",
+        "vertical_9x16_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4",
+        "vertical_9x16_dimensions": "1080x1920",
+        "technical_profile": {
+          "dimensions": "1920x1080",
+          "duration_seconds": 79.616,
+          "frame_rate": 15,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "bytes": 5528893
+        }
       },
       {
         "id": "celestial-signal-video",
@@ -1218,18 +1381,40 @@
       {
         "id": "kingpin-media-kit-video",
         "filename": "Black Green and White Modern Media Kit.mp4",
-        "upload_status": "not_uploaded",
-        "public_cloudinary_original_verified": false,
-        "vertical_9x16_verified": false,
-        "review_status": "pending"
+        "upload_status": "uploaded",
+        "public_cloudinary_original_verified": true,
+        "vertical_9x16_verified": true,
+        "review_status": "technical_verified_content_rights_review_pending",
+        "public_cloudinary_original_url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1797112441/diggerman-black-green-white-media-kit.mp4",
+        "vertical_9x16_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112441/diggerman-black-green-white-media-kit.mp4",
+        "vertical_9x16_dimensions": "1080x1920",
+        "technical_profile": {
+          "dimensions": "794x1122",
+          "duration_seconds": 123.445,
+          "frame_rate": 30,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "bytes": 7228606
+        }
       },
       {
         "id": "ngempel-umuntu-video",
         "filename": "Ngempel Umuntu.mp4",
-        "upload_status": "not_uploaded",
-        "public_cloudinary_original_verified": false,
-        "vertical_9x16_verified": false,
-        "review_status": "pending"
+        "upload_status": "uploaded",
+        "public_cloudinary_original_verified": true,
+        "vertical_9x16_verified": true,
+        "review_status": "technical_verified_content_rights_review_pending",
+        "public_cloudinary_original_url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1797112454/diggerman-ngempel-umuntu-video.mp4",
+        "vertical_9x16_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112454/diggerman-ngempel-umuntu-video.mp4",
+        "vertical_9x16_dimensions": "1080x1920",
+        "technical_profile": {
+          "dimensions": "720x1478",
+          "duration_seconds": 217.036916,
+          "frame_rate": 26.776016,
+          "video_codec": "vp9",
+          "audio_codec": "aac",
+          "bytes": 8454144
+        }
       },
       {
         "id": "insindiso-gospel-music-video",
@@ -1270,6 +1455,12 @@
       "The Hub manifest records original and derivative public URLs and verified technical metadata for all six required creatives.",
       "Only after all criteria are met may a new video posting batch be prepared for exact review and approval."
     ],
-    "note": "The existing catalogue promo and its 9:16 crop do not satisfy this gate because they are one repeated creative, not two distinct videos."
+    "note": "Four of six distinct candidate videos are now uploaded to public Cloudinary and have verified 1080x1920 MP4 derivatives. Their content/rights reviews remain open, and two source candidates (CELESTIAL SIGNAL and Insindiso Gospel MV) are not yet uploaded. Keep all video publishing and scheduling blocked.",
+    "progress": {
+      "uploaded_originals": 4,
+      "verified_9x16_derivatives": 4,
+      "required_creatives": 6,
+      "content_rights_reviews_completed": 0
+    }
   }
 }
