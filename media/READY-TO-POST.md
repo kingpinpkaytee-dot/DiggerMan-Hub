@@ -13,85 +13,41 @@
 
 Each derivative uses a black padded 9:16 canvas where needed, preserving the full source frame instead of cropping off picture or lyric content. All original Cloudinary records and derivative dimensions are recorded in `asset-library.json`.
 
-**Preparation status: 6/6 originals uploaded; 6/6 vertical derivatives verified.** Technical verification is complete. Final lyric accuracy, visual-content, ownership/rights and campaign-suitability reviews remain pending. This upload operation did not publish or schedule any videos. Keep video publishing and scheduling disabled until those reviews are completed and a separate exact posting batch is reviewed and authorized.
+**Publishing authorization: 6/6 originals uploaded; 6/6 vertical derivatives verified.** On 13 December 2026, the owner explicitly instructed that all six campaign videos be placed into organic publishing and stated that all copyrights are held. This supersedes the 12 December preparation-only hold for these six assets. The assistant has not independently reviewed every visual frame or lyric; use neutral captions, do not quote lyrics or make unverified content claims, and honour all platform-specific rules and vidIQ's exact-draft approval requirement.
 
-# 🚫 ACTIVE OWNER DIRECTIVE — VIDEO CAMPAIGN HARD HOLD (12 DECEMBER 2026)
+# ✅ ACTIVE OWNER DIRECTIVE — SIX VIDEO CAMPAIGN RELEASE (13 DECEMBER 2026)
 
-**NO DiggerMan video content may be published, scheduled, cross-posted, or reused until every distinct required campaign creative listed in [campaign_video_release_gate](./asset-library.json) has been uploaded to public Cloudinary, technically and content verified, and has its own verified 9:16 (1080x1920 MP4) version.** This directive supersedes the earlier 12 December approval of the previously uploaded catalogue promo for all future video distribution.
+The owner has expressly authorized all six required campaign videos for organic publishing and scheduling and stated that all copyrights are held. The 12 December hard hold is superseded for these six assets only.
 
-The current gate contains six distinct source candidates:
-1. `Insindiso_Akukho_Okunye_YellowHat_MV.mp4`
-2. `Baby_lyricsvideo_v_5.mp4`
-3. `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4`
-4. `Black Green and White Modern Media Kit.mp4`
-5. `Ngempel Umuntu.mp4`
-6. `Insindiso_Akukho_Okunye_Gospel_MV.mp4`
+| Creative | Original | Verified 9:16 derivative |
+|---|---|---|
+| Baby Lyric Video V5 | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797112267/diggerman-baby-lyrics-video-v5.mp4) | [1080×1920](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4) |
+| Insindiso Akukho Okunye — YellowHat MV | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4) | [1080×1920](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4) |
+| Black Green and White Modern Media Kit | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797112441/diggerman-black-green-white-media-kit.mp4) | [1080×1920](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112441/diggerman-black-green-white-media-kit.mp4) |
+| Ngempel Umuntu | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797112454/diggerman-ngempel-umuntu-video.mp4) | [1080×1920](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112454/diggerman-ngempel-umuntu-video.mp4) |
+| CELESTIAL SIGNAL | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797113313/diggerman-celestial-signal-video.mp4) | [1080×1920](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113313/diggerman-celestial-signal-video.mp4) |
+| Insindiso Akukho Okunye — Gospel MV | [MP4](https://res.cloudinary.com/dgeipeicd/video/upload/v1797113418/diggerman-insindiso-akukho-okunye-gospel-mv.mp4) | [1080×1920](https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113418/diggerman-insindiso-akukho-okunye-gospel-mv.mp4) |
 
-For each creative, record its public Cloudinary original URL, file integrity and media metadata, content/rights review, and verified 9:16 derivative URL before clearing the gate. A crop of the old catalogue promo does not count as a distinct creative. Duplicate or alternative files remain excluded unless separately reviewed.
+The assistant independently verified public Cloudinary records, MP4 container metadata, durations and each 1080×1920 derived resource. It has **not** independently reviewed every frame or lyric. Use neutral copy, do not quote or certify lyric accuracy, and avoid unverified scene/content claims. The owner’s rights statement is recorded as an owner assertion, not independent legal verification.
 
-**No video scheduling or publishing is permitted while the gate status is `HARD_HOLD_ACTIVE`.** Image-only catalogue rotation remains a separate lane and must continue to follow its own cadence and anti-duplication rules.
+The six authorized creatives may be routed as follows:
+- **Facebook:** public MP4 video posts may be natively scheduled.
+- **Instagram:** use the verified 9:16 derivative for Reels; the Windsor action publishes immediately, so use a one-time scheduled automation run, not an unsupported native schedule.
+- **TikTok:** vidIQ only; creator settings and exact saved-draft approval remain mandatory. Never use Windsor's private-only route.
+- **YouTube:** use only a public workflow that exposes required audience and visibility controls.
+- **Bluesky:** vidIQ video posts, subject to account pacing, format limits and exact-draft approval.
+- **Threads:** the connected Windsor action set has no video-post action; keep this video lane excluded there.
 
-**Outstanding scheduled item:** a Bluesky video post is still listed for 13 December 2026 at 19:30 SAST. Its cancellation could not be verified through the available vidIQ status/edit calls. Treat it as still scheduled until cancellation is confirmed in the publishing interface.
-
----
-
-# DiggerMan — Ready-to-Post Media Library
-
-The automation-facing asset index is [asset-library.json](./asset-library.json).
-
-## Public downloadable assets
-
-### Artist and company identity
-- [DiggerMan preferred artist portrait](https://res.cloudinary.com/dgeipeicd/image/upload/v1788914912/diggerman/site-backups/2026-09-09/diggerman-preferred-photo-preserved.jpg)
-- [The Kingpin Entertainment logo](https://res.cloudinary.com/dgeipeicd/image/upload/v1794930968/the-kingpin-entertainment/seo/the-kingpin-entertainment-logo.png)
-
-### Release artwork
-- [NO LOOKING BACK double-album artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931484/diggerman/seo/no-looking-back-album-artwork.jpg)
-- [NO LOOKING BACK album 2 artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090542/diggerman/gallery/releases/no-looking-back-album-2.jpg)
-- [CELESTIAL FREQUENCY 2.0 artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931432/diggerman/seo/celestial-frequency-2-album-artwork.jpg)
-- [CELESTIAL SIGNAL EP cover](https://res.cloudinary.com/dgeipeicd/image/upload/v1796090480/diggerman/gallery/releases/celestial-signal-ep-cover.jpg)
-- [SEGA release artwork](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931031/diggerman/seo/diggerman-sega-release-artwork.jpg)
-
-### Riverlea archive
-- [Riverlea night music scene](https://res.cloudinary.com/dgeipeicd/image/upload/v1794931699/the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene.webp)
-
-## Approved Promotional Content for the DiggerMan Music Catalogue
-
-**Owner approval recorded: 12 December 2026.** The owner approved all DiggerMan-owned videos already uploaded to the connected Cloudinary library as of this date for zero-cost organic catalogue promotion. A live Cloudinary inventory check currently returns one DiggerMan video asset; sample/demo videos in the Cloudinary account are excluded.
-
-## Reviewed video — owner-approved for organic rotation
-
-- [DiggerMan Music Catalogue promo (MP4, 768×1344, 8 seconds)](https://res.cloudinary.com/dgeipeicd/video/upload/v1796091169/diggerman/gallery/video/catalogue/diggerman-music-catalogue.mp4)
-
-**Status: Reviewed — owner-approved on 12 December 2026 under the Approved Promotional Content for the DiggerMan Music Catalogue campaign.** The vidIQ library upload ID is `2477dc2d-a330-4135-b7ae-2798dab34dff`; refresh this existing upload ID when preparing a draft rather than importing another copy. Technical profile: 4:7, 8 seconds, 24 fps, H.264/AAC. Approved for compatible TikTok video, YouTube Shorts/vertical video and Bluesky video use through the vidIQ exact-batch approval workflow. TikTok settings for this exact asset: PUBLIC_TO_EVERYONE, comments enabled, musicUsageConfirmed=true, no paid partnership. YouTube must be public, with accurate metadata and the exact batch approval. The approval applies only to this asset. Instagram Reels can use the verified 1080x1920 (9:16) Cloudinary derivative recorded in `asset-library.json`; use its derivative URL instead of the original 4:7 source. Facebook remains on the separate Windsor lane. The current Threads action set does not expose video posting.
-
-## Local video candidates — not yet uploaded to Cloudinary
-
-The following files are listed as local-only in the current manifest. The owner’s approval of already-uploaded videos does not create public CDN URLs for these files; the automation must not attempt to publish them until verified Cloudinary uploads are added to the asset manifest:
-
-- `Insindiso_Akukho_Okunye_YellowHat_MV.mp4` — music-video candidate (11,179,263 bytes); transfer attempt did not complete.
-- `Insindiso_Akukho_Okunye_Gospel_MV.mp4` — named Gospel music-video candidate in OneDrive DiggerVideos (19,956,341 bytes); not yet transferred.
-- `2026-09-02-115713111.mp4` — unidentified 69.96 MB video in OneDrive DiggerVideos; review before use.
-- `2026-03-09-084144998.mp4` — unidentified 45.14 MB video in OneDrive DiggerVideos; review before use.
-- `2026-06-23-121541001.mp4` — unidentified video in OneDrive Videos; review before use.
-- `Baby_lyricsvideo_v_2.mp4` — lyric-video candidate (5,824,745 bytes).
-- `Baby_lyricsvideo_v_5.mp4` — alternate lyric-video candidate (5,528,893 bytes).
-- `CELESTIAL_SIGNAL_2047943996_16_9_t1_free.mp4` — video/visual candidate (13,916,533 bytes).
-- `DiggerMan Music Catalogue2.mp4` — alternate catalogue promo candidate (7,033,488 bytes).
-- `Black Green and White Modern Media Kit.mp4` — EPK/brand video candidate.
-- `Ngempel Umuntu.mp4` — possible music-video candidate; size and content not yet verified.
-- `20261115_145558.mp4` — large unidentified video; review before use.
-- `output_720x1280.mp4` — possible vertical video; review before use.
-
-Music videos are permitted in this library. For videos covered by the owner's 12 December 2026 approval, retain the exact uploaded asset and its verified CDN reference. For local-only candidates, complete upload and technical/platform checks before adding them to the approved publishing inventory. Compare alternate versions and avoid duplicate uploads. Do not extract audio from Spotify, YouTube Music or another streaming service.
+Do not exceed one campaign post per account per local calendar day or 24-hour spacing. Never spend credits or paid media. Unidentified alternate files remain outside this six-asset authorization.
 
 ## Platform readiness
 
-- Facebook: image posts are ready; video publishing requires a public MP4/MOV URL.
-- Instagram: feed images are ready; Reels can use the verified public 1080x1920 (9:16) Cloudinary derivative of the approved catalogue promo.
-- Threads: image posts are ready; video publishing requires a public MP4/MOV URL.
-- TikTok: the Reviewed catalogue promo is eligible through vidIQ, with public visibility and exact-batch owner approval; the current Windsor action creates private posts and must not be used for public campaign delivery.
-- YouTube: the Reviewed catalogue promo is eligible for a public YouTube Shorts/vertical-video batch through vidIQ; exact-batch owner approval is required.
+- Facebook: six owner-authorized public MP4s are available for scheduled video posts, subject to per-Page pacing.
+- Instagram: six verified 1080×1920 MP4 derivatives are available for Reels. Windsor publishes Reels immediately; use one-time scheduled automation runs rather than pretending the native action schedules.
+- Threads: image/text only through the connected Windsor action set; no video action is exposed.
+- TikTok: use vidIQ only. Creator-selected privacy, comment and music confirmation settings are mandatory, and the exact draft must be shown and approved before publishing.
+- YouTube: publish only through a route that permits the required public visibility and made-for-kids designation.
+- Bluesky: vidIQ supports video posts; follow its account limits, pacing and exact-draft approval requirement.
 
 ## Preservation rule
 
