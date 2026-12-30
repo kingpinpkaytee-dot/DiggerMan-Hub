@@ -578,6 +578,23 @@
       "planned_publish_at": "2027-01-02T06:00:00+02:00",
       "status": "draft_pending_owner_approval",
       "no_repeat_note": "Reserve this asset within this TikTok account campaign only. Do not select it again for TikTok during the pending draft or within 48 hours after publication. This does not lock the asset on YouTube or Bluesky."
+    },
+    {
+      "platform": "BLUESKY",
+      "account_name": "artistdiggerman.bsky.social",
+      "platform_account_id": "did:plc:coxxwgrsts6ll5rgiammu4xz",
+      "hub_asset_id": "baby-lyrics-video-v5",
+      "vidIQ_media_library_id": "88ee0551-e81d-4270-bfc4-b3098cf7a555",
+      "variant_id": "baby-lyrics-video-v5-9x16",
+      "post_id": "6e89f337-179a-4d6a-b5a5-e0216433b242",
+      "revision": "8055b31d",
+      "publication_id": "df286db7-c8db-4d43-b0f7-2a951de08714",
+      "headline": "Baby Lyric Video V5 — DiggerMan",
+      "caption": "Baby Lyric Video V5 — DiggerMan 🎬 South African music across Amapiano, Deep House & Afro House. Spotify: https://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty | HearThis: https://hearthis.at/diggerman/ 👑",
+      "selected_at": "2026-12-30",
+      "planned_publish_at": "2027-01-01T17:00:00+02:00",
+      "status": "draft_pending_owner_approval",
+      "no_repeat_note": "Reserve this asset within this Bluesky account campaign only. Do not select it again for Bluesky while this draft is pending or within 48 hours after publication. This does not lock the asset on TikTok or YouTube."
     }
   ]
 }
