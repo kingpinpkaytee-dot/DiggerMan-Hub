@@ -684,8 +684,8 @@
             "revision": "8055b31d",
             "publication_id": "df286db7-c8db-4d43-b0f7-2a951de08714",
             "planned_publish_at": "2027-01-01T17:00:00+02:00",
-            "status": "draft_pending_owner_approval",
-            "no_repeat_note": "Reserve this Hub asset for this Bluesky account; do not select it again for Bluesky while this draft is pending or within 48 hours after publication. Account-local only."
+            "status": "scheduled",
+            "no_repeat_note": "Asset reserved/used in this Bluesky account campaign. Apply the 48-hour same-account creative spacing. This does not lock the asset on TikTok or YouTube."
           }
         ]
       }
@@ -748,8 +748,8 @@
             "revision": "18469755",
             "publication_id": "e75ef963-5a90-4a8d-b9a8-dc39f2ff4881",
             "planned_publish_at": "2027-01-02T06:00:00+02:00",
-            "status": "draft_pending_owner_approval",
-            "no_repeat_note": "Reserve this Hub asset for this TikTok account; do not select it again for this account while this draft is pending or after it is scheduled/completed. This reservation is account-local."
+            "status": "scheduled",
+            "no_repeat_note": "Asset reserved/used in this TikTok account campaign. Do not select again for TikTok until its 48-hour same-account creative spacing has elapsed. This does not lock the asset on YouTube or Bluesky."
           }
         ]
       }
