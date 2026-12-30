@@ -195,7 +195,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads. Confirm current release campaign status before making date or availability claims."
+      "notes": "Imported from Acer Downloads. Confirm current release campaign status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "db9c92be-8a18-426d-b3d9-ef92317f4a66",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "my-love-letter-artwork",
@@ -210,7 +217,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads. Confirm current release status before promotional claims."
+      "notes": "Imported from Acer Downloads. Confirm current release status before promotional claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "b67731fa-ad89-4e0a-bd7d-ea23637f5865",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "diggerman-immortal-artwork",
@@ -225,7 +239,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "aa25fa54-fae7-44eb-9fca-f3baf57075f0",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "one-man-show-artwork",
@@ -240,7 +261,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "a2464ac3-6816-449f-9776-511a818d8b50",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "fairy-tales-artwork",
@@ -255,7 +283,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "9be33c67-c7b2-486a-a35a-1a94a61cccdf",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "night-life-vertical-artwork",
@@ -270,7 +305,14 @@
         "vertical social artwork",
         "EPK social gallery"
       ],
-      "notes": "Imported from Acer Downloads. 9:16 portrait artwork; inspect visual copy and claims before publishing."
+      "notes": "Imported from Acer Downloads. 9:16 portrait artwork; inspect visual copy and claims before publishing.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "31108b26-a27e-4db5-81fc-f5365ac2718c",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "ingelosi-vertical-artwork",
@@ -285,7 +327,14 @@
         "vertical social artwork",
         "EPK social gallery"
       ],
-      "notes": "Imported from Acer Downloads. 9:16 portrait artwork; inspect visual copy and claims before publishing."
+      "notes": "Imported from Acer Downloads. 9:16 portrait artwork; inspect visual copy and claims before publishing.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "8184d6e9-5371-41b0-b1a0-6101ae8d604e",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "genesis-flow-artwork",
@@ -300,7 +349,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "03016060-3fcb-49c4-b018-90537116496b",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "earth-child-artwork",
