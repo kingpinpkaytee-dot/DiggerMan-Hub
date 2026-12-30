@@ -547,7 +547,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "133b083c-c5bc-4017-9769-fa23a76100b5",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "diggerman-sega-3000x3000-artwork",
@@ -562,7 +569,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "0886cca2-970c-4ee5-8ddc-1059772e0d2c",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     }
   ],
   "video_assets": [
