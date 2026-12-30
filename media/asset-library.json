@@ -19,7 +19,14 @@
         "Threads image posts",
         "EPK artist gallery"
       ],
-      "notes": "Preserved preferred artist photo; use for artist identity and profile-led posts."
+      "notes": "Preserved preferred artist photo; use for artist identity and profile-led posts.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "59d5fe50-7101-474d-8d64-4578ff23b119",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "no-looking-back-artwork",
@@ -34,7 +41,14 @@
         "Threads image posts",
         "release campaign"
       ],
-      "notes": "Upcoming release artwork. Use release-date language only when confirmed by the distributor."
+      "notes": "Upcoming release artwork. Use release-date language only when confirmed by the distributor.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "651d67fc-af0a-44ce-8277-f52b85d97f06",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "celestial-frequency-2-artwork",
@@ -49,7 +63,14 @@
         "Threads image posts",
         "catalogue discovery"
       ],
-      "notes": "Approved catalogue artwork."
+      "notes": "Approved catalogue artwork.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "10a3a10e-74b4-4fff-9a24-f1247fdd85c2",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "diggerman-sega-artwork",
@@ -64,7 +85,14 @@
         "Threads image posts",
         "catalogue discovery"
       ],
-      "notes": "Catalogue artwork; verify current release status before promotional claims."
+      "notes": "Catalogue artwork; verify current release status before promotional claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "39d1a5c0-afbc-4ff0-90d4-8fd3d2656d82",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "kingpin-entertainment-logo",
@@ -79,7 +107,14 @@
         "Threads brand posts",
         "EPK company identity"
       ],
-      "notes": "Company logo, not a substitute for DiggerMan artist artwork."
+      "notes": "Company logo, not a substitute for DiggerMan artist artwork.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "d5a899db-dc2d-4649-96d8-926710f244e1",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "riverlea-music-scene",
@@ -94,7 +129,14 @@
         "Threads image posts",
         "Riverlea music-culture storytelling"
       ],
-      "notes": "Cultural/archive context image. Do not imply pictured individuals endorse the artist."
+      "notes": "Cultural/archive context image. Do not imply pictured individuals endorse the artist.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "cf99b046-bdd5-4ede-9944-07334547a68a",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "celestial-signal-ep-cover",
@@ -109,7 +151,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. EP cover artwork; use for catalogue discovery."
+      "notes": "Imported from Acer Downloads into Cloudinary. EP cover artwork; use for catalogue discovery.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "3b120564-b75b-42ee-8078-47863c4c2412",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "no-looking-back-album-2-artwork",
@@ -124,7 +173,14 @@
         "Threads image posts",
         "NO LOOKING BACK campaign"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Use release-date language only when confirmed by distributor."
+      "notes": "Imported from Acer Downloads into Cloudinary. Use release-date language only when confirmed by distributor.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "c1df94ea-6ad9-422c-8194-922ad0789114",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "street-ballin-artwork",
