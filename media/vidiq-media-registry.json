@@ -1,0 +1,583 @@
+{
+  "schema_version": "1.0",
+  "title": "DiggerMan Hub — vidIQ Media Library Registry & Account-Local No-Repeat Ledger",
+  "updated_at": "2026-12-30",
+  "source_of_truth": "media/asset-library.json",
+  "registration_summary": {
+    "images": 26,
+    "videos": 7,
+    "missing": []
+  },
+  "rules": {
+    "reuse": "Each Hub asset/derivative is imported once and its returned vidIQ ID is reused.",
+    "missing_id": "When an asset lacks a vidIQ ID, import the approved canonical asset once, then commit the returned ID to both the Hub manifest and this registry.",
+    "no_repeat_scope": "Creative-use tracking is account-local. The same approved Hub asset may be used by another account when that account's manifest permissions and format requirements permit it.",
+    "spacing": "At least 48 hours before same-account creative reuse; one post per account per Johannesburg local day; at least 24 hours between same-account posts.",
+    "reservations": "A pending exact draft reserves the asset for that account just like a scheduled or published post.",
+    "approvals": "vidIQ drafts remain unpublished until the owner approves the exact saved postId/revision."
+  },
+  "media": [
+    {
+      "asset_id": "diggerman-artist-portrait",
+      "asset_name": "DiggerMan preferred artist portrait",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1788914912/diggerman/site-backups/2026-09-09/diggerman-preferred-photo-preserved.jpg",
+      "media_library_id": "59d5fe50-7101-474d-8d64-4578ff23b119",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK artist gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "no-looking-back-artwork",
+      "asset_name": "DiggerMan NO LOOKING BACK double album artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931484/diggerman/seo/no-looking-back-album-artwork.jpg",
+      "media_library_id": "651d67fc-af0a-44ce-8277-f52b85d97f06",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "release campaign"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "celestial-frequency-2-artwork",
+      "asset_name": "DiggerMan CELESTIAL FREQUENCY 2.0 artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931432/diggerman/seo/celestial-frequency-2-album-artwork.jpg",
+      "media_library_id": "10a3a10e-74b4-4fff-9a24-f1247fdd85c2",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "catalogue discovery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "diggerman-sega-artwork",
+      "asset_name": "DiggerMan SEGA release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931031/diggerman/seo/diggerman-sega-release-artwork.jpg",
+      "media_library_id": "39d1a5c0-afbc-4ff0-90d4-8fd3d2656d82",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "catalogue discovery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "kingpin-entertainment-logo",
+      "asset_name": "The Kingpin Entertainment official logo",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794930968/the-kingpin-entertainment/seo/the-kingpin-entertainment-logo.png",
+      "media_library_id": "d5a899db-dc2d-4649-96d8-926710f244e1",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook company posts",
+        "Instagram brand graphics",
+        "Threads brand posts",
+        "EPK company identity"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "riverlea-music-scene",
+      "asset_name": "Riverlea night music scene",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1794931699/the-kingpin-entertainment/riverlea-archive/riverlea-night-music-scene.webp",
+      "media_library_id": "cf99b046-bdd5-4ede-9944-07334547a68a",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "Riverlea music-culture storytelling"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "celestial-signal-ep-cover",
+      "asset_name": "DiggerMan CELESTIAL SIGNAL EP cover artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090480/diggerman/gallery/releases/celestial-signal-ep-cover.jpg",
+      "media_library_id": "3b120564-b75b-42ee-8078-47863c4c2412",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "no-looking-back-album-2-artwork",
+      "asset_name": "DiggerMan NO LOOKING BACK album 2 artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090542/diggerman/gallery/releases/no-looking-back-album-2.jpg",
+      "media_library_id": "c1df94ea-6ad9-422c-8194-922ad0789114",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "NO LOOKING BACK campaign"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "street-ballin-artwork",
+      "asset_name": "DiggerMan Street Ballin release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092377/diggerman/gallery/releases/street-ballin.jpg",
+      "media_library_id": "db9c92be-8a18-426d-b3d9-ef92317f4a66",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "my-love-letter-artwork",
+      "asset_name": "DiggerMan My Love Letter release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092348/diggerman/gallery/releases/my-love-letter.jpg",
+      "media_library_id": "b67731fa-ad89-4e0a-bd7d-ea23637f5865",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "diggerman-immortal-artwork",
+      "asset_name": "DiggerMan Immortal release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092977/diggerman/gallery/releases/diggerman-immortal.jpg",
+      "media_library_id": "aa25fa54-fae7-44eb-9fca-f3baf57075f0",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "one-man-show-artwork",
+      "asset_name": "DiggerMan One Man Show release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093010/diggerman/gallery/releases/one-man-show.jpg",
+      "media_library_id": "a2464ac3-6816-449f-9776-511a818d8b50",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "fairy-tales-artwork",
+      "asset_name": "DiggerMan Fairy Tales release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093043/diggerman/gallery/releases/fairy-tales.jpg",
+      "media_library_id": "9be33c67-c7b2-486a-a35a-1a94a61cccdf",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "night-life-vertical-artwork",
+      "asset_name": "DiggerMan Night Life vertical artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796092936/diggerman/gallery/social/diggerman/gallery/social/night-life-vertical.jpg",
+      "media_library_id": "31108b26-a27e-4db5-81fc-f5365ac2718c",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Instagram Stories",
+        "Facebook Stories",
+        "vertical social artwork",
+        "EPK social gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "ingelosi-vertical-artwork",
+      "asset_name": "DiggerMan Ingelosi vertical artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093171/diggerman/gallery/social/ingelosi-vertical.jpg",
+      "media_library_id": "8184d6e9-5371-41b0-b1a0-6101ae8d604e",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Instagram Stories",
+        "Facebook Stories",
+        "vertical social artwork",
+        "EPK social gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "genesis-flow-artwork",
+      "asset_name": "DiggerMan Genesis Flow release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093239/diggerman/gallery/releases/genesis-flow.jpg",
+      "media_library_id": "03016060-3fcb-49c4-b018-90537116496b",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "earth-child-artwork",
+      "asset_name": "DiggerMan Earth Child release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093296/diggerman/gallery/releases/earth-child.jpg",
+      "media_library_id": "205f3823-4189-43d7-aa54-e8c8adaf540b",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "house-groove-exodus-ii-artwork",
+      "asset_name": "DiggerMan House Groove Exodus II release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796093397/diggerman/gallery/releases/house-groove-exodus-ii.jpg",
+      "media_library_id": "8bb02a87-81d2-49ae-b5fa-3451cc758745",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "riverlea-extensionz-artwork",
+      "asset_name": "DiggerMan riverlea extensionz artwork release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094774/diggerman/gallery/releases/riverlea-extensionz.jpg",
+      "media_library_id": "63e641ba-7ea4-4766-9a6a-6f1149739888",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "gorilla-zone-ep-artwork",
+      "asset_name": "DiggerMan gorilla zone ep artwork release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094730/diggerman/gallery/releases/gorilla-zone-ep.jpg",
+      "media_library_id": "286ab744-46ce-436e-b991-89115959f6f2",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "darker-shades-artwork",
+      "asset_name": "DiggerMan darker shades artwork release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094692/diggerman/gallery/releases/darker-shades.jpg",
+      "media_library_id": "37575595-79b2-4bcc-bfa7-57c609172320",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "sky-artwork",
+      "asset_name": "DiggerMan sky artwork release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094498/diggerman/gallery/releases/sky.jpg",
+      "media_library_id": "58612ce3-1af3-4caa-b3f7-191b9d5d80bc",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "native-language-artwork",
+      "asset_name": "DiggerMan native language artwork release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094467/diggerman/gallery/releases/native-language.jpg",
+      "media_library_id": "5018e53f-f5cc-4e1e-9e62-e17012be7418",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "sun-raze-ep-artwork",
+      "asset_name": "DiggerMan sun raze ep artwork release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796094436/diggerman/gallery/releases/sun-raze-ep.jpg",
+      "media_library_id": "9756a46c-6d3b-4808-940c-b5a1d5200731",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "no-looking-back-album-1-artwork",
+      "asset_name": "DiggerMan NO LOOKING BACK album 1 artwork — Acer source release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090510/diggerman/gallery/releases/no-looking-back-album-1.jpg",
+      "media_library_id": "133b083c-c5bc-4017-9769-fa23a76100b5",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "diggerman-sega-3000x3000-artwork",
+      "asset_name": "DiggerMan DiggerMan SEGA release artwork release artwork",
+      "asset_type": "image",
+      "hub_status": "manifest-listed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/image/upload/v1796090349/diggerman/gallery/releases/diggerman-sega-3000x3000.jpg",
+      "media_library_id": "0886cca2-970c-4ee5-8ddc-1059772e0d2c",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook image posts",
+        "Instagram feed",
+        "Threads image posts",
+        "EPK release gallery"
+      ],
+      "reuse": "Reuse the recorded ID; never import this same Hub image again."
+    },
+    {
+      "asset_id": "diggerman-music-catalogue-promo",
+      "asset_name": "Approved Promotional Content for the DiggerMan Music Catalogue — Music Catalogue Promo",
+      "asset_type": "video",
+      "hub_status": "Reviewed",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/v1796091169/diggerman/gallery/video/catalogue/diggerman-music-catalogue.mp4",
+      "derivative_id": null,
+      "media_library_id": "2477dc2d-a330-4135-b7ae-2798dab34dff",
+      "registered_at": "pre-existing registration",
+      "intended_use": [
+        "Facebook video posts",
+        "TikTok video posts",
+        "YouTube Shorts / vertical video",
+        "Bluesky video posts",
+        "Instagram Reels after a 9:16 re-edit",
+        "Instagram Reels using the verified 9:16 derivative"
+      ],
+      "reuse": "Reuse the recorded ID; refresh an existing signed URL when needed; never import this same Hub derivative again."
+    },
+    {
+      "asset_id": "baby-lyrics-video-v5",
+      "asset_name": "DiggerMan — Baby Lyric Video V5",
+      "asset_type": "video",
+      "hub_status": "owner_approved_for_organic_publishing",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4",
+      "derivative_id": "baby-lyrics-video-v5-9x16",
+      "media_library_id": "88ee0551-e81d-4270-bfc4-b3098cf7a555",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook video posts",
+        "Instagram Reels using verified 9:16 derivative",
+        "TikTok video posts via vidIQ only after required creator settings and exact-batch approval",
+        "YouTube video posts via approved public workflow with audience designation available",
+        "Bluesky video posts via vidIQ exact-batch approval"
+      ],
+      "reuse": "Reuse the recorded ID; refresh an existing signed URL when needed; never import this same Hub derivative again."
+    },
+    {
+      "asset_id": "yellowhat-music-video",
+      "asset_name": "DiggerMan — Insindiso Akukho Okunye (YellowHat Music Video)",
+      "asset_type": "video",
+      "hub_status": "owner_approved_for_organic_publishing",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112383/diggerman-insindiso-akukho-okunye-yellowhat-mv.mp4",
+      "derivative_id": "yellowhat-music-video-9x16",
+      "media_library_id": "15f349da-8251-477d-978e-c20cb7eece5d",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook video posts",
+        "Instagram Reels using verified 9:16 derivative",
+        "TikTok video posts via vidIQ only after required creator settings and exact-batch approval",
+        "YouTube video posts via approved public workflow with audience designation available",
+        "Bluesky video posts via vidIQ exact-batch approval"
+      ],
+      "reuse": "Reuse the recorded ID; refresh an existing signed URL when needed; never import this same Hub derivative again."
+    },
+    {
+      "asset_id": "kingpin-media-kit-video",
+      "asset_name": "DiggerMan — Black Green and White Modern Media Kit",
+      "asset_type": "video",
+      "hub_status": "owner_approved_for_organic_publishing",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112441/diggerman-black-green-white-media-kit.mp4",
+      "derivative_id": "kingpin-media-kit-video-9x16",
+      "media_library_id": "c03bd52e-d22c-43f7-82ce-1f7a0fada293",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook video posts",
+        "Instagram Reels using verified 9:16 derivative",
+        "TikTok video posts via vidIQ only after required creator settings and exact-batch approval",
+        "YouTube video posts via approved public workflow with audience designation available",
+        "Bluesky video posts via vidIQ exact-batch approval"
+      ],
+      "reuse": "Reuse the recorded ID; refresh an existing signed URL when needed; never import this same Hub derivative again."
+    },
+    {
+      "asset_id": "ngempel-umuntu-video",
+      "asset_name": "DiggerMan — Ngempel Umuntu",
+      "asset_type": "video",
+      "hub_status": "owner_approved_for_organic_publishing",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112454/diggerman-ngempel-umuntu-video.mp4",
+      "derivative_id": "ngempel-umuntu-video-9x16",
+      "media_library_id": "b6559d3f-0fd0-4e16-8f62-3cf352717504",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook video posts",
+        "Instagram Reels using verified 9:16 derivative",
+        "TikTok video posts via vidIQ only after required creator settings and exact-batch approval",
+        "YouTube video posts via approved public workflow with audience designation available",
+        "Bluesky video posts via vidIQ exact-batch approval"
+      ],
+      "reuse": "Reuse the recorded ID; refresh an existing signed URL when needed; never import this same Hub derivative again."
+    },
+    {
+      "asset_id": "celestial-signal-video",
+      "asset_name": "DiggerMan — CELESTIAL SIGNAL Video",
+      "asset_type": "video",
+      "hub_status": "owner_approved_for_organic_publishing",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113313/diggerman-celestial-signal-video.mp4",
+      "derivative_id": "celestial-signal-video-9x16",
+      "media_library_id": "22e0ba39-d58e-4309-8d97-507da4f5fbd9",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook video posts",
+        "Instagram Reels using verified 9:16 derivative",
+        "TikTok video posts via vidIQ only after required creator settings and exact-batch approval",
+        "YouTube video posts via approved public workflow with audience designation available",
+        "Bluesky video posts via vidIQ exact-batch approval"
+      ],
+      "reuse": "Reuse the recorded ID; refresh an existing signed URL when needed; never import this same Hub derivative again."
+    },
+    {
+      "asset_id": "insindiso-gospel-music-video",
+      "asset_name": "DiggerMan — Insindiso Akukho Okunye (Gospel Music Video)",
+      "asset_type": "video",
+      "hub_status": "owner_approved_for_organic_publishing",
+      "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113418/diggerman-insindiso-akukho-okunye-gospel-mv.mp4",
+      "derivative_id": "insindiso-gospel-music-video-9x16",
+      "media_library_id": "67389a5e-86be-4291-bc16-c669520f9c12",
+      "registered_at": "2026-12-30",
+      "intended_use": [
+        "Facebook video posts",
+        "Instagram Reels using verified 9:16 derivative",
+        "TikTok video posts via vidIQ only after required creator settings and exact-batch approval",
+        "YouTube video posts via approved public workflow with audience designation available",
+        "Bluesky video posts via vidIQ exact-batch approval"
+      ],
+      "reuse": "Reuse the recorded ID; refresh an existing signed URL when needed; never import this same Hub derivative again."
+    }
+  ],
+  "account_local_campaign_usage": [
+    {
+      "platform": "TIKTOK",
+      "account_name": "DiggerMan",
+      "platform_account_id": "_000H0JNf64CFF4Qtw3H4-KcynXox1rQnsq1",
+      "hub_asset_id": "yellowhat-music-video",
+      "vidIQ_media_library_id": "15f349da-8251-477d-978e-c20cb7eece5d",
+      "variant_id": "yellowhat-music-video-9x16",
+      "post_id": "2ef00ef1-40d1-4e70-bf80-881bcbc0a27a",
+      "revision": "18469755",
+      "publication_id": "e75ef963-5a90-4a8d-b9a8-dc39f2ff4881",
+      "headline": "INSINDISO AKUKHO OKUNYE — YELLOWHAT MUSIC VIDEO",
+      "caption": "INSINDISO AKUKHO OKUNYE — YELLOWHAT MUSIC VIDEO 🎬\n\nA DiggerMan visual showcase from independent South Africa. Explore the sound across Amapiano, Deep House and Afro House. Search DiggerMan on Spotify to listen and follow the catalogue. 👑🎧\n\n#DiggerMan #SouthAfricanMusic #Amapiano #DeepHouse #AfroHouse",
+      "selected_at": "2026-12-30",
+      "planned_publish_at": "2027-01-02T06:00:00+02:00",
+      "status": "draft_pending_owner_approval",
+      "no_repeat_note": "Reserve this asset within this TikTok account campaign only. Do not select it again for TikTok during the pending draft or within 48 hours after publication. This does not lock the asset on YouTube or Bluesky."
+    }
+  ]
+}
