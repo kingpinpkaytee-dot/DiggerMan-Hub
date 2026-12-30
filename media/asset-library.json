@@ -371,7 +371,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "205f3823-4189-43d7-aa54-e8c8adaf540b",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "house-groove-exodus-ii-artwork",
@@ -386,7 +393,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims."
+      "notes": "Imported from Acer Downloads. Confirm release status before promotional claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "8bb02a87-81d2-49ae-b5fa-3451cc758745",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "riverlea-extensionz-artwork",
@@ -401,7 +415,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "63e641ba-7ea4-4766-9a6a-6f1149739888",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "gorilla-zone-ep-artwork",
@@ -416,7 +437,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "286ab744-46ce-436e-b991-89115959f6f2",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "darker-shades-artwork",
@@ -431,7 +459,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "37575595-79b2-4bcc-bfa7-57c609172320",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "sky-artwork",
@@ -446,7 +481,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "58612ce3-1af3-4caa-b3f7-191b9d5d80bc",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "native-language-artwork",
@@ -461,7 +503,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "5018e53f-f5cc-4e1e-9e62-e17012be7418",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "sun-raze-ep-artwork",
@@ -476,7 +525,14 @@
         "Threads image posts",
         "EPK release gallery"
       ],
-      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims."
+      "notes": "Imported from Acer Downloads into Cloudinary. Confirm release status before making date or availability claims.",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "image",
+        "image_id": "9756a46c-6d3b-4808-940c-b5a1d5200731",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this image_id for future vidIQ posts of this exact Hub asset; do not upload a duplicate."
+      }
     },
     {
       "id": "no-looking-back-album-1-artwork",
