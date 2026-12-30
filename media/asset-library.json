@@ -477,13 +477,23 @@
           "format": "mp4",
           "bytes": 2597187,
           "transformation": "b_black,c_pad,h_1920,w_1080",
-          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4"
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4",
+          "vidiq_upload_id": "88ee0551-e81d-4270-bfc4-b3098cf7a555"
         }
       ],
       "owner_approval_scope": "Owner explicitly authorized publication and scheduling on 2026-12-13 and stated that all copyrights are held. This supersedes the 2026-12-12 preparation-only hold for these six assets.",
       "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Black padding preserves the full 16:9 lyric frame; inspect lyric accuracy, visual content and audio rights before publishing. Owner publishing authorization received 2026-12-13; owner states all copyrights are held. Technical original and 1080x1920 MP4 derivative were verified. Assistant has not independently reviewed every visual frame or lyric; use neutral captions and do not quote or assert lyric accuracy. Platform-specific requirements and vidIQ exact-draft approval remain mandatory.",
       "owner_approval_date": "2026-12-13",
-      "owner_rights_assertion": "owner_states_all_copyrights_are_held"
+      "owner_rights_assertion": "owner_states_all_copyrights_are_held",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "video",
+        "upload_id": "88ee0551-e81d-4270-bfc4-b3098cf7a555",
+        "source_derivative_id": "baby-lyrics-video-v5-9x16",
+        "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this upload_id for future vidIQ posts of this exact asset/derivative; do not import a duplicate."
+      }
     },
     {
       "id": "yellowhat-music-video",
@@ -582,13 +592,23 @@
           "format": "mp4",
           "bytes": 3107054,
           "transformation": "b_black,c_pad,h_1920,w_1080",
-          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112441/diggerman-black-green-white-media-kit.mp4"
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112441/diggerman-black-green-white-media-kit.mp4",
+          "vidiq_upload_id": "c03bd52e-d22c-43f7-82ce-1f7a0fada293"
         }
       ],
       "owner_approval_scope": "Owner explicitly authorized publication and scheduling on 2026-12-13 and stated that all copyrights are held. This supersedes the 2026-12-12 preparation-only hold for these six assets.",
       "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Verify company/artist claims, visual content and audio rights before publishing. Owner publishing authorization received 2026-12-13; owner states all copyrights are held. Technical original and 1080x1920 MP4 derivative were verified. Assistant has not independently reviewed every visual frame or lyric; use neutral captions and do not quote or assert lyric accuracy. Platform-specific requirements and vidIQ exact-draft approval remain mandatory.",
       "owner_approval_date": "2026-12-13",
-      "owner_rights_assertion": "owner_states_all_copyrights_are_held"
+      "owner_rights_assertion": "owner_states_all_copyrights_are_held",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "video",
+        "upload_id": "c03bd52e-d22c-43f7-82ce-1f7a0fada293",
+        "source_derivative_id": "kingpin-media-kit-video-9x16",
+        "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112441/diggerman-black-green-white-media-kit.mp4",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this upload_id for future vidIQ posts of this exact asset/derivative; do not import a duplicate."
+      }
     },
     {
       "id": "ngempel-umuntu-video",
@@ -623,13 +643,23 @@
           "format": "mp4",
           "bytes": 8652388,
           "transformation": "b_black,c_pad,h_1920,w_1080",
-          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112454/diggerman-ngempel-umuntu-video.mp4"
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112454/diggerman-ngempel-umuntu-video.mp4",
+          "vidiq_upload_id": "b6559d3f-0fd0-4e16-8f62-3cf352717504"
         }
       ],
       "owner_approval_scope": "Owner explicitly authorized publication and scheduling on 2026-12-13 and stated that all copyrights are held. This supersedes the 2026-12-12 preparation-only hold for these six assets.",
       "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Source is already portrait but not 9:16; derivative uses padding to preserve the entire frame. Verify content and audio rights before publishing. Owner publishing authorization received 2026-12-13; owner states all copyrights are held. Technical original and 1080x1920 MP4 derivative were verified. Assistant has not independently reviewed every visual frame or lyric; use neutral captions and do not quote or assert lyric accuracy. Platform-specific requirements and vidIQ exact-draft approval remain mandatory.",
       "owner_approval_date": "2026-12-13",
-      "owner_rights_assertion": "owner_states_all_copyrights_are_held"
+      "owner_rights_assertion": "owner_states_all_copyrights_are_held",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "video",
+        "upload_id": "b6559d3f-0fd0-4e16-8f62-3cf352717504",
+        "source_derivative_id": "ngempel-umuntu-video-9x16",
+        "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112454/diggerman-ngempel-umuntu-video.mp4",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this upload_id for future vidIQ posts of this exact asset/derivative; do not import a duplicate."
+      }
     },
     {
       "id": "celestial-signal-video",
@@ -664,13 +694,23 @@
           "format": "mp4",
           "bytes": 10609607,
           "transformation": "b_black,c_pad,h_1920,w_1080",
-          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113313/diggerman-celestial-signal-video.mp4"
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113313/diggerman-celestial-signal-video.mp4",
+          "vidiq_upload_id": "22e0ba39-d58e-4309-8d97-507da4f5fbd9"
         }
       ],
       "owner_approval_scope": "Owner explicitly authorized publication and scheduling on 2026-12-13 and stated that all copyrights are held. This supersedes the 2026-12-12 preparation-only hold for these six assets.",
       "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Source is 16:9 at 1280x720; black padding preserves the full frame. Content, rights and final visual suitability require review before publishing. Owner publishing authorization received 2026-12-13; owner states all copyrights are held. Technical original and 1080x1920 MP4 derivative were verified. Assistant has not independently reviewed every visual frame or lyric; use neutral captions and do not quote or assert lyric accuracy. Platform-specific requirements and vidIQ exact-draft approval remain mandatory.",
       "owner_approval_date": "2026-12-13",
-      "owner_rights_assertion": "owner_states_all_copyrights_are_held"
+      "owner_rights_assertion": "owner_states_all_copyrights_are_held",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "video",
+        "upload_id": "22e0ba39-d58e-4309-8d97-507da4f5fbd9",
+        "source_derivative_id": "celestial-signal-video-9x16",
+        "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113313/diggerman-celestial-signal-video.mp4",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this upload_id for future vidIQ posts of this exact asset/derivative; do not import a duplicate."
+      }
     },
     {
       "id": "insindiso-gospel-music-video",
@@ -705,13 +745,23 @@
           "format": "mp4",
           "bytes": 8963521,
           "transformation": "b_black,c_pad,h_1920,w_1080",
-          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113418/diggerman-insindiso-akukho-okunye-gospel-mv.mp4"
+          "url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113418/diggerman-insindiso-akukho-okunye-gospel-mv.mp4",
+          "vidiq_upload_id": "67389a5e-86be-4291-bc16-c669520f9c12"
         }
       ],
       "owner_approval_scope": "Owner explicitly authorized publication and scheduling on 2026-12-13 and stated that all copyrights are held. This supersedes the 2026-12-12 preparation-only hold for these six assets.",
       "notes": "Public Cloudinary original and 1080x1920 vertical derivative verified. Source is square; black padding preserves the full composition. Content, rights and final visual suitability require review before publishing. Owner publishing authorization received 2026-12-13; owner states all copyrights are held. Technical original and 1080x1920 MP4 derivative were verified. Assistant has not independently reviewed every visual frame or lyric; use neutral captions and do not quote or assert lyric accuracy. Platform-specific requirements and vidIQ exact-draft approval remain mandatory.",
       "owner_approval_date": "2026-12-13",
-      "owner_rights_assertion": "owner_states_all_copyrights_are_held"
+      "owner_rights_assertion": "owner_states_all_copyrights_are_held",
+      "vidiq_media_library": {
+        "provider": "vidIQ",
+        "media_type": "video",
+        "upload_id": "67389a5e-86be-4291-bc16-c669520f9c12",
+        "source_derivative_id": "insindiso-gospel-music-video-9x16",
+        "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797113418/diggerman-insindiso-akukho-okunye-gospel-mv.mp4",
+        "registered_at": "2026-12-30",
+        "reuse_instruction": "Reuse this upload_id for future vidIQ posts of this exact asset/derivative; do not import a duplicate."
+      }
     }
   ],
   "blockers": [
