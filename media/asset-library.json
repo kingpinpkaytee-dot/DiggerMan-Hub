@@ -674,7 +674,20 @@
         "source_derivative_id": "baby-lyrics-video-v5-9x16",
         "source_url": "https://res.cloudinary.com/dgeipeicd/video/upload/b_black,c_pad,h_1920,w_1080/v1797112267/diggerman-baby-lyrics-video-v5.mp4",
         "registered_at": "2026-12-30",
-        "reuse_instruction": "Reuse this upload_id for future vidIQ posts of this exact asset/derivative; do not import a duplicate."
+        "reuse_instruction": "Reuse this upload_id for future vidIQ posts of this exact asset/derivative; do not import a duplicate.",
+        "campaign_usage": [
+          {
+            "platform": "BLUESKY",
+            "platform_account_id": "did:plc:coxxwgrsts6ll5rgiammu4xz",
+            "selected_at": "2026-12-30",
+            "post_id": "6e89f337-179a-4d6a-b5a5-e0216433b242",
+            "revision": "8055b31d",
+            "publication_id": "df286db7-c8db-4d43-b0f7-2a951de08714",
+            "planned_publish_at": "2027-01-01T17:00:00+02:00",
+            "status": "draft_pending_owner_approval",
+            "no_repeat_note": "Reserve this Hub asset for this Bluesky account; do not select it again for Bluesky while this draft is pending or within 48 hours after publication. Account-local only."
+          }
+        ]
       }
     },
     {
