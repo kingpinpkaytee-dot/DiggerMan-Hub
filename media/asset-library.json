@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "library": "DiggerMan Hub — Social Publishing Media",
   "repository": "https://github.com/kingpinpkaytee-dot/DiggerMan-Hub",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "delivery": "Public HTTPS Cloudinary CDN URLs; each asset is downloadable and may be passed directly to supported social publishing APIs.",
   "policy": "Add-only. Do not delete or replace existing website imagery or approved Cloudinary references. Use each asset only for the campaign stated.",
   "assets": [
@@ -1870,5 +1870,24 @@
     "upload_gate_complete": true,
     "owner_rights_assertion_received": true,
     "owner_authorization_scope": "All six required campaign creatives only; owner explicitly instructed publication and scheduling and stated all copyrights are held. This supersedes the 2026-12-12 publishing hold for these six assets only."
-  }
+  },
+  "account_local_campaign_usage": [
+    {
+      "platform": "BLUESKY",
+      "account_name": "artistdiggerman.bsky.social",
+      "platform_account_id": "did:plc:coxxwgrsts6ll5rgiammu4xz",
+      "hub_asset_id": "ngempel-umuntu-video",
+      "vidIQ_media_library_id": "b6559d3f-0fd0-4e16-8f62-3cf352717504",
+      "variant_id": "ngempel-umuntu-video-9x16",
+      "post_id": "1a107f9b-ec68-46b7-9fa8-d75c45c7729e",
+      "revision": "435ac611",
+      "publication_id": "45b43b71-88ea-431b-8b4e-f62dcf0f73a3",
+      "headline": "NGEMPEL UMUNTU — DiggerMan",
+      "caption": "NGEMPEL UMUNTU — DiggerMan 🎬 A video chapter from the independent South African catalogue. Spotify: https://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty | HearThis: https://hearthis.at/diggerman/ 👑",
+      "selected_at": "2026-12-31",
+      "planned_publish_at": "2027-01-02T17:00:00+02:00",
+      "status": "draft",
+      "no_repeat_note": "Asset reserved in this Bluesky account's pending draft. Do not reuse on Bluesky within 48 hours. This does not lock the asset on TikTok or YouTube."
+    }
+  ]
 }
