@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "DiggerMan Hub — vidIQ Media Library Registry & Account-Local No-Repeat Ledger",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "source_of_truth": "media/asset-library.json",
   "registration_summary": {
     "images": 26,
@@ -595,6 +595,23 @@
       "planned_publish_at": "2027-01-01T17:00:00+02:00",
       "status": "scheduled",
       "no_repeat_note": "Asset reserved/used in this Bluesky account campaign. Apply the 48-hour same-account creative spacing. This does not lock the asset on TikTok or YouTube."
+    },
+    {
+      "platform": "BLUESKY",
+      "account_name": "artistdiggerman.bsky.social",
+      "platform_account_id": "did:plc:coxxwgrsts6ll5rgiammu4xz",
+      "hub_asset_id": "ngempel-umuntu-video",
+      "vidIQ_media_library_id": "b6559d3f-0fd0-4e16-8f62-3cf352717504",
+      "variant_id": "ngempel-umuntu-video-9x16",
+      "post_id": "1a107f9b-ec68-46b7-9fa8-d75c45c7729e",
+      "revision": "435ac611",
+      "publication_id": "45b43b71-88ea-431b-8b4e-f62dcf0f73a3",
+      "headline": "NGEMPEL UMUNTU — DiggerMan",
+      "caption": "NGEMPEL UMUNTU — DiggerMan 🎬 A video chapter from the independent South African catalogue. Spotify: https://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty | HearThis: https://hearthis.at/diggerman/ 👑",
+      "selected_at": "2026-12-31",
+      "planned_publish_at": "2027-01-02T17:00:00+02:00",
+      "status": "draft",
+      "no_repeat_note": "Asset reserved in this Bluesky account's pending draft. Do not reuse on Bluesky within 48 hours. This does not lock the asset on TikTok or YouTube."
     }
   ]
 }
