@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "DiggerMan Hub — vidIQ Media Library Registry & Account-Local No-Repeat Ledger",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "source_of_truth": "media/asset-library.json",
   "registration_summary": {
     "images": 26,
@@ -612,6 +612,23 @@
       "planned_publish_at": "2027-01-02T17:00:00+02:00",
       "status": "draft",
       "no_repeat_note": "Asset reserved in this Bluesky account's pending draft. Do not reuse on Bluesky within 48 hours. This does not lock the asset on TikTok or YouTube."
+    },
+    {
+      "platform": "TIKTOK",
+      "account_name": "DiggerMan",
+      "platform_account_id": "_000H0JNf64CFF4Qtw3H4-KcynXox1rQnsq1",
+      "hub_asset_id": "baby-lyrics-video-v5",
+      "vidIQ_media_library_id": "88ee0551-e81d-4270-bfc4-b3098cf7a555",
+      "variant_id": "baby-lyrics-video-v5-9x16",
+      "post_id": "b18c9a49-06f6-48ac-9f71-926a81dcf8aa",
+      "revision": "7562a2ac",
+      "publication_id": "eac9fd9b-fa98-4c5f-a540-7a3a43b674f2",
+      "headline": "BABY — LYRIC VIDEO V5",
+      "caption": "BABY — LYRIC VIDEO V5 🎬 A DiggerMan video chapter from an independent South African catalogue spanning Amapiano, Deep House and Afro House. Find DiggerMan on Spotify and explore the music. 👑🎧 #DiggerMan #SouthAfricanMusic #Amapiano #DeepHouse #AfroHouse",
+      "selected_at": "2027-01-01",
+      "planned_publish_at": "2027-01-03T17:00:00+02:00",
+      "status": "draft",
+      "no_repeat_note": "Asset reserved in this TikTok account's pending draft. Do not reuse on TikTok within 48 hours. This does not lock the asset on YouTube or Bluesky."
     }
   ]
 }
