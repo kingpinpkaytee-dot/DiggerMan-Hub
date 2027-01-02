@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "DiggerMan Hub — vidIQ Media Library Registry & Account-Local No-Repeat Ledger",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "source_of_truth": "media/asset-library.json",
   "registration_summary": {
     "images": 26,
@@ -629,6 +629,23 @@
       "planned_publish_at": "2027-01-03T17:00:00+02:00",
       "status": "draft",
       "no_repeat_note": "Asset reserved in this TikTok account's pending draft. Do not reuse on TikTok within 48 hours. This does not lock the asset on YouTube or Bluesky."
+    },
+    {
+      "platform": "BLUESKY",
+      "account_name": "artistdiggerman.bsky.social",
+      "platform_account_id": "did:plc:coxxwgrsts6ll5rgiammu4xz",
+      "hub_asset_id": "kingpin-media-kit-video",
+      "vidIQ_media_library_id": "c03bd52e-d22c-43f7-82ce-1f7a0fada293",
+      "variant_id": "kingpin-media-kit-video-9x16",
+      "post_id": "d1ab0237-b05d-4463-b33b-9d3309ebfee5",
+      "revision": "9e8b0262",
+      "publication_id": "521bf236-7284-4a84-8bdb-264c3ef93d2e",
+      "headline": "DIGGERMAN — MEDIA KIT",
+      "caption": "DIGGERMAN — MEDIA KIT 🎬 A visual introduction to the independent South African artist behind the catalogue. Explore Amapiano, Deep House and Afro House. Find DiggerMan on Spotify. 👑🎧",
+      "selected_at": "2027-01-02",
+      "planned_publish_at": "2027-01-03T17:00:00+02:00",
+      "status": "draft",
+      "no_repeat_note": "Asset reserved in this Bluesky account's pending draft. Do not reuse on Bluesky within 48 hours. This does not lock the asset on TikTok or YouTube."
     }
   ]
 }
